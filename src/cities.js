@@ -1,3 +1,5 @@
+import bundledSunTimes from './data/sunTimes20City.json';
+
 export const CITY_STORAGE_KEY = 'jp_selected_city_v1';
 export const SUN_CACHE_PREFIX = 'jp_sun_v1';
 
@@ -64,59 +66,57 @@ export function setCachedSunTimes(cityId, dateIso, sunTimes) {
   }
 }
 
-function toHHMM(dateObj, tzOffsetHours = 5.5) {
-  if (!(dateObj instanceof Date) || Number.isNaN(dateObj.getTime())) return null;
-  const shiftedMs = dateObj.getTime() + tzOffsetHours * 3600 * 1000;
-  const d = new Date(shiftedMs);
-  const hh = String(d.getUTCHours()).padStart(2, '0');
-  const mm = String(d.getUTCMinutes()).padStart(2, '0');
-  return `${hh}:${mm}`;
+/**
+ * Returns the preloaded sunrise/sunset record for a supported city and date.
+ * All times are bundled with the app; no runtime network request is required.
+ */
+export function getBundledSunTimes(cityId, dateIso) {
+  const record = bundledSunTimes?.[cityId]?.[dateIso];
+  return record?.sunrise && record?.sunset
+    ? { sunrise: record.sunrise, sunset: record.sunset, source: 'bundled' }
+    : null;
 }
 
 /**
- * Fetches sunrise/sunset from sunrise-sunset.org for (city, dateIso = 'YYYY-MM-DD'),
- * caches locally and falls back only to previously cached or supplied authoritative times.
+ * Validate the bundled dataset once when the app starts.
+ * Returns an array of descriptive errors; an empty array means valid.
  */
-const inFlightSunRequests = new Map();
-export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
-  const key = city.id + ':' + dateIso;
-  if (inFlightSunRequests.has(key)) return inFlightSunRequests.get(key);
-  const request = fetchSunTimes(city, dateIso, fallbackSun).finally(() => inFlightSunRequests.delete(key));
-  inFlightSunRequests.set(key, request);
-  return request;
-}
-async function fetchSunTimes(city, dateIso, fallbackSun = null) {
-  const cached = getCachedSunTimes(city.id, dateIso);
-  if (cached?.sunrise && cached?.sunset && typeof navigator !== 'undefined' && !navigator.onLine) {
-    return cached;
+export function validateBundledSunTimes() {
+  const errors = [];
+  const expectedStart = new Date(Date.UTC(2026, 10, 10));
+  const expectedEnd = new Date(Date.UTC(2027, 11, 31));
+  const expectedDates = [];
+  for (const d = new Date(expectedStart); d <= expectedEnd; d.setUTCDate(d.getUTCDate() + 1)) {
+    expectedDates.push(d.toISOString().slice(0, 10));
   }
-
-  try {
-    const url = `https://api.sunrise-sunset.org/json?lat=${city.lat}&lng=${city.lng}&date=${dateIso}&formatted=0`;
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 8000);
-    let res;
-    try { res = await fetch(url, { signal: controller.signal }); }
-    finally { clearTimeout(timeout); }
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    if (data?.status !== 'OK' || !data?.results) throw new Error('Invalid API response');
-
-    const sunrise = toHHMM(new Date(data.results.sunrise), city.tzOffsetHours);
-    const sunset = toHHMM(new Date(data.results.sunset), city.tzOffsetHours);
-    if (!sunrise || !sunset) throw new Error('Unparseable sun times');
-
-    const payload = { sunrise, sunset, source: 'api', updatedAt: Date.now() };
-    setCachedSunTimes(city.id, dateIso, payload);
-    return payload;
-  } catch {
-    if (cached?.sunrise && cached?.sunset) return cached;
-    if (fallbackSun?.sunrise && fallbackSun?.sunset) {
-      return { sunrise: fallbackSun.sunrise, sunset: fallbackSun.sunset, source: fallbackSun.source || 'master' };
+  const timePattern = /^(?:[01]\\d|2[0-3]):[0-5]\\d$/;
+  for (const city of CITIES) {
+    const cityData = bundledSunTimes?.[city.id];
+    if (!cityData || typeof cityData !== 'object') {
+      errors.push(`Missing city data: ${city.id}`);
+      continue;
     }
-    return null;
+    for (const date of expectedDates) {
+      const entry = cityData[date];
+      if (!entry || !timePattern.test(entry.sunrise || '') || !timePattern.test(entry.sunset || '')) {
+        errors.push(`Missing or invalid sun times: ${city.id} ${date}`);
+      } else if (entry.sunrise >= entry.sunset) {
+        errors.push(`Sunrise is not before sunset: ${city.id} ${date}`);
+      }
+    }
+    const extraDates = Object.keys(cityData).filter((date) => !expectedDates.includes(date));
+    if (extraDates.length) errors.push(`Unexpected dates for ${city.id}: ${extraDates.join(', ')}`);
   }
+  const extraCities = Object.keys(bundledSunTimes || {}).filter((id) => !CITIES.some((city) => city.id === id));
+  if (extraCities.length) errors.push(`Unexpected cities: ${extraCities.join(', ')}`);
+  return errors;
 }
 
+/**
+ * Compatibility wrapper for existing callers. Uses only bundled data.
+ */
+export async function fetchAndCacheSunTimes(city, dateIso) {
+  return getBundledSunTimes(city.id, dateIso);
+}
 
 export { hhmmToMinutes, minutesToHHMM, computeChoghadiya, DAY_CHOGHADIYA_SEQ, NIGHT_CHOGHADIYA_SEQ } from './domain/choghadiya.js';
