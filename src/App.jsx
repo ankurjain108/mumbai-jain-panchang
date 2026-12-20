@@ -1425,7 +1425,7 @@ export default function App() {
                       {todayData.fullMonth} {todayData.fullPaksha.replace(' पक्ष', '')}
                     </p>
                     <p className={`${captionCls} mt-1.5 normal-case tracking-normal`}>
-                      वीर निर्वाण संवत {todayData.vns} • {selectedCity.nameEn}
+                      वीर निर्वाण संवत {todayData.vns}
                     </p>
                     {isBeforeSunrise && civilData && (
                       <p className={`${bodyCls} font-semibold text-[#B8860B] mt-2`}>
