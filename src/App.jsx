@@ -1790,7 +1790,7 @@ export default function App() {
             <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
               <h2 className={aboutCardHeaderCls}>
                 <Download className="w-4 h-4 text-[#B8860B]" />
-                Add to Calendar (.ics)
+                Add to Phone Calendar
               </h2>
 
               <div className="p-3 rounded-2xl border border-current/10 flex items-center justify-between gap-3">
@@ -1806,8 +1806,7 @@ export default function App() {
                   rel={isIOS ? undefined : 'noopener noreferrer'}
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
                 >
-                  <Radio className="w-3.5 h-3.5" />
-                  Subscribe
+                  Add
                 </a>
               </div>
 
