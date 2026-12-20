@@ -1,4 +1,7 @@
 import React, { useState, useEffect, useMemo, useRef, useId } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { Share } from '@capacitor/share';
+import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
 import MASTER_CSV_RAW from './data/panchang.csv?raw';
 import { parseCsvRows, csvDateToKey } from './domain/panchangCsv';
 import { isKalyanakEvent, isBasicKalyanak } from './domain/events';
@@ -384,6 +387,41 @@ export default function App() {
   };
 
   const [sunMap, setSunMap] = useState({});
+  const [notificationsEnabled, setNotificationsEnabled] = useState(() => {
+    try { return localStorage.getItem('jp_notifications_enabled') === 'true'; } catch { return false; }
+  });
+
+  const handleNotificationToggle = async () => {
+    if (notificationsEnabled) {
+      await cancelPanchangNotifications();
+      setNotificationsEnabled(false);
+      try { localStorage.setItem('jp_notifications_enabled', 'false'); } catch {}
+      return;
+    }
+    const permission = await requestPanchangNotificationPermission();
+    if (!permission.granted) return;
+    setNotificationsEnabled(true);
+    try { localStorage.setItem('jp_notifications_enabled', 'true'); } catch {}
+  };
+
+  const handleNativeShare = async () => {
+    const url = 'https://mumbai-jain-panchang.vercel.app/';
+    if (Capacitor.isNativePlatform()) {
+      await Share.share({ title: 'Jain Panchang', text: 'जैन पंचांग – दैनिक तिथि, पर्व, कल्याणक और सूर्योदय-सूर्यास्त की जानकारी', url, dialogTitle: 'जैन पंचांग साझा करें' });
+      return;
+    }
+    if (navigator.share) await navigator.share({ title: 'Jain Panchang', url });
+    else if (navigator.clipboard) await navigator.clipboard.writeText(url);
+  };
+
+  useEffect(() => {
+    if (!notificationsEnabled || !Capacitor.isNativePlatform()) return;
+    schedulePanchangNotifications({
+      selectedCity,
+      getPanchangForDate,
+      getSunTimesForDate: (date, cityId) => getFallbackSunTimesForDate(date, cityId),
+    }).catch((error) => console.warn('Could not refresh Panchang notifications:', error));
+  }, [notificationsEnabled, selectedCity]);
 
   const [textScale, setTextScale] = useState(() => {
     try {
@@ -1365,11 +1403,24 @@ export default function App() {
               </div>           
             </section>
 
+            {Capacitor.isNativePlatform() && (
+              <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
+                <h2 className={aboutCardHeaderCls}>Daily Panchang Notification</h2>
+                <p className={`text-[0.75em] ${mutedText}`}>Get tomorrow's tithi, selected city's sunrise and sunset, Parv and Kalyanak every evening at 8:00 PM.</p>
+                <button onClick={handleNotificationToggle} className="w-full rounded-xl bg-[#D4A017] text-white px-4 py-3 text-[0.85em] font-semibold">
+                  {notificationsEnabled ? 'Turn off 8:00 PM notifications' : 'Enable 8:00 PM notifications'}
+                </button>
+              </section>
+            )}
+
             <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
               <h2 className={aboutCardHeaderCls}>
                 <Smartphone className="w-4 h-4 text-[#B8860B]" />
                 Save App to Your Phone
               </h2>
+              <button onClick={handleNativeShare} className="w-full rounded-xl border border-current/15 px-4 py-3 text-[0.85em] font-semibold">
+                Share Jain Panchang
+              </button>
 
               <div className="p-3 rounded-2xl border border-current/10">
                 <p className="text-[0.9em] font-semibold mb-1">iPhone (Safari)</p>
