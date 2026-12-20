@@ -3,15 +3,20 @@ export const SUN_CACHE_PREFIX = 'jp_sun_v1';
 
 export const CITIES = [
   { id: 'mumbai', nameEn: 'Mumbai', nameHi: 'मुंबई', lat: 19.076, lng: 72.8777, tzOffsetHours: 5.5 },
-  { id: 'new-delhi', nameEn: 'New Delhi', nameHi: 'नई दिल्ली', lat: 28.6139, lng: 77.209, tzOffsetHours: 5.5 },
-  { id: 'kolkata', nameEn: 'Kolkata', nameHi: 'कोलकाता', lat: 22.5726, lng: 88.3639, tzOffsetHours: 5.5 },
-  { id: 'chennai', nameEn: 'Chennai', nameHi: 'चेन्नई', lat: 13.0827, lng: 80.2707, tzOffsetHours: 5.5 },
   { id: 'ahmedabad', nameEn: 'Ahmedabad', nameHi: 'अहमदाबाद', lat: 23.0225, lng: 72.5714, tzOffsetHours: 5.5 },
-  { id: 'jaipur', nameEn: 'Jaipur', nameHi: 'जयपुर', lat: 26.9124, lng: 75.7873, tzOffsetHours: 5.5 },
-  { id: 'indore', nameEn: 'Indore', nameHi: 'इंदौर', lat: 22.7196, lng: 75.8577, tzOffsetHours: 5.5 },
-  { id: 'pune', nameEn: 'Pune', nameHi: 'पुणे', lat: 18.5204, lng: 73.8567, tzOffsetHours: 5.5 },
-  { id: 'bangalore', nameEn: 'Bangalore', nameHi: 'बेंगलुरु', lat: 12.9716, lng: 77.5946, tzOffsetHours: 5.5 },
+  { id: 'bangalore', nameEn: 'Bengaluru', nameHi: 'बेंगलुरु', lat: 12.9716, lng: 77.5946, tzOffsetHours: 5.5 },
+  { id: 'chennai', nameEn: 'Chennai', nameHi: 'चेन्नई', lat: 13.0827, lng: 80.2707, tzOffsetHours: 5.5 },
   { id: 'guwahati', nameEn: 'Guwahati', nameHi: 'गुवाहाटी', lat: 26.1445, lng: 91.7362, tzOffsetHours: 5.5 },
+  { id: 'hyderabad', nameEn: 'Hyderabad', nameHi: 'हैदराबाद', lat: 17.385, lng: 78.4867, tzOffsetHours: 5.5 },
+  { id: 'indore', nameEn: 'Indore', nameHi: 'इंदौर', lat: 22.7196, lng: 75.8577, tzOffsetHours: 5.5 },
+  { id: 'jabalpur', nameEn: 'Jabalpur', nameHi: 'जबलेपुर', lat: 23.1815, lng: 79.9864, tzOffsetHours: 5.5 },
+  { id: 'jaipur', nameEn: 'Jaipur', nameHi: 'जयपुर', lat: 26.9124, lng: 75.7873, tzOffsetHours: 5.5 },
+  { id: 'kolkata', nameEn: 'Kolkata', nameHi: 'कोलकाता', lat: 22.5726, lng: 88.3639, tzOffsetHours: 5.5 },
+  { id: 'nagpur', nameEn: 'Nagpur', nameHi: 'नागपुर', lat: 21.1458, lng: 79.0882, tzOffsetHours: 5.5 },
+  { id: 'new-delhi', nameEn: 'New Delhi', nameHi: 'नई दिल्ली', lat: 28.6139, lng: 77.209, tzOffsetHours: 5.5 },
+  { id: 'pune', nameEn: 'Pune', nameHi: 'पुणे', lat: 18.5204, lng: 73.8567, tzOffsetHours: 5.5 },
+  { id: 'rajkot', nameEn: 'Rajkot', nameHi: 'राजकोट', lat: 22.3039, lng: 70.8022, tzOffsetHours: 5.5 },
+  { id: 'ranchi', nameEn: 'Ranchi', nameHi: 'रांची', lat: 23.3441, lng: 85.3096, tzOffsetHours: 5.5 },
 ];
 
 export const DEFAULT_CITY = CITIES[0]; // Mumbai

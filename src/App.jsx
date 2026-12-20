@@ -1310,22 +1310,26 @@ export default function App() {
           <div className="min-w-0 flex-1">
             <div className="flex items-center justify-between gap-2">
               <h1 className={`${titleCls} truncate`}>Jain Panchang</h1>
-              <select
-                aria-label="Select city"
-                value={selectedCityId}
-                onChange={handleCityChange}
-                className={`rounded-xl border px-2.5 py-1 text-[0.75em] font-semibold shrink-0 outline-none ${
-                  isDark
-                    ? 'bg-[#262320] border-[#3A3530] text-[#F5F2EB]'
-                    : 'bg-[#FAF8F4] border-[#E5DEC9] text-[#1C1917]'
-                }`}
-              >
-                {CITIES.map((city) => (
-                  <option key={city.id} value={city.id}>
-                    {city.nameEn}
-                  </option>
-                ))}
-              </select>
+                {activeTab !== 'about' && (
+                  <select
+                    aria-label="Select city"
+                    value={selectedCityId}
+                    onChange={handleCityChange}
+                    className={`rounded-xl border px-2.5 py-1 text-[0.75em] font-semibold shrink-0 outline-none ${
+                      isDark
+                        ? 'bg-[#262320] border-[#3A3530] text-[#F5F2EB]'
+                        : 'bg-[#FAF8F4] border-[#E5DEC9] text-[#1C1917]'
+                    }`}
+                  >
+                    {[...CITIES]
+                      .sort((a, b) => a.nameEn.localeCompare(b.nameEn))
+                      .map((city) => (
+                        <option key={city.id} value={city.id}>
+                          {city.nameEn}
+                        </option>
+                      ))}
+                  </select>
+                )}
             </div>
             <p className={`${bodyCls} text-[#B8860B] mt-0.5 truncate`}>
               {activeTab === 'about' ? 'Compiled by Dr Ankur Jain' : 'जय जिनेंद्र!'}
@@ -1894,7 +1898,7 @@ export default function App() {
                   rel={isIOS ? undefined : 'noopener noreferrer'}
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
                 >
-                  Sync
+                  Add
                 </a>
               </div>
 
@@ -1911,24 +1915,9 @@ export default function App() {
                   rel={isIOS ? undefined : 'noopener noreferrer'}
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
                 >
-                  Sync
+                  Add
                 </a>
-              </div>
-
-              <div className="flex items-center gap-2 pt-1">
-                <button
-                  onClick={() => downloadIcsFile('basic')}
-                  className="flex-1 py-2 rounded-xl border border-current/15 text-[0.75em] font-semibold hover:bg-black/5 transition"
-                >
-                  Download Simple (.ics)
-                </button>
-                <button
-                  onClick={() => downloadIcsFile('detailed')}
-                  className="flex-1 py-2 rounded-xl border border-current/15 text-[0.75em] font-semibold hover:bg-black/5 transition"
-                >
-                  Download Detailed (.ics)
-                </button>
-              </div>
+              </div>           
             </section>
 
             <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
@@ -2015,11 +2004,11 @@ export default function App() {
             {modalSun && (
               <div className="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-current/10 text-[0.82em]">
                 <div>
-                  <span className={mutedText}>सूर्योदय ({selectedCity.nameEn}): </span>
+                  <span className={mutedText}>सूर्योदय: </span>
                   <span className="font-semibold">{modalSun.sunriseFormatted}</span>
                 </div>
                 <div>
-                  <span className={mutedText}>सूर्यास्त ({selectedCity.nameEn}): </span>
+                  <span className={mutedText}>सूर्यास्त: </span>
                   <span className="font-semibold">{modalSun.sunsetFormatted}</span>
                 </div>
               </div>
