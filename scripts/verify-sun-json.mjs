@@ -31,6 +31,11 @@ for (const cityId of CITY_IDS) {
     return !entry || !TIME.test(entry.sunrise || '') || !TIME.test(entry.sunset || '') ||
       entry.sunrise >= entry.sunset;
   });
+  const dec31 = city['2027-12-31'];
+  const jan01 = city['2028-01-01'];
+  if (dec31 && jan01 && (dec31.sunrise !== jan01.sunrise || dec31.sunset !== jan01.sunset)) {
+    errors.push(`${cityId}: 1 January 2028 placeholder must match 31 December 2027`);
+  }
   if (missing.length) errors.push(`${cityId}: ${missing.length} missing dates (e.g. ${missing.slice(0, 3).join(', ')})`);
   if (extra.length) errors.push(`${cityId}: unexpected dates ${extra.join(', ')}`);
   if (invalid.length) errors.push(`${cityId}: ${invalid.length} invalid sunrise/sunset entries (e.g. ${invalid.slice(0, 3).join(', ')})`);
