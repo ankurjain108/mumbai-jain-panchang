@@ -6,6 +6,7 @@ export function hhmmToMinutes(timeStr) {
     const m = parseInt(match12[2], 10);
     const period = match12[3].toUpperCase();
     if (period === 'PM' && h !== 12) h += 12;
+    if (h < 1 || h > 12 || m > 59) throw new Error('Invalid time: ' + timeStr);
     if (period === 'AM' && h === 12) h = 0;
     return h * 60 + m;
   }
