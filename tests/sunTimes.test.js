@@ -22,8 +22,8 @@ test('bundled sun-times dataset has 20 cities and 418 dates per city', () => {
     assert.deepEqual(Object.keys(data[cityId]).sort(), expectedDates);
     for (const date of expectedDates) {
       const entry = data[cityId][date];
-      assert.match(entry.sunrise, /^(?:[01]\\d|2[0-3]):[0-5]\\d$/, `${cityId} ${date} sunrise`);
-      assert.match(entry.sunset, /^(?:[01]\\d|2[0-3]):[0-5]\\d$/, `${cityId} ${date} sunset`);
+      assert.match(entry.sunrise, /^(?:[01]\d|2[0-3]):[0-5]\d$/, `${cityId} ${date} sunrise`);
+      assert.match(entry.sunset, /^(?:[01]\d|2[0-3]):[0-5]\d$/, `${cityId} ${date} sunset`);
       assert.ok(entry.sunrise < entry.sunset, `${cityId} ${date} sunrise must precede sunset`);
     }
   }
