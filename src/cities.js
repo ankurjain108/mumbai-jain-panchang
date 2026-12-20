@@ -66,155 +66,57 @@ export function setCachedSunTimes(cityId, dateIso, sunTimes) {
   }
 }
 
+/**
+ * Returns the preloaded sunrise/sunset record for a supported city and date.
+ * All times are bundled with the app; no runtime network request is required.
+ */
 export function getBundledSunTimes(cityId, dateIso) {
-  return bundledSunTimes?.[cityId]?.[dateIso] || null;
-}
-
-export function getBundledNextSunrise(cityId, dateObj, fallbackSunrise = null) {
-  const nextDate = new Date(
-    dateObj.getFullYear(),
-    dateObj.getMonth(),
-    dateObj.getDate() + 1
-  );
-  const nextIso = `${nextDate.getFullYear()}-${String(nextDate.getMonth() + 1).padStart(2, '0')}-${String(nextDate.getDate()).padStart(2, '0')}`;
-  const todayIso = `${dateObj.getFullYear()}-${String(dateObj.getMonth() + 1).padStart(2, '0')}-${String(dateObj.getDate()).padStart(2, '0')}`;
-
-  return (
-    getBundledSunTimes(cityId, nextIso)?.sunrise ||
-    getCachedSunTimes(cityId, nextIso)?.sunrise ||
-    fallbackSunrise ||
-    getBundledSunTimes(cityId, todayIso)?.sunrise ||
-    '06:15'
-  );
-}
-
-function toHHMM(dateObj, tzOffsetHours = 5.5) {
-  if (!(dateObj instanceof Date) || Number.isNaN(dateObj.getTime())) return null;
-  const shiftedMs = dateObj.getTime() + tzOffsetHours * 3600 * 1000;
-  const d = new Date(shiftedMs);
-  const hh = String(d.getUTCHours()).padStart(2, '0');
-  const mm = String(d.getUTCMinutes()).padStart(2, '0');
-  return `${hh}:${mm}`;
+  const record = bundledSunTimes?.[cityId]?.[dateIso];
+  return record?.sunrise && record?.sunset
+    ? { sunrise: record.sunrise, sunset: record.sunset, source: 'bundled' }
+    : null;
 }
 
 /**
- * Fetches sunrise/sunset from sunrise-sunset.org for (city, dateIso = 'YYYY-MM-DD'),
- * caches locally, and falls back to cached, bundled 20-city JSON, or default times.
+ * Validate the bundled dataset once when the app starts.
+ * Returns an array of descriptive errors; an empty array means valid.
  */
-export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
-  const cached = getCachedSunTimes(city.id, dateIso);
-  const bundled = getBundledSunTimes(city.id, dateIso);
-
-  if (cached?.sunrise && cached?.sunset && typeof navigator !== 'undefined' && !navigator.onLine) {
-    return cached;
+export function validateBundledSunTimes() {
+  const errors = [];
+  const expectedStart = new Date(Date.UTC(2026, 10, 10));
+  const expectedEnd = new Date(Date.UTC(2028, 0, 1));
+  const expectedDates = [];
+  for (const d = new Date(expectedStart); d <= expectedEnd; d.setUTCDate(d.getUTCDate() + 1)) {
+    expectedDates.push(d.toISOString().slice(0, 10));
   }
-  if (bundled?.sunrise && bundled?.sunset && typeof navigator !== 'undefined' && !navigator.onLine) {
-    return { ...bundled, source: 'bundled' };
-  }
-
-  try {
-    const url = `https://api.sunrise-sunset.org/json?lat=${city.lat}&lng=${city.lng}&date=${dateIso}&formatted=0`;
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    if (data?.status !== 'OK' || !data?.results) throw new Error('Invalid API response');
-
-    const sunrise = toHHMM(new Date(data.results.sunrise), city.tzOffsetHours);
-    const sunset = toHHMM(new Date(data.results.sunset), city.tzOffsetHours);
-    if (!sunrise || !sunset) throw new Error('Unparseable sun times');
-
-    const payload = { sunrise, sunset, source: 'api', updatedAt: Date.now() };
-    setCachedSunTimes(city.id, dateIso, payload);
-    return payload;
-  } catch {
-    if (cached?.sunrise && cached?.sunset) return cached;
-    if (bundled?.sunrise && bundled?.sunset) {
-      return { sunrise: bundled.sunrise, sunset: bundled.sunset, source: 'bundled' };
+  const timePattern = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
+  for (const city of CITIES) {
+    const cityData = bundledSunTimes?.[city.id];
+    if (!cityData || typeof cityData !== 'object') {
+      errors.push(`Missing city data: ${city.id}`);
+      continue;
     }
-    if (fallbackSun?.sunrise && fallbackSun?.sunset) {
-      const payload = { sunrise: fallbackSun.sunrise, sunset: fallbackSun.sunset, source: 'fallback' };
-      setCachedSunTimes(city.id, dateIso, payload);
-      return payload;
+    for (const date of expectedDates) {
+      const entry = cityData[date];
+      if (!entry || !timePattern.test(entry.sunrise || '') || !timePattern.test(entry.sunset || '')) {
+        errors.push(`Missing or invalid sun times: ${city.id} ${date}`);
+      } else if (entry.sunrise >= entry.sunset) {
+        errors.push(`Sunrise is not before sunset: ${city.id} ${date}`);
+      }
     }
-    return { sunrise: '06:15', sunset: '18:00', source: 'default' };
+    const extraDates = Object.keys(cityData).filter((date) => !expectedDates.includes(date));
+    if (extraDates.length) errors.push(`Unexpected dates for ${city.id}: ${extraDates.join(', ')}`);
   }
+  const extraCities = Object.keys(bundledSunTimes || {}).filter((id) => !CITIES.some((city) => city.id === id));
+  if (extraCities.length) errors.push(`Unexpected cities: ${extraCities.join(', ')}`);
+  return errors;
 }
-
-export function hhmmToMinutes(timeStr) {
-  const s = String(timeStr || '').trim();
-  const match12 = s.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
-  if (match12) {
-    let h = parseInt(match12[1], 10);
-    const m = parseInt(match12[2], 10);
-    const period = match12[3].toUpperCase();
-    if (period === 'PM' && h !== 12) h += 12;
-    if (period === 'AM' && h === 12) h = 0;
-    return h * 60 + m;
-  }
-  const [h, m] = s.split(':').map(Number);
-  return (Number.isFinite(h) ? h : 6) * 60 + (Number.isFinite(m) ? m : 0);
-}
-
-export function minutesToHHMM(totalMinutes) {
-  const wrapped = ((Math.round(totalMinutes) % 1440) + 1440) % 1440;
-  const h = String(Math.floor(wrapped / 60)).padStart(2, '0');
-  const m = String(wrapped % 60).padStart(2, '0');
-  return `${h}:${m}`;
-}
-
-// Standard Choghadiya sequences (7 day types: Sun=0 ... Sat=6)
-export const DAY_CHOGHADIYA_SEQ = [
-  ['Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg'], // Sun
-  ['Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit'], // Mon
-  ['Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog'],   // Tue
-  ['Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh'],  // Wed
-  ['Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh'], // Thu
-  ['Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char'],  // Fri
-  ['Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal'],  // Sat
-];
-
-export const NIGHT_CHOGHADIYA_SEQ = [
-  ['Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh'], // Sun
-  ['Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char'],  // Mon
-  ['Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal'],  // Tue
-  ['Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg'], // Wed
-  ['Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit'], // Thu
-  ['Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog'],   // Fri
-  ['Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh'],  // Sat
-];
 
 /**
- * Computes 8 day and 8 night Choghadiya slots from a city's sunrise & sunset.
- * nextSunriseHHMM defaults to sunrise + 24h if tomorrow's sunrise isn't passed.
+ * Compatibility wrapper for existing callers. Uses only bundled data.
  */
-export function computeChoghadiya(dayOfWeek, sunriseHHMM, sunsetHHMM, nextSunriseHHMM = null) {
-  const sunriseMin = hhmmToMinutes(sunriseHHMM);
-  let sunsetMin = hhmmToMinutes(sunsetHHMM);
-  if (sunsetMin <= sunriseMin) sunsetMin += 1440;
-
-  const nextSunriseMin = nextSunriseHHMM ? hhmmToMinutes(nextSunriseHHMM) + 1440 : sunriseMin + 1440;
-
-  const daySlotLen = (sunsetMin - sunriseMin) / 8;
-  const nightSlotLen = (nextSunriseMin - sunsetMin) / 8;
-
-  const daySeq = DAY_CHOGHADIYA_SEQ[dayOfWeek] || DAY_CHOGHADIYA_SEQ[0];
-  const nightSeq = NIGHT_CHOGHADIYA_SEQ[dayOfWeek] || NIGHT_CHOGHADIYA_SEQ[0];
-
-  const day = daySeq.map((name, i) => ({
-    slot: i + 1,
-    period: 'day',
-    name,
-    start: minutesToHHMM(sunriseMin + i * daySlotLen),
-    end: minutesToHHMM(sunriseMin + (i + 1) * daySlotLen),
-  }));
-
-  const night = nightSeq.map((name, i) => ({
-    slot: i + 1,
-    period: 'night',
-    name,
-    start: minutesToHHMM(sunsetMin + i * nightSlotLen),
-    end: minutesToHHMM(sunsetMin + (i + 1) * nightSlotLen),
-  }));
-
-  return { day, night };
+export async function fetchAndCacheSunTimes(city, dateIso) {
+  return getBundledSunTimes(city.id, dateIso);
 }
+
+export { hhmmToMinutes, minutesToHHMM, computeChoghadiya, DAY_CHOGHADIYA_SEQ, NIGHT_CHOGHADIYA_SEQ } from './domain/choghadiya.js';

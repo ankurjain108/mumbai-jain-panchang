@@ -8,7 +8,10 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "prebuild": "node scripts/generate-ics.mjs"
+    "prebuild": "node scripts/generate-ics.mjs",
+    "test": "node --test",
+    "check": "npm test && npm run lint && npm run verify:sun && npm run build",
+    "verify:sun": "node scripts/verify-sun-json.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.94.0",
