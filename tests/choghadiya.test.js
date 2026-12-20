@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {computeChoghadiya,hhmmToMinutes} from '../src/cities.js';
-test('strict time parser',()=>{assert.equal(hhmmToMinutes('06:15'),375);assert.throws(()=>hhmmToMinutes('bad'),/Invalid time/);});
-test('eight day and night slots',()=>{const x=computeChoghadiya(1,'06:45','18:10','06:46');assert.equal(x.day.length,8);assert.equal(x.night.length,8);});
-test('invalid Choghadiya input rejected',()=>{assert.throws(()=>computeChoghadiya(1,'06:45','18:10'),/required/);assert.throws(()=>computeChoghadiya(9,'06:45','18:10','06:46'),/dayOfWeek/);});
+import test from 'node:test';import assert from 'node:assert/strict';import {computeChoghadiya,hhmmToMinutes} from '../src/domain/choghadiya.js';
+test('strict time parser',()=>{assert.equal(hhmmToMinutes('06:15'),375);assert.equal(hhmmToMinutes('6:15 AM'),375);assert.throws(()=>hhmmToMinutes('bad'),/Invalid time/);assert.throws(()=>hhmmToMinutes('25:70'),/Invalid time/);});
+test('eight day and night slots',()=>{const x=computeChoghadiya(1,'06:45','18:10','06:46');assert.equal(x.day.length,8);assert.equal(x.night.length,8);assert.equal(x.day[0].start,'06:45');assert.equal(x.night[7].end,'06:46');});
+test('invalid Choghadiya input rejected',()=>{assert.throws(()=>computeChoghadiya(1,'06:45','18:10'),/required/);assert.throws(()=>computeChoghadiya(9,'06:45','18:10','06:46'),/dayOfWeek/);assert.throws(()=>computeChoghadiya(1,'06:45','05:00','06:46'),/range/);});
