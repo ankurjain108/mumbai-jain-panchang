@@ -2,7 +2,7 @@ name: Quality checks
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, refactor/production-hardening]
 jobs:
   verify:
     runs-on: ubuntu-latest
