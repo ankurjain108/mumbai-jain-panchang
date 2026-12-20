@@ -125,7 +125,7 @@ function buildIcs(mode) {
       lines.push(`DTSTAMP:${dtStamp}`);
       lines.push(`DTSTART;VALUE=DATE:${r.stamp}`);
       lines.push(foldIcsLine(`SUMMARY:${escapeIcsText(summary)}`));
-      lines.push(foldIcsLine(`DESCRIPTION:${escapeIcsText(`वीर निर्वाण संवत: ${r.vns}\nतिथि: ${r.tithiLine}\nसूर्योदय: ${r.sunrise} • सूर्यास्त: ${r.sunset}${r.events.length > 0 ? `\nपर्व/कल्याणक: ${r.events.join(' • ')}` : ''}`)}`));
+      lines.push(foldIcsLine(`DESCRIPTION:${escapeIcsText(`वीर निर्वाण संवत: ${r.vns}\nतिथि: ${r.tithiLine}${r.events.length > 0 ? `\nपर्व/कल्याणक: ${r.events.join(' • ')}` : ''}`)}`));
       lines.push('STATUS:CONFIRMED');
       lines.push('END:VEVENT');
     }

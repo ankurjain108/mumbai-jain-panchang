@@ -7,4645 +7,4217 @@ X-WR-CALNAME:Mumbai Jain Panchang (Detailed)
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
 UID:mjp-detailed-20261110@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261110
 SUMMARY:[का. शु. १] नूतन वर्ष (वीर नि
  र्वाण संवत 2553)
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल प्रतिपदा\nस
- ूर्योदय: 6:43 AM • सूर्यास्त: 6:00 PM\n
- पर्व/कल्याणक: नूतन वर्ष (वीर 
- निर्वाण संवत 2553)
+ ि: कार्तिक शुक्ल प्रतिपदा\nप
+ र्व/कल्याणक: नूतन वर्ष (वीर न
+ िर्वाण संवत 2553)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261111@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261111
 SUMMARY:[का. शु. २] भाई दूज • श्री पु
  ष्पदंत ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल द्वितीया\nस
- ूर्योदय: 6:44 AM • सूर्यास्त: 6:00 PM\n
- पर्व/कल्याणक: भाई दूज • श्री 
- पुष्पदंत ज्ञान कल्याणक
+ ि: कार्तिक शुक्ल द्वितीया\nप
+ र्व/कल्याणक: भाई दूज • श्री प
+ ुष्पदंत ज्ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261112@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261112
 SUMMARY:का. शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल तृतीया\nसूर
- ्योदय: 6:45 AM • सूर्यास्त: 5:59 PM
+ ि: कार्तिक शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261113@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261113
 SUMMARY:का. शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल चतुर्थी\nसू
- र्योदय: 6:45 AM • सूर्यास्त: 5:59 PM
+ ि: कार्तिक शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261114@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261114
 SUMMARY:[का. शु. ५] ज्ञान पंचमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल पंचमी\nसूर्
- योदय: 6:46 AM • सूर्यास्त: 5:59 PM\nपर्
- व/कल्याणक: ज्ञान पंचमी
+ ि: कार्तिक शुक्ल पंचमी\nपर्व/
+ कल्याणक: ज्ञान पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261115@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261115
 SUMMARY:[का. शु. ६] श्री नेमिनाथ गर्
  भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल षष्ठी\nसूर्
- योदय: 6:46 AM • सूर्यास्त: 5:59 PM\nपर्
- व/कल्याणक: श्री नेमिनाथ गर्भ
-  कल्याणक
+ ि: कार्तिक शुक्ल षष्ठी\nपर्व/
+ कल्याणक: श्री नेमिनाथ गर्भ क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261116@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261116
 SUMMARY:का. शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल सप्तमी\nसूर
- ्योदय: 6:47 AM • सूर्यास्त: 5:59 PM
+ ि: कार्तिक शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261117@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261117
 SUMMARY:[का. शु. ८] अष्टमी • अष्टान्
  हिका प्रारंभ
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल अष्टमी\nसूर
- ्योदय: 6:47 AM • सूर्यास्त: 5:58 PM\nपर
- ्व/कल्याणक: अष्टमी • अष्टान्
- हिका प्रारंभ
+ ि: कार्तिक शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी • अष्टान्ह
+ िका प्रारंभ
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261118@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261118
 SUMMARY:का. शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल नवमी\nसूर्य
- ोदय: 6:48 AM • सूर्यास्त: 5:58 PM
+ ि: कार्तिक शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261119@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261119
 SUMMARY:का. शु. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल दशमी\nसूर्य
- ोदय: 6:48 AM • सूर्यास्त: 5:58 PM
+ ि: कार्तिक शुक्ल दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261120@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261120
 SUMMARY:का. शु. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल एकादशी\nसूर
- ्योदय: 6:49 AM • सूर्यास्त: 5:58 PM
+ ि: कार्तिक शुक्ल एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261121@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261121
 SUMMARY:[का. शु. १२] श्री अरनाथ ज्ञा
  न कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल द्वादशी\nसू
- र्योदय: 6:50 AM • सूर्यास्त: 5:58 PM\nप
- र्व/कल्याणक: श्री अरनाथ ज्ञा
- न कल्याणक
+ ि: कार्तिक शुक्ल द्वादशी\nपर
+ ्व/कल्याणक: श्री अरनाथ ज्ञान
+  कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261122@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261122
 SUMMARY:का. शु. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल त्रयोदशी\nस
- ूर्योदय: 6:50 AM • सूर्यास्त: 5:58 PM
+ ि: कार्तिक शुक्ल त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261123@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261123
 SUMMARY:[का. शु. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल चतुर्दशी\nस
- ूर्योदय: 6:51 AM • सूर्यास्त: 5:58 PM\n
- पर्व/कल्याणक: चतुर्दशी
+ ि: कार्तिक शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261124@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261124
 SUMMARY:[का. शु. १५] कार्तिक पूर्णि
  मा • अष्टान्हिका पूर्ण • श्र
  ी संभवनाथ जन्म कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक शुक्ल पूर्णिमा\nस
- ूर्योदय: 6:51 AM • सूर्यास्त: 5:58 PM\n
- पर्व/कल्याणक: कार्तिक पूर्ण
- िमा • अष्टान्हिका पूर्ण • श्
- री संभवनाथ जन्म कल्याणक
+ ि: कार्तिक शुक्ल पूर्णिमा\nप
+ र्व/कल्याणक: कार्तिक पूर्णि
+ मा • अष्टान्हिका पूर्ण • श्र
+ ी संभवनाथ जन्म कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261125@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261125
 SUMMARY:मार्ग. कृ. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष कृष्ण प्रतिपद
- ा\nसूर्योदय: 6:52 AM • सूर्यास्त: 5:
- 58 PM
+ ा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261126@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261126
 SUMMARY:मार्ग. कृ. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष कृष्ण द्वितीय
- ा\nसूर्योदय: 6:53 AM • सूर्यास्त: 5:
- 58 PM
+ ा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261127@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261127
 SUMMARY:मार्ग. कृ. ३-४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष कृष्ण तृतीया\n
- सूर्योदय: 6:53 AM • सूर्यास्त: 5:58 PM
+ ि: मार्गशीर्ष कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261128@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261128
 SUMMARY:मार्ग. कृ. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष कृष्ण पंचमी\nस
- ूर्योदय: 6:54 AM • सूर्यास्त: 5:58 PM
+ ि: मार्गशीर्ष कृष्ण पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261129@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261129
 SUMMARY:मार्ग. कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष कृष्ण षष्ठी\nस
- ूर्योदय: 6:54 AM • सूर्यास्त: 5:58 PM
+ ि: मार्गशीर्ष कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261130@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261130
 SUMMARY:मार्ग. कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष कृष्ण सप्तमी\n
- सूर्योदय: 6:55 AM • सूर्यास्त: 5:58 PM
+ ि: मार्गशीर्ष कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261201@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261201
 SUMMARY:[मार्ग. कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष कृष्ण अष्टमी\n
- सूर्योदय: 6:56 AM • सूर्यास्त: 5:58 PM
- \nपर्व/कल्याणक: अष्टमी
+ पर्व/कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261202@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261202
 SUMMARY:मार्ग. कृ. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष कृष्ण नवमी\nसू
- र्योदय: 6:56 AM • सूर्यास्त: 5:58 PM
+ ि: मार्गशीर्ष कृष्ण नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261203@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:[मार्ग. कृ. १०] श्री महावीर 
  तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष कृष्ण दशमी\nसू
- र्योदय: 6:57 AM • सूर्यास्त: 5:58 PM\nप
- र्व/कल्याणक: श्री महावीर तप 
- कल्याणक
+ ि: मार्गशीर्ष कृष्ण दशमी\nपर
+ ्व/कल्याणक: श्री महावीर तप क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261204@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261204
 SUMMARY:मार्ग. कृ. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष कृष्ण एकादशी\n
- सूर्योदय: 6:58 AM • सूर्यास्त: 5:59 PM
+ ि: मार्गशीर्ष कृष्ण एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261205@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261205
 SUMMARY:मार्ग. कृ. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष कृष्ण द्वादशी\
- nसूर्योदय: 6:58 AM • सूर्यास्त: 5:59 P
- M
+ ि: मार्गशीर्ष कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261206@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261206
 SUMMARY:मार्ग. कृ. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष कृष्ण त्रयोदश
- ी\nसूर्योदय: 6:59 AM • सूर्यास्त: 5:
- 59 PM
+ ी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261207@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261207
 SUMMARY:[मार्ग. कृ. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष कृष्ण चतुर्दश
- ी\nसूर्योदय: 6:59 AM • सूर्यास्त: 5:
- 59 PM\nपर्व/कल्याणक: चतुर्दशी
+ ी\nपर्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261208@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261208
 SUMMARY:मार्ग. कृ. १५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष कृष्ण अमावस्य
- ा\nसूर्योदय: 7:00 AM • सूर्यास्त: 5:
- 59 PM
+ ा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261209@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261209
 SUMMARY:[मार्ग. शु. १] श्री पुष्पदं
  त जन्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष शुक्ल प्रतिपद
- ा\nसूर्योदय: 7:01 AM • सूर्यास्त: 6:
- 00 PM\nपर्व/कल्याणक: श्री पुष्पद
+ ा\nपर्व/कल्याणक: श्री पुष्पद
  ंत जन्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261210@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261210
 SUMMARY:मार्ग. शु. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष शुक्ल प्रतिपद
- ा\nसूर्योदय: 7:01 AM • सूर्यास्त: 6:
- 00 PM
+ ा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261211@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261211
 SUMMARY:मार्ग. शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष शुक्ल द्वितीय
- ा\nसूर्योदय: 7:02 AM • सूर्यास्त: 6:
- 00 PM
+ ा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261212@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:मार्ग. शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष शुक्ल तृतीया\n
- सूर्योदय: 7:02 AM • सूर्यास्त: 6:01 PM
+ ि: मार्गशीर्ष शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261213@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:मार्ग. शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष शुक्ल चतुर्थी\
- nसूर्योदय: 7:03 AM • सूर्यास्त: 6:01 P
- M
+ ि: मार्गशीर्ष शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261214@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:मार्ग. शु. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष शुक्ल पंचमी\nस
- ूर्योदय: 7:04 AM • सूर्यास्त: 6:01 PM
+ ि: मार्गशीर्ष शुक्ल पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261215@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:मार्ग. शु. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष शुक्ल षष्ठी\nस
- ूर्योदय: 7:04 AM • सूर्यास्त: 6:02 PM
+ ि: मार्गशीर्ष शुक्ल षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261216@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:मार्ग. शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष शुक्ल सप्तमी\n
- सूर्योदय: 7:05 AM • सूर्यास्त: 6:02 PM
+ ि: मार्गशीर्ष शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261217@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261217
 SUMMARY:[मार्ग. शु. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष शुक्ल अष्टमी\n
- सूर्योदय: 7:05 AM • सूर्यास्त: 6:03 PM
- \nपर्व/कल्याणक: अष्टमी
+ पर्व/कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261218@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:मार्ग. शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष शुक्ल नवमी\nसू
- र्योदय: 7:06 AM • सूर्यास्त: 6:03 PM
+ ि: मार्गशीर्ष शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261219@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:[मार्ग. शु. १०] श्री अरनाथ त
  प कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष शुक्ल दशमी\nसू
- र्योदय: 7:06 AM • सूर्यास्त: 6:04 PM\nप
- र्व/कल्याणक: श्री अरनाथ तप क
- ल्याणक
+ ि: मार्गशीर्ष शुक्ल दशमी\nपर
+ ्व/कल्याणक: श्री अरनाथ तप कल
+ ्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261220@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261220
 SUMMARY:[मार्ग. शु. ११] श्री मल्लिन
  ाथ जन्म एवं तप कल्याणक • श्र
  ी नमिनाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष शुक्ल एकादशी\n
- सूर्योदय: 7:07 AM • सूर्यास्त: 6:04 PM
- \nपर्व/कल्याणक: श्री मल्लिना
- थ जन्म एवं तप कल्याणक • श्री 
- नमिनाथ ज्ञान कल्याणक
+ पर्व/कल्याणक: श्री मल्लिनाथ 
+ जन्म एवं तप कल्याणक • श्री न
+ मिनाथ ज्ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261221@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:मार्ग. शु. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: मार्गशीर्ष शुक्ल द्वादशी\
- nसूर्योदय: 7:07 AM • सूर्यास्त: 6:05 P
- M
+ ि: मार्गशीर्ष शुक्ल द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261222@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261222
 SUMMARY:मार्ग. शु. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष शुक्ल त्रयोदश
- ी\nसूर्योदय: 7:08 AM • सूर्यास्त: 6:
- 05 PM
+ ी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261223@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261223
 SUMMARY:[मार्ग. शु. १४-१५] चतुर्दशी 
  • श्री संभवनाथ तप कल्याणक • 
  श्री अरनाथ जन्म कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
  ि: मार्गशीर्ष शुक्ल चतुर्दश
- ी\nसूर्योदय: 7:08 AM • सूर्यास्त: 6:
- 06 PM\nपर्व/कल्याणक: चतुर्दशी • 
- श्री संभवनाथ तप कल्याणक • श्
- री अरनाथ जन्म कल्याणक
+ ी\nपर्व/कल्याणक: चतुर्दशी • श
+ ्री संभवनाथ तप कल्याणक • श्र
+ ी अरनाथ जन्म कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261224@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261224
 SUMMARY:पौष कृ. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण प्रतिपदा\nसूर्य
- ोदय: 7:09 AM • सूर्यास्त: 6:06 PM
+ ि: पौष कृष्ण प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261225@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261225
 SUMMARY:[पौष कृ. २] श्री मल्लिनाथ ज
  ्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण द्वितीया\nसूर्य
- ोदय: 7:09 AM • सूर्यास्त: 6:07 PM\nपर्व/
- कल्याणक: श्री मल्लिनाथ ज्ञा
- न कल्याणक
+ ि: पौष कृष्ण द्वितीया\nपर्व/क
+ ल्याणक: श्री मल्लिनाथ ज्ञान 
+ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261226@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:पौष कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण तृतीया\nसूर्योद
- य: 7:10 AM • सूर्यास्त: 6:07 PM
+ ि: पौष कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261227@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261227
 SUMMARY:पौष कृ. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण चतुर्थी\nसूर्यो
- दय: 7:10 AM • सूर्यास्त: 6:08 PM
+ ि: पौष कृष्ण चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261228@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:पौष कृ. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण पंचमी\nसूर्योदय: 
- 7:11 AM • सूर्यास्त: 6:08 PM
+ ि: पौष कृष्ण पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261229@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261229
 SUMMARY:पौष कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण षष्ठी\nसूर्योदय: 
- 7:11 AM • सूर्यास्त: 6:09 PM
+ ि: पौष कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261230@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:पौष कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण सप्तमी\nसूर्योद
- य: 7:11 AM • सूर्यास्त: 6:09 PM
+ ि: पौष कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20261231@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:[पौष कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण अष्टमी\nसूर्योद
- य: 7:11 AM • सूर्यास्त: 6:10 PM\nपर्व/कल
- ्याणक: अष्टमी
+ ि: पौष कृष्ण अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270101@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270101
 SUMMARY:पौष कृ. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण नवमी\nसूर्योदय: 7:1
- 1 AM • सूर्यास्त: 6:12 PM
+ ि: पौष कृष्ण नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270102@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270102
 SUMMARY:पौष कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण दशमी\nसूर्योदय: 7:1
- 1 AM • सूर्यास्त: 6:13 PM
+ ि: पौष कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270103@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270103
 SUMMARY:[पौष कृ. ११] श्री चंद्रप्रभ
   जन्म एवं तप कल्याणक • श्री प
  ार्श्वनाथ जन्म एवं तप कल्या
  णक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण एकादशी\nसूर्योद
- य: 7:12 AM • सूर्यास्त: 6:13 PM\nपर्व/कल
- ्याणक: श्री चंद्रप्रभ जन्म ए
- वं तप कल्याणक • श्री पार्श्व
- नाथ जन्म एवं तप कल्याणक
+ ि: पौष कृष्ण एकादशी\nपर्व/कल्
+ याणक: श्री चंद्रप्रभ जन्म एव
+ ं तप कल्याणक • श्री पार्श्वन
+ ाथ जन्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270104@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:पौष कृ. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण द्वादशी\nसूर्यो
- दय: 7:12 AM • सूर्यास्त: 6:14 PM
+ ि: पौष कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270105@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:पौष कृ. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण त्रयोदशी\nसूर्य
- ोदय: 7:12 AM • सूर्यास्त: 6:14 PM
+ ि: पौष कृष्ण त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270106@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:[पौष कृ. १४] चतुर्दशी • श्र
  ी शीतलनाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण चतुर्दशी\nसूर्य
- ोदय: 7:13 AM • सूर्यास्त: 6:15 PM\nपर्व/
- कल्याणक: चतुर्दशी • श्री शीत
- लनाथ ज्ञान कल्याणक
+ ि: पौष कृष्ण चतुर्दशी\nपर्व/क
+ ल्याणक: चतुर्दशी • श्री शीतल
+ नाथ ज्ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270107@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:पौष कृ. १५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष कृष्ण अमावस्या\nसूर्य
- ोदय: 7:13 AM • सूर्यास्त: 6:16 PM
+ ि: पौष कृष्ण अमावस्या
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270108@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:पौष शु. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल प्रतिपदा\nसूर्य
- ोदय: 7:13 AM • सूर्यास्त: 6:16 PM
+ ि: पौष शुक्ल प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270109@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270109
 SUMMARY:पौष शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल द्वितीया\nसूर्य
- ोदय: 7:13 AM • सूर्यास्त: 6:17 PM
+ ि: पौष शुक्ल द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270110@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:पौष शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल तृतीया\nसूर्योद
- य: 7:14 AM • सूर्यास्त: 6:18 PM
+ ि: पौष शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270111@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:पौष शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल तृतीया\nसूर्योद
- य: 7:14 AM • सूर्यास्त: 6:18 PM
+ ि: पौष शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270112@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:पौष शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल चतुर्थी\nसूर्यो
- दय: 7:14 AM • सूर्यास्त: 6:19 PM
+ ि: पौष शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270113@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:पौष शु. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल पंचमी\nसूर्योदय: 
- 7:14 AM • सूर्यास्त: 6:20 PM
+ ि: पौष शुक्ल पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270114@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:[पौष शु. ६] देवदर्शन दिवस (म
  कर संक्रांति)
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल षष्ठी\nसूर्योदय: 
- 7:14 AM • सूर्यास्त: 6:20 PM\nपर्व/कल्
- याणक: देवदर्शन दिवस (मकर संक
- ्रांति)
+ ि: पौष शुक्ल षष्ठी\nपर्व/कल्य
+ ाणक: देवदर्शन दिवस (मकर संक्
+ रांति)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270115@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:पौष शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल सप्तमी\nसूर्योद
- य: 7:14 AM • सूर्यास्त: 6:21 PM
+ ि: पौष शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270116@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:[पौष शु. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल अष्टमी\nसूर्योद
- य: 7:14 AM • सूर्यास्त: 6:22 PM\nपर्व/कल
- ्याणक: अष्टमी
+ ि: पौष शुक्ल अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270117@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270117
 SUMMARY:पौष शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल नवमी\nसूर्योदय: 7:1
- 4 AM • सूर्यास्त: 6:22 PM
+ ि: पौष शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270118@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:[पौष शु. १०-११] श्री अजितना
  थ ज्ञान कल्याणक • श्री शांति
  नाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल दशमी\nसूर्योदय: 7:1
- 4 AM • सूर्यास्त: 6:23 PM\nपर्व/कल्य
- ाणक: श्री अजितनाथ ज्ञान कल्य
- ाणक • श्री शांतिनाथ ज्ञान कल
- ्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270119@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270119
-SUMMARY:पौष शु. १२
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल द्वादशी\nसूर्यो
- दय: 7:14 AM • सूर्यास्त: 6:23 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270120@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270120
-SUMMARY:पौष शु. १३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल त्रयोदशी\nसूर्य
- ोदय: 7:14 AM • सूर्यास्त: 6:24 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270121@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270121
-SUMMARY:[पौष शु. १४] चतुर्दशी • श्र
- ी अभिनंदननाथ ज्ञान कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल चतुर्दशी\nसूर्य
- ोदय: 7:14 AM • सूर्यास्त: 6:25 PM\nपर्व/
- कल्याणक: चतुर्दशी • श्री अभि
- नंदननाथ ज्ञान कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270122@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270122
-SUMMARY:[पौष शु. १५] श्री धर्मनाथ ज
- ्ञान कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: पौष शुक्ल पूर्णिमा\nसूर्य
- ोदय: 7:14 AM • सूर्यास्त: 6:25 PM\nपर्व/
- कल्याणक: श्री धर्मनाथ ज्ञान 
- कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270123@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270123
-SUMMARY:माघ कृ. १
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण प्रतिपदा\nसूर्य
- ोदय: 7:14 AM • सूर्यास्त: 6:26 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270124@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270124
-SUMMARY:माघ कृ. २-३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण द्वितीया\nसूर्य
- ोदय: 7:14 AM • सूर्यास्त: 6:27 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270125@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270125
-SUMMARY:माघ कृ. ४
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण चतुर्थी\nसूर्यो
- दय: 7:14 AM • सूर्यास्त: 6:27 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270126@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270126
-SUMMARY:माघ कृ. ५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण पंचमी\nसूर्योदय: 
- 7:14 AM • सूर्यास्त: 6:28 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270127@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270127
-SUMMARY:[माघ कृ. ६] श्री पद्मप्रभ ग
- र्भ कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण षष्ठी\nसूर्योदय: 
- 7:14 AM • सूर्यास्त: 6:28 PM\nपर्व/कल्
- याणक: श्री पद्मप्रभ गर्भ कल्
+ ि: पौष शुक्ल दशमी\nपर्व/कल्या
+ णक: श्री अजितनाथ ज्ञान कल्या
+ णक • श्री शांतिनाथ ज्ञान कल्
  याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mjp-detailed-20270119@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:पौष शु. १२
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष शुक्ल द्वादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270120@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:पौष शु. १३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष शुक्ल त्रयोदशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270121@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:[पौष शु. १४] चतुर्दशी • श्र
+ ी अभिनंदननाथ ज्ञान कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष शुक्ल चतुर्दशी\nपर्व/क
+ ल्याणक: चतुर्दशी • श्री अभिन
+ ंदननाथ ज्ञान कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270122@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:[पौष शु. १५] श्री धर्मनाथ ज
+ ्ञान कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष शुक्ल पूर्णिमा\nपर्व/क
+ ल्याणक: श्री धर्मनाथ ज्ञान क
+ ल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270123@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:माघ कृ. १
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ कृष्ण प्रतिपदा
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270124@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270124
+SUMMARY:माघ कृ. २-३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ कृष्ण द्वितीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270125@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:माघ कृ. ४
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ कृष्ण चतुर्थी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270126@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:माघ कृ. ५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ कृष्ण पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270127@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:[माघ कृ. ६] श्री पद्मप्रभ ग
+ र्भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ कृष्ण षष्ठी\nपर्व/कल्य
+ ाणक: श्री पद्मप्रभ गर्भ कल्य
+ ाणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mjp-detailed-20270128@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:माघ कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण सप्तमी\nसूर्योद
- य: 7:13 AM • सूर्यास्त: 6:29 PM
+ ि: माघ कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270129@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:[माघ कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण अष्टमी\nसूर्योद
- य: 7:13 AM • सूर्यास्त: 6:29 PM\nपर्व/कल
- ्याणक: अष्टमी
+ ि: माघ कृष्ण अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270130@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:माघ कृ. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण नवमी\nसूर्योदय: 7:1
- 3 AM • सूर्यास्त: 6:30 PM
+ ि: माघ कृष्ण नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270131@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:माघ कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण दशमी\nसूर्योदय: 7:1
- 3 AM • सूर्यास्त: 6:31 PM
+ ि: माघ कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270201@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:माघ कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण दशमी\nसूर्योदय: 7:1
- 2 AM • सूर्यास्त: 6:31 PM
+ ि: माघ कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270202@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:माघ कृ. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण एकादशी\nसूर्योद
- य: 7:12 AM • सूर्यास्त: 6:32 PM
+ ि: माघ कृष्ण एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270203@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:[माघ कृ. १२] श्री शीतलनाथ ज
  न्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण द्वादशी\nसूर्यो
- दय: 7:12 AM • सूर्यास्त: 6:32 PM\nपर्व/क
- ल्याणक: श्री शीतलनाथ जन्म एव
- ं तप कल्याणक
+ ि: माघ कृष्ण द्वादशी\nपर्व/कल
+ ्याणक: श्री शीतलनाथ जन्म एवं
+  तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270204@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:माघ कृ. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण त्रयोदशी\nसूर्य
- ोदय: 7:11 AM • सूर्यास्त: 6:33 PM
+ ि: माघ कृष्ण त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270205@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:[माघ कृ. १४] चतुर्दशी • श्र
  ी आदिनाथ मोक्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण चतुर्दशी\nसूर्य
- ोदय: 7:11 AM • सूर्यास्त: 6:33 PM\nपर्व/
- कल्याणक: चतुर्दशी • श्री आदि
- नाथ मोक्ष कल्याणक
+ ि: माघ कृष्ण चतुर्दशी\nपर्व/क
+ ल्याणक: चतुर्दशी • श्री आदिन
+ ाथ मोक्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270206@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270206
 SUMMARY:[माघ कृ. १५] श्री श्रेयांसन
  ाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ कृष्ण अमावस्या\nसूर्य
- ोदय: 7:11 AM • सूर्यास्त: 6:34 PM\nपर्व/
- कल्याणक: श्री श्रेयांसनाथ ज
- ्ञान कल्याणक
+ ि: माघ कृष्ण अमावस्या\nपर्व/क
+ ल्याणक: श्री श्रेयांसनाथ ज्
+ ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270207@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270207
 SUMMARY:माघ शु. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल प्रतिपदा\nसूर्य
- ोदय: 7:10 AM • सूर्यास्त: 6:34 PM
+ ि: माघ शुक्ल प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270208@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:[माघ शु. २] श्री वासुपूज्य 
  ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल द्वितीया\nसूर्य
- ोदय: 7:10 AM • सूर्यास्त: 6:35 PM\nपर्व/
- कल्याणक: श्री वासुपूज्य ज्ञ
- ान कल्याणक
+ ि: माघ शुक्ल द्वितीया\nपर्व/क
+ ल्याणक: श्री वासुपूज्य ज्ञा
+ न कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270209@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270209
 SUMMARY:माघ शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल तृतीया\nसूर्योद
- य: 7:10 AM • सूर्यास्त: 6:35 PM
+ ि: माघ शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270210@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270210
 SUMMARY:[माघ शु. ४] दशलक्षण व्रत प्
  रारंभ • श्री विमलनाथ जन्म एव
  ं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल चतुर्थी\nसूर्यो
- दय: 7:09 AM • सूर्यास्त: 6:36 PM\nपर्व/क
- ल्याणक: दशलक्षण व्रत प्रारं
- भ • श्री विमलनाथ जन्म एवं तप 
- कल्याणक
+ ि: माघ शुक्ल चतुर्थी\nपर्व/कल
+ ्याणक: दशलक्षण व्रत प्रारंभ 
+ • श्री विमलनाथ जन्म एवं तप क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270211@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:माघ शु. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल पंचमी\nसूर्योदय: 
- 7:09 AM • सूर्यास्त: 6:36 PM
+ ि: माघ शुक्ल पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270212@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270212
 SUMMARY:[माघ शु. ६] श्री विमलनाथ ज्
  ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल षष्ठी\nसूर्योदय: 
- 7:08 AM • सूर्यास्त: 6:37 PM\nपर्व/कल्
- याणक: श्री विमलनाथ ज्ञान कल्
- याणक
+ ि: माघ शुक्ल षष्ठी\nपर्व/कल्य
+ ाणक: श्री विमलनाथ ज्ञान कल्य
+ ाणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270213@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270213
 SUMMARY:माघ शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल सप्तमी\nसूर्योद
- य: 7:08 AM • सूर्यास्त: 6:37 PM
+ ि: माघ शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270214@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270214
 SUMMARY:[माघ शु. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल अष्टमी\nसूर्योद
- य: 7:07 AM • सूर्यास्त: 6:38 PM\nपर्व/कल
- ्याणक: अष्टमी
+ ि: माघ शुक्ल अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270215@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:[माघ शु. ९] श्री अजितनाथ तप 
  कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल नवमी\nसूर्योदय: 7:0
- 7 AM • सूर्यास्त: 6:38 PM\nपर्व/कल्य
- ाणक: श्री अजितनाथ तप कल्याणक
+ ि: माघ शुक्ल नवमी\nपर्व/कल्या
+ णक: श्री अजितनाथ तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270216@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:[माघ शु. १०] श्री अजितनाथ ज
  न्म कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल दशमी\nसूर्योदय: 7:0
- 6 AM • सूर्यास्त: 6:39 PM\nपर्व/कल्य
- ाणक: श्री अजितनाथ जन्म कल्या
- णक
+ ि: माघ शुक्ल दशमी\nपर्व/कल्या
+ णक: श्री अजितनाथ जन्म कल्याण
+ क
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270217@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:माघ शु. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल एकादशी\nसूर्योद
- य: 7:06 AM • सूर्यास्त: 6:39 PM
+ ि: माघ शुक्ल एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270218@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:[माघ शु. १२] श्री अभिनंदनना
  थ जन्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल द्वादशी\nसूर्यो
- दय: 7:05 AM • सूर्यास्त: 6:40 PM\nपर्व/क
- ल्याणक: श्री अभिनंदननाथ जन्
- म एवं तप कल्याणक
+ ि: माघ शुक्ल द्वादशी\nपर्व/कल
+ ्याणक: श्री अभिनंदननाथ जन्म 
+ एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270219@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:[माघ शु. १३-१४] चतुर्दशी • द
  शलक्षण व्रत पूर्ण • श्री धर्
  मनाथ जन्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल त्रयोदशी\nसूर्य
- ोदय: 7:04 AM • सूर्यास्त: 6:40 PM\nपर्व/
- कल्याणक: चतुर्दशी • दशलक्षण 
- व्रत पूर्ण • श्री धर्मनाथ जन
- ्म एवं तप कल्याणक
+ ि: माघ शुक्ल त्रयोदशी\nपर्व/क
+ ल्याणक: चतुर्दशी • दशलक्षण व
+ ्रत पूर्ण • श्री धर्मनाथ जन्
+ म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270220@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:माघ शु. १५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: माघ शुक्ल पूर्णिमा\nसूर्य
- ोदय: 7:04 AM • सूर्यास्त: 6:40 PM
+ ि: माघ शुक्ल पूर्णिमा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270221@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:फा. कृ. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण प्रतिपदा\nस
- ूर्योदय: 7:03 AM • सूर्यास्त: 6:41 PM
+ ि: फाल्गुन कृष्ण प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270222@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:फा. कृ. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण द्वितीया\nस
- ूर्योदय: 7:03 AM • सूर्यास्त: 6:41 PM
+ ि: फाल्गुन कृष्ण द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270223@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:फा. कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण तृतीया\nसूर
- ्योदय: 7:02 AM • सूर्यास्त: 6:42 PM
+ ि: फाल्गुन कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270224@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270224
 SUMMARY:[फा. कृ. ४] श्री पद्मप्रभ मो
  क्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण चतुर्थी\nसू
- र्योदय: 7:01 AM • सूर्यास्त: 6:42 PM\nप
- र्व/कल्याणक: श्री पद्मप्रभ म
- ोक्ष कल्याणक
+ ि: फाल्गुन कृष्ण चतुर्थी\nपर
+ ्व/कल्याणक: श्री पद्मप्रभ मो
+ क्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270225@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:फा. कृ. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण पंचमी\nसूर्
- योदय: 7:01 AM • सूर्यास्त: 6:42 PM
+ ि: फाल्गुन कृष्ण पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270226@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270226
 SUMMARY:[फा. कृ. ६] श्री सुपार्श्वन
  ाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण षष्ठी\nसूर्
- योदय: 7:00 AM • सूर्यास्त: 6:43 PM\nपर्
- व/कल्याणक: श्री सुपार्श्वना
- थ ज्ञान कल्याणक
+ ि: फाल्गुन कृष्ण षष्ठी\nपर्व/
+ कल्याणक: श्री सुपार्श्वनाथ 
+ ज्ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270227@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:[फा. कृ. ७] श्री सुपार्श्वन
  ाथ मोक्ष कल्याणक • श्री चंद्
  रप्रभ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण सप्तमी\nसूर
- ्योदय: 6:59 AM • सूर्यास्त: 6:43 PM\nपर
- ्व/कल्याणक: श्री सुपार्श्वन
- ाथ मोक्ष कल्याणक • श्री चंद्
- रप्रभ ज्ञान कल्याणक
+ ि: फाल्गुन कृष्ण सप्तमी\nपर्
+ व/कल्याणक: श्री सुपार्श्वना
+ थ मोक्ष कल्याणक • श्री चंद्र
+ प्रभ ज्ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270228@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:[फा. कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण अष्टमी\nसूर
- ्योदय: 6:58 AM • सूर्यास्त: 6:43 PM\nपर
- ्व/कल्याणक: अष्टमी
+ ि: फाल्गुन कृष्ण अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270301@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:[फा. कृ. ९] श्री पुष्पदंत गर
  ्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण नवमी\nसूर्य
- ोदय: 6:58 AM • सूर्यास्त: 6:44 PM\nपर्व/
- कल्याणक: श्री पुष्पदंत गर्भ 
- कल्याणक
+ ि: फाल्गुन कृष्ण नवमी\nपर्व/क
+ ल्याणक: श्री पुष्पदंत गर्भ क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270302@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270302
 SUMMARY:फा. कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण दशमी\nसूर्य
- ोदय: 6:57 AM • सूर्यास्त: 6:44 PM
+ ि: फाल्गुन कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270303@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270303
 SUMMARY:[फा. कृ. ११] श्री आदिनाथ ज्ञ
  ान कल्याणक • श्री श्रेयांसन
  ाथ जन्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण एकादशी\nसूर
- ्योदय: 6:56 AM • सूर्यास्त: 6:44 PM\nपर
- ्व/कल्याणक: श्री आदिनाथ ज्ञा
- न कल्याणक • श्री श्रेयांसना
- थ जन्म एवं तप कल्याणक
+ ि: फाल्गुन कृष्ण एकादशी\nपर्
+ व/कल्याणक: श्री आदिनाथ ज्ञान
+  कल्याणक • श्री श्रेयांसनाथ 
+ जन्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270304@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:[फा. कृ. १२] श्री मुनिसुव्र
  तनाथ मोक्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण द्वादशी\nसू
- र्योदय: 6:56 AM • सूर्यास्त: 6:45 PM\nप
- र्व/कल्याणक: श्री मुनिसुव्र
- तनाथ मोक्ष कल्याणक
+ ि: फाल्गुन कृष्ण द्वादशी\nपर
+ ्व/कल्याणक: श्री मुनिसुव्रत
+ नाथ मोक्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270305@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270305
 SUMMARY:फा. कृ. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण द्वादशी\nसू
- र्योदय: 6:55 AM • सूर्यास्त: 6:45 PM
+ ि: फाल्गुन कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270306@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270306
 SUMMARY:फा. कृ. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण त्रयोदशी\nस
- ूर्योदय: 6:54 AM • सूर्यास्त: 6:45 PM
+ ि: फाल्गुन कृष्ण त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270307@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270307
 SUMMARY:[फा. कृ. १४] चतुर्दशी • श्री 
  वासुपूज्य जन्म एवं तप कल्या
  णक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण चतुर्दशी\nस
- ूर्योदय: 6:53 AM • सूर्यास्त: 6:46 PM\n
- पर्व/कल्याणक: चतुर्दशी • श्र
- ी वासुपूज्य जन्म एवं तप कल्य
- ाणक
+ ि: फाल्गुन कृष्ण चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी • श्री
+  वासुपूज्य जन्म एवं तप कल्या
+ णक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270308@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270308
 SUMMARY:फा. कृ. १५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन कृष्ण अमावस्या\nस
- ूर्योदय: 6:53 AM • सूर्यास्त: 6:46 PM
+ ि: फाल्गुन कृष्ण अमावस्या
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270309@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270309
 SUMMARY:फा. शु. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल प्रतिपदा\nस
- ूर्योदय: 6:52 AM • सूर्यास्त: 6:46 PM
+ ि: फाल्गुन शुक्ल प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270310@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:फा. शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल द्वितीया\nस
- ूर्योदय: 6:51 AM • सूर्यास्त: 6:46 PM
+ ि: फाल्गुन शुक्ल द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270311@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270311
 SUMMARY:[फा. शु. ३] श्री अरनाथ गर्भ क
  ल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल तृतीया\nसूर
- ्योदय: 6:50 AM • सूर्यास्त: 6:47 PM\nपर
- ्व/कल्याणक: श्री अरनाथ गर्भ 
- कल्याणक
+ ि: फाल्गुन शुक्ल तृतीया\nपर्
+ व/कल्याणक: श्री अरनाथ गर्भ क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270312@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:फा. शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल चतुर्थी\nसू
- र्योदय: 6:49 AM • सूर्यास्त: 6:47 PM
+ ि: फाल्गुन शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270313@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270313
 SUMMARY:[फा. शु. ५] श्री मल्लिनाथ मो
  क्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल पंचमी\nसूर्
- योदय: 6:49 AM • सूर्यास्त: 6:47 PM\nपर्
- व/कल्याणक: श्री मल्लिनाथ मोक
- ्ष कल्याणक
+ ि: फाल्गुन शुक्ल पंचमी\nपर्व/
+ कल्याणक: श्री मल्लिनाथ मोक्
+ ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270314@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270314
 SUMMARY:फा. शु. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल षष्ठी\nसूर्
- योदय: 6:48 AM • सूर्यास्त: 6:48 PM
+ ि: फाल्गुन शुक्ल षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270315@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270315
 SUMMARY:[फा. शु. ७] अष्टान्हिका प्र
  ारंभ • श्री चंद्रप्रभ मोक्ष 
  कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल सप्तमी\nसूर
- ्योदय: 6:47 AM • सूर्यास्त: 6:48 PM\nपर
- ्व/कल्याणक: अष्टान्हिका प्र
- ारंभ • श्री चंद्रप्रभ मोक्ष 
- कल्याणक
+ ि: फाल्गुन शुक्ल सप्तमी\nपर्
+ व/कल्याणक: अष्टान्हिका प्रा
+ रंभ • श्री चंद्रप्रभ मोक्ष क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270316@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270316
 SUMMARY:[फा. शु. ८-९] अष्टमी • श्री स
  ंभवनाथ गर्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल अष्टमी\nसूर
- ्योदय: 6:46 AM • सूर्यास्त: 6:48 PM\nपर
- ्व/कल्याणक: अष्टमी • श्री सं
- भवनाथ गर्भ कल्याणक
+ ि: फाल्गुन शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी • श्री संभ
+ वनाथ गर्भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270317@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270317
 SUMMARY:फा. शु. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल दशमी\nसूर्य
- ोदय: 6:45 AM • सूर्यास्त: 6:48 PM
+ ि: फाल्गुन शुक्ल दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270318@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:फा. शु. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल एकादशी\nसूर
- ्योदय: 6:44 AM • सूर्यास्त: 6:49 PM
+ ि: फाल्गुन शुक्ल एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270319@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270319
 SUMMARY:फा. शु. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल द्वादशी\nसू
- र्योदय: 6:44 AM • सूर्यास्त: 6:49 PM
+ ि: फाल्गुन शुक्ल द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270320@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:फा. शु. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल त्रयोदशी\nस
- ूर्योदय: 6:43 AM • सूर्यास्त: 6:49 PM
+ ि: फाल्गुन शुक्ल त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270321@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270321
 SUMMARY:[फा. शु. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल चतुर्दशी\nस
- ूर्योदय: 6:42 AM • सूर्यास्त: 6:49 PM\n
- पर्व/कल्याणक: चतुर्दशी
+ ि: फाल्गुन शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270322@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270322
 SUMMARY:[फा. शु. १५] अष्टान्हिका पू
  र्ण
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: फाल्गुन शुक्ल पूर्णिमा\nस
- ूर्योदय: 6:41 AM • सूर्यास्त: 6:50 PM\n
- पर्व/कल्याणक: अष्टान्हिका प
- ूर्ण
+ ि: फाल्गुन शुक्ल पूर्णिमा\nप
+ र्व/कल्याणक: अष्टान्हिका पू
+ र्ण
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270323@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270323
 SUMMARY:चैत्र कृ. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण प्रतिपदा\nसूर
- ्योदय: 6:40 AM • सूर्यास्त: 6:50 PM
+ ि: चैत्र कृष्ण प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270324@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270324
 SUMMARY:चैत्र कृ. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण द्वितीया\nसूर
- ्योदय: 6:39 AM • सूर्यास्त: 6:50 PM
+ ि: चैत्र कृष्ण द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270325@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270325
 SUMMARY:चैत्र कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण तृतीया\nसूर्य
- ोदय: 6:39 AM • सूर्यास्त: 6:50 PM
+ ि: चैत्र कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270326@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270326
 SUMMARY:[चैत्र कृ. ४] श्री पार्श्वन
  ाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण चतुर्थी\nसूर्
- योदय: 6:38 AM • सूर्यास्त: 6:51 PM\nपर्
- व/कल्याणक: श्री पार्श्वनाथ ज
- ्ञान कल्याणक
+ ि: चैत्र कृष्ण चतुर्थी\nपर्व/
+ कल्याणक: श्री पार्श्वनाथ ज्
+ ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270327@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270327
 SUMMARY:[चैत्र कृ. ५] श्री चंद्रप्र
  भ गर्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण पंचमी\nसूर्यो
- दय: 6:37 AM • सूर्यास्त: 6:51 PM\nपर्व/क
- ल्याणक: श्री चंद्रप्रभ गर्भ 
- कल्याणक
+ ि: चैत्र कृष्ण पंचमी\nपर्व/कल
+ ्याणक: श्री चंद्रप्रभ गर्भ क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270328@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:चैत्र कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण षष्ठी\nसूर्यो
- दय: 6:36 AM • सूर्यास्त: 6:51 PM
+ ि: चैत्र कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270329@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270329
 SUMMARY:चैत्र कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण सप्तमी\nसूर्य
- ोदय: 6:35 AM • सूर्यास्त: 6:51 PM
+ ि: चैत्र कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270330@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270330
 SUMMARY:[चैत्र कृ. ८] अष्टमी • श्री 
  शीतलनाथ गर्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण अष्टमी\nसूर्य
- ोदय: 6:34 AM • सूर्यास्त: 6:51 PM\nपर्व/
- कल्याणक: अष्टमी • श्री शीतलन
- ाथ गर्भ कल्याणक
+ ि: चैत्र कृष्ण अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी • श्री शीतलना
+ थ गर्भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270331@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:[चैत्र कृ. ९] तीर्थंकर दिवस
   • श्री आदिनाथ जन्म एवं तप कल
  ्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण नवमी\nसूर्योद
- य: 6:34 AM • सूर्यास्त: 6:52 PM\nपर्व/कल
- ्याणक: तीर्थंकर दिवस • श्री 
- आदिनाथ जन्म एवं तप कल्याणक
+ ि: चैत्र कृष्ण नवमी\nपर्व/कल्
+ याणक: तीर्थंकर दिवस • श्री आ
+ दिनाथ जन्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270401@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270401
 SUMMARY:चैत्र कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण दशमी\nसूर्योद
- य: 6:33 AM • सूर्यास्त: 6:52 PM
+ ि: चैत्र कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270402@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270402
 SUMMARY:चैत्र कृ. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण एकादशी\nसूर्य
- ोदय: 6:32 AM • सूर्यास्त: 6:52 PM
+ ि: चैत्र कृष्ण एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270403@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270403
 SUMMARY:चैत्र कृ. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण द्वादशी\nसूर्
- योदय: 6:31 AM • सूर्यास्त: 6:52 PM
+ ि: चैत्र कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270404@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270404
 SUMMARY:चैत्र कृ. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण त्रयोदशी\nसूर
- ्योदय: 6:30 AM • सूर्यास्त: 6:53 PM
+ ि: चैत्र कृष्ण त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270405@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270405
 SUMMARY:[चैत्र कृ. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण चतुर्दशी\nसूर
- ्योदय: 6:29 AM • सूर्यास्त: 6:53 PM\nपर
- ्व/कल्याणक: चतुर्दशी
+ ि: चैत्र कृष्ण चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270406@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270406
 SUMMARY:[चैत्र कृ. १५] श्री अनंतनाथ
   ज्ञान एवं मोक्ष कल्याणक • श
  ्री अरनाथ मोक्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र कृष्ण अमावस्या\nसूर
- ्योदय: 6:29 AM • सूर्यास्त: 6:53 PM\nपर
- ्व/कल्याणक: श्री अनंतनाथ ज्ञ
- ान एवं मोक्ष कल्याणक • श्री 
- अरनाथ मोक्ष कल्याणक
+ ि: चैत्र कृष्ण अमावस्या\nपर्
+ व/कल्याणक: श्री अनंतनाथ ज्ञा
+ न एवं मोक्ष कल्याणक • श्री अ
+ रनाथ मोक्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270407@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:[चैत्र शु. १] श्री मल्लिनाथ
   गर्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल प्रतिपदा\nसूर
- ्योदय: 6:28 AM • सूर्यास्त: 6:53 PM\nपर
- ्व/कल्याणक: श्री मल्लिनाथ गर
- ्भ कल्याणक
+ ि: चैत्र शुक्ल प्रतिपदा\nपर्
+ व/कल्याणक: श्री मल्लिनाथ गर्
+ भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270408@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270408
 SUMMARY:चैत्र शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल द्वितीया\nसूर
- ्योदय: 6:27 AM • सूर्यास्त: 6:54 PM
+ ि: चैत्र शुक्ल द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270409@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270409
 SUMMARY:[चैत्र शु. ३] श्री कुंथुनाथ
   ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल तृतीया\nसूर्य
- ोदय: 6:26 AM • सूर्यास्त: 6:54 PM\nपर्व/
- कल्याणक: श्री कुंथुनाथ ज्ञा
- न कल्याणक
+ ि: चैत्र शुक्ल तृतीया\nपर्व/क
+ ल्याणक: श्री कुंथुनाथ ज्ञान 
+ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270410@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270410
 SUMMARY:[चैत्र शु. ४] दशलक्षण व्रत 
  प्रारंभ
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल चतुर्थी\nसूर्
- योदय: 6:25 AM • सूर्यास्त: 6:54 PM\nपर्
- व/कल्याणक: दशलक्षण व्रत प्रा
- रंभ
+ ि: चैत्र शुक्ल चतुर्थी\nपर्व/
+ कल्याणक: दशलक्षण व्रत प्रार
+ ंभ
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270411@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270411
 SUMMARY:[चैत्र शु. ५] श्री अजितनाथ 
  मोक्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल पंचमी\nसूर्यो
- दय: 6:25 AM • सूर्यास्त: 6:54 PM\nपर्व/क
- ल्याणक: श्री अजितनाथ मोक्ष क
- ल्याणक
+ ि: चैत्र शुक्ल पंचमी\nपर्व/कल
+ ्याणक: श्री अजितनाथ मोक्ष कल
+ ्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270412@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270412
 SUMMARY:[चैत्र शु. ६] श्री संभवनाथ 
  मोक्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल षष्ठी\nसूर्यो
- दय: 6:24 AM • सूर्यास्त: 6:55 PM\nपर्व/क
- ल्याणक: श्री संभवनाथ मोक्ष क
- ल्याणक
+ ि: चैत्र शुक्ल षष्ठी\nपर्व/कल
+ ्याणक: श्री संभवनाथ मोक्ष कल
+ ्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270413@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270413
 SUMMARY:चैत्र शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल सप्तमी\nसूर्य
- ोदय: 6:23 AM • सूर्यास्त: 6:55 PM
+ ि: चैत्र शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270414@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270414
 SUMMARY:[चैत्र शु. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल अष्टमी\nसूर्य
- ोदय: 6:22 AM • सूर्यास्त: 6:55 PM\nपर्व/
- कल्याणक: अष्टमी
+ ि: चैत्र शुक्ल अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270415@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270415
 SUMMARY:चैत्र शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल नवमी\nसूर्योद
- य: 6:21 AM • सूर्यास्त: 6:55 PM
+ ि: चैत्र शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270416@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270416
 SUMMARY:चैत्र शु. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल दशमी\nसूर्योद
- य: 6:21 AM • सूर्यास्त: 6:56 PM
+ ि: चैत्र शुक्ल दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270417@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270417
 SUMMARY:[चैत्र शु. ११-१२] श्री सुमत
  िनाथ जन्म\, ज्ञान एवं मोक्ष क
  ल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल एकादशी\nसूर्य
- ोदय: 6:20 AM • सूर्यास्त: 6:56 PM\nपर्व/
- कल्याणक: श्री सुमतिनाथ जन्म\
- , ज्ञान एवं मोक्ष कल्याणक
+ ि: चैत्र शुक्ल एकादशी\nपर्व/क
+ ल्याणक: श्री सुमतिनाथ जन्म\, 
+ ज्ञान एवं मोक्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270418@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270418
 SUMMARY:[चैत्र शु. १३] महावीर जयंती
   • श्री महावीर जन्म कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल त्रयोदशी\nसूर
- ्योदय: 6:19 AM • सूर्यास्त: 6:56 PM\nपर
- ्व/कल्याणक: महावीर जयंती • श
- ्री महावीर जन्म कल्याणक
+ ि: चैत्र शुक्ल त्रयोदशी\nपर्
+ व/कल्याणक: महावीर जयंती • श्
+ री महावीर जन्म कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270419@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270419
 SUMMARY:[चैत्र शु. १४] चतुर्दशी • द
  शलक्षण व्रत पूर्ण
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल चतुर्दशी\nसूर
- ्योदय: 6:19 AM • सूर्यास्त: 6:57 PM\nपर
- ्व/कल्याणक: चतुर्दशी • दशलक्
- षण व्रत पूर्ण
+ ि: चैत्र शुक्ल चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी • दशलक्ष
+ ण व्रत पूर्ण
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270420@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:[चैत्र शु. १५] श्री पद्मप्र
  भ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: चैत्र शुक्ल पूर्णिमा\nसूर
- ्योदय: 6:18 AM • सूर्यास्त: 6:57 PM\nपर
- ्व/कल्याणक: श्री पद्मप्रभ ज्
- ञान कल्याणक
+ ि: चैत्र शुक्ल पूर्णिमा\nपर्
+ व/कल्याणक: श्री पद्मप्रभ ज्ञ
+ ान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270421@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:वै. कृ. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण प्रतिपदा\nसूर
- ्योदय: 6:17 AM • सूर्यास्त: 6:57 PM
+ ि: वैशाख कृष्ण प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270422@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270422
 SUMMARY:[वै. कृ. २] श्री पार्श्वनाथ 
  गर्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण द्वितीया\nसूर
- ्योदय: 6:16 AM • सूर्यास्त: 6:57 PM\nपर
- ्व/कल्याणक: श्री पार्श्वनाथ 
- गर्भ कल्याणक
+ ि: वैशाख कृष्ण द्वितीया\nपर्
+ व/कल्याणक: श्री पार्श्वनाथ ग
+ र्भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270423@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270423
 SUMMARY:वै. कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण तृतीया\nसूर्य
- ोदय: 6:16 AM • सूर्यास्त: 6:58 PM
+ ि: वैशाख कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270424@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270424
 SUMMARY:वै. कृ. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण चतुर्थी\nसूर्
- योदय: 6:15 AM • सूर्यास्त: 6:58 PM
+ ि: वैशाख कृष्ण चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270425@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270425
 SUMMARY:वै. कृ. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण पंचमी\nसूर्यो
- दय: 6:14 AM • सूर्यास्त: 6:58 PM
+ ि: वैशाख कृष्ण पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270426@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270426
 SUMMARY:वै. कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण षष्ठी\nसूर्यो
- दय: 6:14 AM • सूर्यास्त: 6:59 PM
+ ि: वैशाख कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270427@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270427
 SUMMARY:वै. कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण षष्ठी\nसूर्यो
- दय: 6:13 AM • सूर्यास्त: 6:59 PM
+ ि: वैशाख कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270428@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270428
 SUMMARY:वै. कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण सप्तमी\nसूर्य
- ोदय: 6:12 AM • सूर्यास्त: 6:59 PM
+ ि: वैशाख कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270429@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:[वै. कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण अष्टमी\nसूर्य
- ोदय: 6:12 AM • सूर्यास्त: 7:00 PM\nपर्व/
- कल्याणक: अष्टमी
+ ि: वैशाख कृष्ण अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270430@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:[वै. कृ. ९] श्री मुनिसुव्रत
  नाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण नवमी\nसूर्योद
- य: 6:11 AM • सूर्यास्त: 7:00 PM\nपर्व/कल
- ्याणक: श्री मुनिसुव्रतनाथ ज
- ्ञान कल्याणक
+ ि: वैशाख कृष्ण नवमी\nपर्व/कल्
+ याणक: श्री मुनिसुव्रतनाथ ज्
+ ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270501@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270501
 SUMMARY:[वै. कृ. १०] श्री मुनिसुव्र
  तनाथ जन्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण दशमी\nसूर्योद
- य: 6:11 AM • सूर्यास्त: 7:00 PM\nपर्व/कल
- ्याणक: श्री मुनिसुव्रतनाथ ज
- न्म एवं तप कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270502@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270502
-SUMMARY:वै. कृ. ११
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण एकादशी\nसूर्य
- ोदय: 6:10 AM • सूर्यास्त: 7:01 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270503@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270503
-SUMMARY:वै. कृ. १२
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण द्वादशी\nसूर्
- योदय: 6:10 AM • सूर्यास्त: 7:01 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270504@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270504
-SUMMARY:[वै. कृ. १३] श्री धर्मनाथ गर
- ्भ कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण त्रयोदशी\nसूर
- ्योदय: 6:09 AM • सूर्यास्त: 7:01 PM\nपर
- ्व/कल्याणक: श्री धर्मनाथ गर्
- भ कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270505@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270505
-SUMMARY:[वै. कृ. १४] चतुर्दशी • श्री 
- नमिनाथ मोक्ष कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण चतुर्दशी\nसूर
- ्योदय: 6:08 AM • सूर्यास्त: 7:02 PM\nपर
- ्व/कल्याणक: चतुर्दशी • श्री 
- नमिनाथ मोक्ष कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270506@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270506
-SUMMARY:वै. कृ. १५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख कृष्ण अमावस्या\nसूर
- ्योदय: 6:08 AM • सूर्यास्त: 7:02 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270507@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270507
-SUMMARY:[वै. शु. १] श्री कुंथुनाथ जन
- ्म\, तप एवं मोक्ष कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल प्रतिपदा\nसूर
- ्योदय: 6:07 AM • सूर्यास्त: 7:02 PM\nपर
- ्व/कल्याणक: श्री कुंथुनाथ जन
- ्म\, तप एवं मोक्ष कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270508@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270508
-SUMMARY:[वै. शु. २] अक्षय तृतीया
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल द्वितीया\nसूर
- ्योदय: 6:07 AM • सूर्यास्त: 7:03 PM\nपर
- ्व/कल्याणक: अक्षय तृतीया
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270509@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270509
-SUMMARY:वै. शु. ३-४
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल तृतीया\nसूर्य
- ोदय: 6:07 AM • सूर्यास्त: 7:03 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270510@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270510
-SUMMARY:वै. शु. ५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल पंचमी\nसूर्यो
- दय: 6:06 AM • सूर्यास्त: 7:03 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270511@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270511
-SUMMARY:[वै. शु. ६] श्री अभिनंदननाथ 
- गर्भ एवं मोक्ष कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल षष्ठी\nसूर्यो
- दय: 6:06 AM • सूर्यास्त: 7:04 PM\nपर्व/क
- ल्याणक: श्री अभिनंदननाथ गर्
- भ एवं मोक्ष कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270512@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270512
-SUMMARY:वै. शु. ७
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल सप्तमी\nसूर्य
- ोदय: 6:05 AM • सूर्यास्त: 7:04 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270513@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270513
-SUMMARY:[वै. शु. ८] अष्टमी
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल अष्टमी\nसूर्य
- ोदय: 6:05 AM • सूर्यास्त: 7:05 PM\nपर्व/
- कल्याणक: अष्टमी
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270514@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270514
-SUMMARY:[वै. शु. ९] श्री सुमतिनाथ तप 
- कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल नवमी\nसूर्योद
- य: 6:04 AM • सूर्यास्त: 7:05 PM\nपर्व/कल
- ्याणक: श्री सुमतिनाथ तप कल्य
- ाणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270515@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270515
-SUMMARY:[वै. शु. १०] श्री महावीर ज्ञ
- ान कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल दशमी\nसूर्योद
- य: 6:04 AM • सूर्यास्त: 7:05 PM\nपर्व/कल
- ्याणक: श्री महावीर ज्ञान कल्
- याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270516@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270516
-SUMMARY:वै. शु. ११
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल एकादशी\nसूर्य
- ोदय: 6:04 AM • सूर्यास्त: 7:06 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270517@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270517
-SUMMARY:वै. शु. १२
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल द्वादशी\nसूर्
- योदय: 6:03 AM • सूर्यास्त: 7:06 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270518@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270518
-SUMMARY:वै. शु. १३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल त्रयोदशी\nसूर
- ्योदय: 6:03 AM • सूर्यास्त: 7:06 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270519@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270519
-SUMMARY:[वै. शु. १४] चतुर्दशी
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल चतुर्दशी\nसूर
- ्योदय: 6:03 AM • सूर्यास्त: 7:07 PM\nपर
- ्व/कल्याणक: चतुर्दशी
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270520@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270520
-SUMMARY:वै. शु. १५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: वैशाख शुक्ल पूर्णिमा\nसूर
- ्योदय: 6:02 AM • सूर्यास्त: 7:07 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270521@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270521
-SUMMARY:ज्ये. कृ. १
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण प्रतिपदा\nस
- ूर्योदय: 6:02 AM • सूर्यास्त: 7:08 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270522@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270522
-SUMMARY:ज्ये. कृ. २
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण द्वितीया\nस
- ूर्योदय: 6:02 AM • सूर्यास्त: 7:08 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270523@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270523
-SUMMARY:ज्ये. कृ. ३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण तृतीया\nसूर
- ्योदय: 6:02 AM • सूर्यास्त: 7:08 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270524@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270524
-SUMMARY:ज्ये. कृ. ४
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण चतुर्थी\nसू
- र्योदय: 6:01 AM • सूर्यास्त: 7:09 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270525@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270525
-SUMMARY:ज्ये. कृ. ५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण पंचमी\nसूर्
- योदय: 6:01 AM • सूर्यास्त: 7:09 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270526@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270526
-SUMMARY:[ज्ये. कृ. ६] श्री श्रेयांस
- नाथ गर्भ कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण षष्ठी\nसूर्
- योदय: 6:01 AM • सूर्यास्त: 7:10 PM\nपर्
- व/कल्याणक: श्री श्रेयांसनाथ 
- गर्भ कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270527@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270527
-SUMMARY:ज्ये. कृ. ७
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण सप्तमी\nसूर
- ्योदय: 6:01 AM • सूर्यास्त: 7:10 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270528@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270528
-SUMMARY:[ज्ये. कृ. ८] अष्टमी
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण अष्टमी\nसूर
- ्योदय: 6:01 AM • सूर्यास्त: 7:10 PM\nपर
- ्व/कल्याणक: अष्टमी
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270529@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270529
-SUMMARY:ज्ये. कृ. ८
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण अष्टमी\nसूर
- ्योदय: 6:01 AM • सूर्यास्त: 7:11 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270530@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270530
-SUMMARY:ज्ये. कृ. ९
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण नवमी\nसूर्य
- ोदय: 6:00 AM • सूर्यास्त: 7:11 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270531@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270531
-SUMMARY:[ज्ये. कृ. १०] श्री विमलनाथ 
- गर्भ कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण दशमी\nसूर्य
- ोदय: 6:00 AM • सूर्यास्त: 7:11 PM\nपर्व/
- कल्याणक: श्री विमलनाथ गर्भ क
- ल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270601@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270601
-SUMMARY:ज्ये. कृ. ११
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण एकादशी\nसूर
- ्योदय: 6:00 AM • सूर्यास्त: 7:12 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270602@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270602
-SUMMARY:[ज्ये. कृ. १२-१३] श्री अनंतन
- ाथ जन्म एवं तप कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण द्वादशी\nसू
- र्योदय: 6:00 AM • सूर्यास्त: 7:12 PM\nप
- र्व/कल्याणक: श्री अनंतनाथ जन
+ ि: वैशाख कृष्ण दशमी\nपर्व/कल्
+ याणक: श्री मुनिसुव्रतनाथ जन
  ्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mjp-detailed-20270502@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270502
+SUMMARY:वै. कृ. ११
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख कृष्ण एकादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270503@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270503
+SUMMARY:वै. कृ. १२
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख कृष्ण द्वादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270504@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270504
+SUMMARY:[वै. कृ. १३] श्री धर्मनाथ गर
+ ्भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख कृष्ण त्रयोदशी\nपर्
+ व/कल्याणक: श्री धर्मनाथ गर्भ
+  कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270505@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270505
+SUMMARY:[वै. कृ. १४] चतुर्दशी • श्री 
+ नमिनाथ मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख कृष्ण चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी • श्री न
+ मिनाथ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270506@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270506
+SUMMARY:वै. कृ. १५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख कृष्ण अमावस्या
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270507@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270507
+SUMMARY:[वै. शु. १] श्री कुंथुनाथ जन
+ ्म\, तप एवं मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल प्रतिपदा\nपर्
+ व/कल्याणक: श्री कुंथुनाथ जन्
+ म\, तप एवं मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270508@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270508
+SUMMARY:[वै. शु. २] अक्षय तृतीया
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल द्वितीया\nपर्
+ व/कल्याणक: अक्षय तृतीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270509@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270509
+SUMMARY:वै. शु. ३-४
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल तृतीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270510@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270510
+SUMMARY:वै. शु. ५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270511@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270511
+SUMMARY:[वै. शु. ६] श्री अभिनंदननाथ 
+ गर्भ एवं मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल षष्ठी\nपर्व/कल
+ ्याणक: श्री अभिनंदननाथ गर्भ 
+ एवं मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270512@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270512
+SUMMARY:वै. शु. ७
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल सप्तमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270513@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:[वै. शु. ८] अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270514@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270514
+SUMMARY:[वै. शु. ९] श्री सुमतिनाथ तप 
+ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल नवमी\nपर्व/कल्
+ याणक: श्री सुमतिनाथ तप कल्या
+ णक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270515@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270515
+SUMMARY:[वै. शु. १०] श्री महावीर ज्ञ
+ ान कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल दशमी\nपर्व/कल्
+ याणक: श्री महावीर ज्ञान कल्य
+ ाणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270516@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270516
+SUMMARY:वै. शु. ११
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल एकादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270517@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:वै. शु. १२
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल द्वादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270518@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270518
+SUMMARY:वै. शु. १३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल त्रयोदशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270519@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270519
+SUMMARY:[वै. शु. १४] चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270520@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270520
+SUMMARY:वै. शु. १५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल पूर्णिमा
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270521@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270521
+SUMMARY:ज्ये. कृ. १
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण प्रतिपदा
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270522@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270522
+SUMMARY:ज्ये. कृ. २
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण द्वितीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270523@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270523
+SUMMARY:ज्ये. कृ. ३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण तृतीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270524@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270524
+SUMMARY:ज्ये. कृ. ४
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण चतुर्थी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270525@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270525
+SUMMARY:ज्ये. कृ. ५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270526@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270526
+SUMMARY:[ज्ये. कृ. ६] श्री श्रेयांस
+ नाथ गर्भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण षष्ठी\nपर्व/
+ कल्याणक: श्री श्रेयांसनाथ ग
+ र्भ कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270527@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270527
+SUMMARY:ज्ये. कृ. ७
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण सप्तमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270528@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270528
+SUMMARY:[ज्ये. कृ. ८] अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270529@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270529
+SUMMARY:ज्ये. कृ. ८
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270530@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270530
+SUMMARY:ज्ये. कृ. ९
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण नवमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270531@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:[ज्ये. कृ. १०] श्री विमलनाथ 
+ गर्भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण दशमी\nपर्व/क
+ ल्याणक: श्री विमलनाथ गर्भ कल
+ ्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270601@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270601
+SUMMARY:ज्ये. कृ. ११
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण एकादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270602@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270602
+SUMMARY:[ज्ये. कृ. १२-१३] श्री अनंतन
+ ाथ जन्म एवं तप कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण द्वादशी\nपर
+ ्व/कल्याणक: श्री अनंतनाथ जन्
+ म एवं तप कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mjp-detailed-20270603@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270603
 SUMMARY:[ज्ये. कृ. १४] चतुर्दशी • शा
  ंति धारा दिवस • श्री शांतिना
  थ जन्म\, तप एवं मोक्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण चतुर्दशी\nस
- ूर्योदय: 6:00 AM • सूर्यास्त: 7:13 PM\n
- पर्व/कल्याणक: चतुर्दशी • शां
- ति धारा दिवस • श्री शांतिनाथ
-  जन्म\, तप एवं मोक्ष कल्याणक
+ ि: ज्येष्ठ कृष्ण चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी • शांत
+ ि धारा दिवस • श्री शांतिनाथ 
+ जन्म\, तप एवं मोक्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270604@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270604
 SUMMARY:[ज्ये. कृ. १५] श्री अजितनाथ 
  गर्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ कृष्ण अमावस्या\nस
- ूर्योदय: 6:00 AM • सूर्यास्त: 7:13 PM\n
- पर्व/कल्याणक: श्री अजितनाथ ग
- र्भ कल्याणक
+ ि: ज्येष्ठ कृष्ण अमावस्या\nप
+ र्व/कल्याणक: श्री अजितनाथ गर
+ ्भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270605@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270605
 SUMMARY:ज्ये. शु. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल प्रतिपदा\nस
- ूर्योदय: 6:00 AM • सूर्यास्त: 7:13 PM
+ ि: ज्येष्ठ शुक्ल प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270606@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270606
 SUMMARY:ज्ये. शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल द्वितीया\nस
- ूर्योदय: 6:00 AM • सूर्यास्त: 7:14 PM
+ ि: ज्येष्ठ शुक्ल द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270607@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270607
 SUMMARY:ज्ये. शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल तृतीया\nसूर
- ्योदय: 6:00 AM • सूर्यास्त: 7:14 PM
+ ि: ज्येष्ठ शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270608@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270608
 SUMMARY:[ज्ये. शु. ४] श्री धर्मनाथ म
  ोक्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल चतुर्थी\nसू
- र्योदय: 6:00 AM • सूर्यास्त: 7:14 PM\nप
- र्व/कल्याणक: श्री धर्मनाथ मो
- क्ष कल्याणक
+ ि: ज्येष्ठ शुक्ल चतुर्थी\nपर
+ ्व/कल्याणक: श्री धर्मनाथ मोक
+ ्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270609@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270609
 SUMMARY:[ज्ये. शु. ५-६] श्रुत पंचमी (
  जिनवाणी दिवस)
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल पंचमी\nसूर्
- योदय: 6:00 AM • सूर्यास्त: 7:15 PM\nपर्
- व/कल्याणक: श्रुत पंचमी (जिनव
- ाणी दिवस)
+ ि: ज्येष्ठ शुक्ल पंचमी\nपर्व/
+ कल्याणक: श्रुत पंचमी (जिनवाण
+ ी दिवस)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270610@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270610
 SUMMARY:ज्ये. शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल सप्तमी\nसूर
- ्योदय: 6:00 AM • सूर्यास्त: 7:15 PM
+ ि: ज्येष्ठ शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270611@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270611
 SUMMARY:[ज्ये. शु. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल अष्टमी\nसूर
- ्योदय: 6:00 AM • सूर्यास्त: 7:15 PM\nपर
- ्व/कल्याणक: अष्टमी
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270612@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270612
-SUMMARY:ज्ये. शु. ९
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल नवमी\nसूर्य
- ोदय: 6:00 AM • सूर्यास्त: 7:16 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270613@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270613
-SUMMARY:ज्ये. शु. १०
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल दशमी\nसूर्य
- ोदय: 6:00 AM • सूर्यास्त: 7:16 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270614@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270614
-SUMMARY:ज्ये. शु. ११
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल एकादशी\nसूर
- ्योदय: 6:01 AM • सूर्यास्त: 7:16 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270615@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270615
-SUMMARY:[ज्ये. शु. १२] श्री सुपार्श
- ्वनाथ जन्म एवं तप कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल द्वादशी\nसू
- र्योदय: 6:01 AM • सूर्यास्त: 7:17 PM\nप
- र्व/कल्याणक: श्री सुपार्श्व
- नाथ जन्म एवं तप कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270616@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270616
-SUMMARY:ज्ये. शु. १३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल त्रयोदशी\nस
- ूर्योदय: 6:01 AM • सूर्यास्त: 7:17 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270617@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270617
-SUMMARY:[ज्ये. शु. १४] चतुर्दशी
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल चतुर्दशी\nस
- ूर्योदय: 6:01 AM • सूर्यास्त: 7:17 PM\n
- पर्व/कल्याणक: चतुर्दशी
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270618@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270618
-SUMMARY:ज्ये. शु. १५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: ज्येष्ठ शुक्ल पूर्णिमा\nस
- ूर्योदय: 6:01 AM • सूर्यास्त: 7:17 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270619@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270619
-SUMMARY:आषा. कृ. १
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण प्रतिपदा\nसूर
- ्योदय: 6:01 AM • सूर्यास्त: 7:18 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270620@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270620
-SUMMARY:आषा. कृ. १
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण प्रतिपदा\nसूर
- ्योदय: 6:02 AM • सूर्यास्त: 7:18 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270621@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270621
-SUMMARY:[आषा. कृ. २] श्री आदिनाथ गर्
- भ कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण द्वितीया\nसूर
- ्योदय: 6:02 AM • सूर्यास्त: 7:18 PM\nपर
- ्व/कल्याणक: श्री आदिनाथ गर्भ
-  कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270622@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270622
-SUMMARY:आषा. कृ. ३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण तृतीया\nसूर्य
- ोदय: 6:02 AM • सूर्यास्त: 7:18 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270623@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270623
-SUMMARY:आषा. कृ. ४
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण चतुर्थी\nसूर्
- योदय: 6:02 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270624@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270624
-SUMMARY:आषा. कृ. ५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण पंचमी\nसूर्यो
- दय: 6:02 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270625@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270625
-SUMMARY:[आषा. कृ. ६] श्री वासुपूज्य 
- गर्भ कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण षष्ठी\nसूर्यो
- दय: 6:03 AM • सूर्यास्त: 7:19 PM\nपर्व/क
- ल्याणक: श्री वासुपूज्य गर्भ 
- कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270626@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270626
-SUMMARY:आषा. कृ. ७
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण सप्तमी\nसूर्य
- ोदय: 6:03 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270627@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270627
-SUMMARY:[आषा. कृ. ८] अष्टमी • श्री वि
- मलनाथ मोक्ष कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण अष्टमी\nसूर्य
- ोदय: 6:03 AM • सूर्यास्त: 7:19 PM\nपर्व/
- कल्याणक: अष्टमी • श्री विमलन
- ाथ मोक्ष कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270628@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270628
-SUMMARY:आषा. कृ. ९
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण नवमी\nसूर्योद
- य: 6:03 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270629@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270629
-SUMMARY:[आषा. कृ. १०] श्री नमिनाथ जन
- ्म एवं तप कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण दशमी\nसूर्योद
- य: 6:04 AM • सूर्यास्त: 7:19 PM\nपर्व/कल
- ्याणक: श्री नमिनाथ जन्म एवं 
- तप कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270630@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270630
-SUMMARY:आषा. कृ. ११
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण एकादशी\nसूर्य
- ोदय: 6:04 AM • सूर्यास्त: 7:20 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270701@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270701
-SUMMARY:आषा. कृ. १२
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण द्वादशी\nसूर्
- योदय: 6:04 AM • सूर्यास्त: 7:20 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270702@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270702
-SUMMARY:आषा. कृ. १३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण त्रयोदशी\nसूर
- ्योदय: 6:05 AM • सूर्यास्त: 7:20 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270703@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270703
-SUMMARY:[आषा. कृ. १४] चतुर्दशी
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण चतुर्दशी\nसूर
- ्योदय: 6:05 AM • सूर्यास्त: 7:20 PM\nपर
- ्व/कल्याणक: चतुर्दशी
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270704@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270704
-SUMMARY:आषा. कृ. १५-१
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ कृष्ण अमावस्या\nसूर
- ्योदय: 6:05 AM • सूर्यास्त: 7:20 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270705@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270705
-SUMMARY:आषा. शु. २
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल द्वितीया\nसूर
- ्योदय: 6:06 AM • सूर्यास्त: 7:20 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270706@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270706
-SUMMARY:आषा. शु. ३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल तृतीया\nसूर्य
- ोदय: 6:06 AM • सूर्यास्त: 7:20 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270707@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270707
-SUMMARY:आषा. शु. ४
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल चतुर्थी\nसूर्
- योदय: 6:06 AM • सूर्यास्त: 7:20 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270708@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270708
-SUMMARY:[आषा. शु. ५] ऋषि पंचमी
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल पंचमी\nसूर्यो
- दय: 6:07 AM • सूर्यास्त: 7:20 PM\nपर्व/क
- ल्याणक: ऋषि पंचमी
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270709@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270709
-SUMMARY:[आषा. शु. ६] श्री महावीर गर्
- भ कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल षष्ठी\nसूर्यो
- दय: 6:07 AM • सूर्यास्त: 7:20 PM\nपर्व/क
- ल्याणक: श्री महावीर गर्भ कल्
- याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270710@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270710
-SUMMARY:[आषा. शु. ७] श्री नेमिनाथ मो
- क्ष कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल सप्तमी\nसूर्य
- ोदय: 6:07 AM • सूर्यास्त: 7:20 PM\nपर्व/
- कल्याणक: श्री नेमिनाथ मोक्ष 
- कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270711@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270711
-SUMMARY:[आषा. शु. ८] अष्टमी • अष्टान
- ्हिका प्रारंभ
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल अष्टमी\nसूर्य
- ोदय: 6:08 AM • सूर्यास्त: 7:20 PM\nपर्व/
- कल्याणक: अष्टमी • अष्टान्हि
- का प्रारंभ
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270712@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270712
-SUMMARY:आषा. शु. ९
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल नवमी\nसूर्योद
- य: 6:08 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270713@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270713
-SUMMARY:आषा. शु. १०
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल दशमी\nसूर्योद
- य: 6:08 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270714@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270714
-SUMMARY:आषा. शु. ११
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल एकादशी\nसूर्य
- ोदय: 6:09 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270715@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270715
-SUMMARY:आषा. शु. १२
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल द्वादशी\nसूर्
- योदय: 6:09 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270716@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270716
-SUMMARY:आषा. शु. १३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल त्रयोदशी\nसूर
- ्योदय: 6:09 AM • सूर्यास्त: 7:19 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270717@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270717
-SUMMARY:[आषा. शु. १४] चतुर्दशी • चात
- ुर्मास प्रारंभ (कलश स्थापना)
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल चतुर्दशी\nसूर
- ्योदय: 6:10 AM • सूर्यास्त: 7:19 PM\nपर
- ्व/कल्याणक: चतुर्दशी • चातुर
- ्मास प्रारंभ (कलश स्थापना)
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270718@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270718
-SUMMARY:[आषा. शु. १५] अष्टान्हिका प
- ूर्ण
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आषाढ़ शुक्ल पूर्णिमा\nसूर
- ्योदय: 6:10 AM • सूर्यास्त: 7:19 PM\nपर
- ्व/कल्याणक: अष्टान्हिका पूर
- ्ण
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270719@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270719
-SUMMARY:[श्रा. कृ. १] वीर शासन जयंती 
- • युग परिवर्तन दिवस
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण प्रतिपदा\nसू
- र्योदय: 6:11 AM • सूर्यास्त: 7:18 PM\nप
- र्व/कल्याणक: वीर शासन जयंती 
- • युग परिवर्तन दिवस
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270720@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270720
-SUMMARY:[श्रा. कृ. २] श्री मुनिसुव्
- रतनाथ गर्भ कल्याणक
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण द्वितीया\nसू
- र्योदय: 6:11 AM • सूर्यास्त: 7:18 PM\nप
- र्व/कल्याणक: श्री मुनिसुव्र
- तनाथ गर्भ कल्याणक
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270721@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270721
-SUMMARY:श्रा. कृ. ३
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण तृतीया\nसूर्
- योदय: 6:11 AM • सूर्यास्त: 7:18 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270722@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270722
-SUMMARY:श्रा. कृ. ४
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण चतुर्थी\nसूर
- ्योदय: 6:12 AM • सूर्यास्त: 7:18 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270723@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270723
-SUMMARY:श्रा. कृ. ५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण पंचमी\nसूर्य
- ोदय: 6:12 AM • सूर्यास्त: 7:17 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270724@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270724
-SUMMARY:श्रा. कृ. ५
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण पंचमी\nसूर्य
- ोदय: 6:12 AM • सूर्यास्त: 7:17 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270725@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270725
-SUMMARY:श्रा. कृ. ६
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण षष्ठी\nसूर्य
- ोदय: 6:13 AM • सूर्यास्त: 7:17 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270726@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270726
-SUMMARY:श्रा. कृ. ७
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण सप्तमी\nसूर्
- योदय: 6:13 AM • सूर्यास्त: 7:16 PM
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mjp-detailed-20270727@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270727
-SUMMARY:[श्रा. कृ. ८] अष्टमी
-DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण अष्टमी\nसूर्
- योदय: 6:13 AM • सूर्यास्त: 7:16 PM\nपर्
+ ि: ज्येष्ठ शुक्ल अष्टमी\nपर्
  व/कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mjp-detailed-20270728@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270728
-SUMMARY:[श्रा. कृ. ९-१०] श्री कुंथुन
- ाथ गर्भ कल्याणक
+UID:mjp-detailed-20270612@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270612
+SUMMARY:ज्ये. शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण नवमी\nसूर्यो
- दय: 6:14 AM • सूर्यास्त: 7:16 PM\nपर्व/क
- ल्याणक: श्री कुंथुनाथ गर्भ क
- ल्याणक
+ ि: ज्येष्ठ शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mjp-detailed-20270729@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270729
-SUMMARY:श्रा. कृ. ११
+UID:mjp-detailed-20270613@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270613
+SUMMARY:ज्ये. शु. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण एकादशी\nसूर्
- योदय: 6:14 AM • सूर्यास्त: 7:15 PM
+ ि: ज्येष्ठ शुक्ल दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mjp-detailed-20270730@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270730
-SUMMARY:श्रा. कृ. १२
+UID:mjp-detailed-20270614@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270614
+SUMMARY:ज्ये. शु. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण द्वादशी\nसूर
- ्योदय: 6:14 AM • सूर्यास्त: 7:15 PM
+ ि: ज्येष्ठ शुक्ल एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mjp-detailed-20270731@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270731
-SUMMARY:श्रा. कृ. १३
+UID:mjp-detailed-20270615@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270615
+SUMMARY:[ज्ये. शु. १२] श्री सुपार्श
+ ्वनाथ जन्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण त्रयोदशी\nसू
- र्योदय: 6:15 AM • सूर्यास्त: 7:14 PM
+ ि: ज्येष्ठ शुक्ल द्वादशी\nपर
+ ्व/कल्याणक: श्री सुपार्श्वन
+ ाथ जन्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mjp-detailed-20270801@jainpanchang.org
-DTSTAMP:20261220T094323Z
-DTSTART;VALUE=DATE:20270801
-SUMMARY:[श्रा. कृ. १४] चतुर्दशी
+UID:mjp-detailed-20270616@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270616
+SUMMARY:ज्ये. शु. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण चतुर्दशी\nसू
- र्योदय: 6:15 AM • सूर्यास्त: 7:14 PM\nप
+ ि: ज्येष्ठ शुक्ल त्रयोदशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270617@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:[ज्ये. शु. १४] चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ शुक्ल चतुर्दशी\nप
  र्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:mjp-detailed-20270618@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270618
+SUMMARY:ज्ये. शु. १५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ शुक्ल पूर्णिमा
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270619@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270619
+SUMMARY:आषा. कृ. १
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण प्रतिपदा
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270620@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270620
+SUMMARY:आषा. कृ. १
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण प्रतिपदा
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270621@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270621
+SUMMARY:[आषा. कृ. २] श्री आदिनाथ गर्
+ भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण द्वितीया\nपर्
+ व/कल्याणक: श्री आदिनाथ गर्भ 
+ कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270622@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270622
+SUMMARY:आषा. कृ. ३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण तृतीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270623@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270623
+SUMMARY:आषा. कृ. ४
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण चतुर्थी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270624@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270624
+SUMMARY:आषा. कृ. ५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270625@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270625
+SUMMARY:[आषा. कृ. ६] श्री वासुपूज्य 
+ गर्भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण षष्ठी\nपर्व/कल
+ ्याणक: श्री वासुपूज्य गर्भ क
+ ल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270626@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270626
+SUMMARY:आषा. कृ. ७
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण सप्तमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270627@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270627
+SUMMARY:[आषा. कृ. ८] अष्टमी • श्री वि
+ मलनाथ मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी • श्री विमलना
+ थ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270628@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270628
+SUMMARY:आषा. कृ. ९
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण नवमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270629@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270629
+SUMMARY:[आषा. कृ. १०] श्री नमिनाथ जन
+ ्म एवं तप कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण दशमी\nपर्व/कल्
+ याणक: श्री नमिनाथ जन्म एवं त
+ प कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270630@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:आषा. कृ. ११
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण एकादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270701@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270701
+SUMMARY:आषा. कृ. १२
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण द्वादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270702@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270702
+SUMMARY:आषा. कृ. १३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण त्रयोदशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270703@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270703
+SUMMARY:[आषा. कृ. १४] चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270704@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270704
+SUMMARY:आषा. कृ. १५-१
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण अमावस्या
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270705@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270705
+SUMMARY:आषा. शु. २
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल द्वितीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270706@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270706
+SUMMARY:आषा. शु. ३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल तृतीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270707@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270707
+SUMMARY:आषा. शु. ४
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल चतुर्थी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270708@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270708
+SUMMARY:[आषा. शु. ५] ऋषि पंचमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल पंचमी\nपर्व/कल
+ ्याणक: ऋषि पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270709@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270709
+SUMMARY:[आषा. शु. ६] श्री महावीर गर्
+ भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल षष्ठी\nपर्व/कल
+ ्याणक: श्री महावीर गर्भ कल्य
+ ाणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270710@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270710
+SUMMARY:[आषा. शु. ७] श्री नेमिनाथ मो
+ क्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल सप्तमी\nपर्व/क
+ ल्याणक: श्री नेमिनाथ मोक्ष क
+ ल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270711@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270711
+SUMMARY:[आषा. शु. ८] अष्टमी • अष्टान
+ ्हिका प्रारंभ
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी • अष्टान्हिक
+ ा प्रारंभ
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270712@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270712
+SUMMARY:आषा. शु. ९
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल नवमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270713@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270713
+SUMMARY:आषा. शु. १०
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल दशमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270714@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270714
+SUMMARY:आषा. शु. ११
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल एकादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270715@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270715
+SUMMARY:आषा. शु. १२
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल द्वादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270716@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270716
+SUMMARY:आषा. शु. १३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल त्रयोदशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270717@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270717
+SUMMARY:[आषा. शु. १४] चतुर्दशी • चात
+ ुर्मास प्रारंभ (कलश स्थापना)
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी • चातुर्
+ मास प्रारंभ (कलश स्थापना)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270718@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270718
+SUMMARY:[आषा. शु. १५] अष्टान्हिका प
+ ूर्ण
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल पूर्णिमा\nपर्
+ व/कल्याणक: अष्टान्हिका पूर्
+ ण
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270719@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270719
+SUMMARY:[श्रा. कृ. १] वीर शासन जयंती 
+ • युग परिवर्तन दिवस
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण प्रतिपदा\nपर
+ ्व/कल्याणक: वीर शासन जयंती • 
+ युग परिवर्तन दिवस
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270720@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270720
+SUMMARY:[श्रा. कृ. २] श्री मुनिसुव्
+ रतनाथ गर्भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण द्वितीया\nपर
+ ्व/कल्याणक: श्री मुनिसुव्रत
+ नाथ गर्भ कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270721@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270721
+SUMMARY:श्रा. कृ. ३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण तृतीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270722@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270722
+SUMMARY:श्रा. कृ. ४
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण चतुर्थी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270723@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270723
+SUMMARY:श्रा. कृ. ५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270724@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270724
+SUMMARY:श्रा. कृ. ५
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270725@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270725
+SUMMARY:श्रा. कृ. ६
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण षष्ठी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270726@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270726
+SUMMARY:श्रा. कृ. ७
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण सप्तमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270727@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270727
+SUMMARY:[श्रा. कृ. ८] अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण अष्टमी\nपर्व/
+ कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270728@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270728
+SUMMARY:[श्रा. कृ. ९-१०] श्री कुंथुन
+ ाथ गर्भ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण नवमी\nपर्व/कल
+ ्याणक: श्री कुंथुनाथ गर्भ कल
+ ्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270729@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270729
+SUMMARY:श्रा. कृ. ११
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण एकादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270730@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270730
+SUMMARY:श्रा. कृ. १२
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण द्वादशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270731@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270731
+SUMMARY:श्रा. कृ. १३
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण त्रयोदशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-detailed-20270801@jainpanchang.org
+DTSTAMP:20261220T100143Z
+DTSTART;VALUE=DATE:20270801
+SUMMARY:[श्रा. कृ. १४] चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण चतुर्दशी\nपर
+ ्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:mjp-detailed-20270802@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270802
 SUMMARY:श्रा. कृ. १५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण कृष्ण अमावस्या\nसू
- र्योदय: 6:15 AM • सूर्यास्त: 7:13 PM
+ ि: श्रावण कृष्ण अमावस्या
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270803@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270803
 SUMMARY:श्रा. शु. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल प्रतिपदा\nसू
- र्योदय: 6:16 AM • सूर्यास्त: 7:13 PM
+ ि: श्रावण शुक्ल प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270804@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270804
 SUMMARY:[श्रा. शु. २-३] श्री सुमतिना
  थ गर्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल द्वितीया\nसू
- र्योदय: 6:16 AM • सूर्यास्त: 7:12 PM\nप
- र्व/कल्याणक: श्री सुमतिनाथ ग
- र्भ कल्याणक
+ ि: श्रावण शुक्ल द्वितीया\nपर
+ ्व/कल्याणक: श्री सुमतिनाथ गर
+ ्भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270805@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270805
 SUMMARY:श्रा. शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल चतुर्थी\nसूर
- ्योदय: 6:16 AM • सूर्यास्त: 7:12 PM
+ ि: श्रावण शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270806@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270806
 SUMMARY:श्रा. शु. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल पंचमी\nसूर्य
- ोदय: 6:17 AM • सूर्यास्त: 7:11 PM
+ ि: श्रावण शुक्ल पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270807@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270807
 SUMMARY:[श्रा. शु. ६] श्री नेमिनाथ ज
  न्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल षष्ठी\nसूर्य
- ोदय: 6:17 AM • सूर्यास्त: 7:11 PM\nपर्व/
- कल्याणक: श्री नेमिनाथ जन्म ए
- वं तप कल्याणक
+ ि: श्रावण शुक्ल षष्ठी\nपर्व/क
+ ल्याणक: श्री नेमिनाथ जन्म एव
+ ं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270808@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270808
 SUMMARY:[श्रा. शु. ७] मोक्ष सप्तमी • 
  श्री पार्श्वनाथ मोक्ष कल्य
  ाणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल सप्तमी\nसूर्
- योदय: 6:17 AM • सूर्यास्त: 7:10 PM\nपर्
- व/कल्याणक: मोक्ष सप्तमी • श्
- री पार्श्वनाथ मोक्ष कल्याण
- क
+ ि: श्रावण शुक्ल सप्तमी\nपर्व/
+ कल्याणक: मोक्ष सप्तमी • श्री
+  पार्श्वनाथ मोक्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270809@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270809
 SUMMARY:[श्रा. शु. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल अष्टमी\nसूर्
- योदय: 6:18 AM • सूर्यास्त: 7:10 PM\nपर्
- व/कल्याणक: अष्टमी
+ ि: श्रावण शुक्ल अष्टमी\nपर्व/
+ कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270810@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270810
 SUMMARY:श्रा. शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल नवमी\nसूर्यो
- दय: 6:18 AM • सूर्यास्त: 7:09 PM
+ ि: श्रावण शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270811@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270811
 SUMMARY:[श्रा. शु. १०] सौभाग्य दशमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल दशमी\nसूर्यो
- दय: 6:18 AM • सूर्यास्त: 7:09 PM\nपर्व/क
- ल्याणक: सौभाग्य दशमी
+ ि: श्रावण शुक्ल दशमी\nपर्व/कल
+ ्याणक: सौभाग्य दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270812@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270812
 SUMMARY:श्रा. शु. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल एकादशी\nसूर्
- योदय: 6:18 AM • सूर्यास्त: 7:08 PM
+ ि: श्रावण शुक्ल एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270813@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270813
 SUMMARY:श्रा. शु. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल द्वादशी\nसूर
- ्योदय: 6:19 AM • सूर्यास्त: 7:07 PM
+ ि: श्रावण शुक्ल द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270814@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270814
 SUMMARY:श्रा. शु. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल त्रयोदशी\nसू
- र्योदय: 6:19 AM • सूर्यास्त: 7:07 PM
+ ि: श्रावण शुक्ल त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270815@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270815
 SUMMARY:[श्रा. शु. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल चतुर्दशी\nसू
- र्योदय: 6:19 AM • सूर्यास्त: 7:06 PM\nप
- र्व/कल्याणक: चतुर्दशी
+ ि: श्रावण शुक्ल चतुर्दशी\nपर
+ ्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270816@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270816
 SUMMARY:श्रा. शु. १४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल चतुर्दशी\nसू
- र्योदय: 6:20 AM • सूर्यास्त: 7:05 PM
+ ि: श्रावण शुक्ल चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270817@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270817
 SUMMARY:[श्रा. शु. १५] रक्षा बंधन • श
  ्री श्रेयांसनाथ मोक्ष कल्य
  ाणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: श्रावण शुक्ल पूर्णिमा\nसू
- र्योदय: 6:20 AM • सूर्यास्त: 7:05 PM\nप
- र्व/कल्याणक: रक्षा बंधन • श्
- री श्रेयांसनाथ मोक्ष कल्या
- णक
+ ि: श्रावण शुक्ल पूर्णिमा\nपर
+ ्व/कल्याणक: रक्षा बंधन • श्र
+ ी श्रेयांसनाथ मोक्ष कल्याण
+ क
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270818@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270818
 SUMMARY:भा. कृ. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण प्रतिपदा\nस
- ूर्योदय: 6:20 AM • सूर्यास्त: 7:04 PM
+ ि: भाद्रपद कृष्ण प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270819@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270819
 SUMMARY:भा. कृ. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण द्वितीया\nस
- ूर्योदय: 6:20 AM • सूर्यास्त: 7:03 PM
+ ि: भाद्रपद कृष्ण द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270820@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270820
 SUMMARY:भा. कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण तृतीया\nसूर
- ्योदय: 6:21 AM • सूर्यास्त: 7:03 PM
+ ि: भाद्रपद कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270821@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270821
 SUMMARY:भा. कृ. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण चतुर्थी\nसू
- र्योदय: 6:21 AM • सूर्यास्त: 7:02 PM
+ ि: भाद्रपद कृष्ण चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270822@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270822
 SUMMARY:भा. कृ. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण पंचमी\nसूर्
- योदय: 6:21 AM • सूर्यास्त: 7:01 PM
+ ि: भाद्रपद कृष्ण पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270823@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270823
 SUMMARY:भा. कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण षष्ठी\nसूर्
- योदय: 6:21 AM • सूर्यास्त: 7:00 PM
+ ि: भाद्रपद कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270824@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270824
 SUMMARY:[भा. कृ. ७] श्री शांतिनाथ गर
  ्भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण सप्तमी\nसूर
- ्योदय: 6:22 AM • सूर्यास्त: 7:00 PM\nपर
- ्व/कल्याणक: श्री शांतिनाथ गर
- ्भ कल्याणक
+ ि: भाद्रपद कृष्ण सप्तमी\nपर्
+ व/कल्याणक: श्री शांतिनाथ गर्
+ भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270825@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270825
 SUMMARY:[भा. कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण अष्टमी\nसूर
- ्योदय: 6:22 AM • सूर्यास्त: 6:59 PM\nपर
- ्व/कल्याणक: अष्टमी
+ ि: भाद्रपद कृष्ण अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270826@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270826
 SUMMARY:भा. कृ. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण नवमी\nसूर्य
- ोदय: 6:22 AM • सूर्यास्त: 6:58 PM
+ ि: भाद्रपद कृष्ण नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270827@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270827
 SUMMARY:भा. कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण दशमी\nसूर्य
- ोदय: 6:22 AM • सूर्यास्त: 6:57 PM
+ ि: भाद्रपद कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270828@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270828
 SUMMARY:भा. कृ. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण एकादशी\nसूर
- ्योदय: 6:22 AM • सूर्यास्त: 6:56 PM
+ ि: भाद्रपद कृष्ण एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270829@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270829
 SUMMARY:भा. कृ. १२-१३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण द्वादशी\nसू
- र्योदय: 6:23 AM • सूर्यास्त: 6:56 PM
+ ि: भाद्रपद कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270830@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270830
 SUMMARY:[भा. कृ. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण चतुर्दशी\nस
- ूर्योदय: 6:23 AM • सूर्यास्त: 6:55 PM\n
- पर्व/कल्याणक: चतुर्दशी
+ ि: भाद्रपद कृष्ण चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270831@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270831
 SUMMARY:भा. कृ. १५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद कृष्ण अमावस्या\nस
- ूर्योदय: 6:23 AM • सूर्यास्त: 6:54 PM
+ ि: भाद्रपद कृष्ण अमावस्या
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270901@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270901
 SUMMARY:भा. शु. १
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल प्रतिपदा\nस
- ूर्योदय: 6:23 AM • सूर्यास्त: 6:53 PM
+ ि: भाद्रपद शुक्ल प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270902@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270902
 SUMMARY:भा. शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल द्वितीया\nस
- ूर्योदय: 6:23 AM • सूर्यास्त: 6:52 PM
+ ि: भाद्रपद शुक्ल द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270903@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270903
 SUMMARY:[भा. शु. ३] त्रिलोक तीज (रोट 
  तीज)
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल तृतीया\nसूर
- ्योदय: 6:24 AM • सूर्यास्त: 6:52 PM\nपर
- ्व/कल्याणक: त्रिलोक तीज (रोट 
- तीज)
+ ि: भाद्रपद शुक्ल तृतीया\nपर्
+ व/कल्याणक: त्रिलोक तीज (रोट त
+ ीज)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270904@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270904
 SUMMARY:भा. शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल चतुर्थी\nसू
- र्योदय: 6:24 AM • सूर्यास्त: 6:51 PM
+ ि: भाद्रपद शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270905@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270905
 SUMMARY:[भा. शु. ५] दशलक्षण प्रारंभ 
  • उत्तम क्षमा
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल पंचमी\nसूर्
- योदय: 6:24 AM • सूर्यास्त: 6:50 PM\nपर्
- व/कल्याणक: दशलक्षण प्रारंभ •
-  उत्तम क्षमा
+ ि: भाद्रपद शुक्ल पंचमी\nपर्व/
+ कल्याणक: दशलक्षण प्रारंभ • उ
+ त्तम क्षमा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270906@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270906
 SUMMARY:[भा. शु. ६] उत्तम मार्दव • श्
  री सुपार्श्वनाथ गर्भ कल्या
  णक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल षष्ठी\nसूर्
- योदय: 6:24 AM • सूर्यास्त: 6:49 PM\nपर्
- व/कल्याणक: उत्तम मार्दव • श्
- री सुपार्श्वनाथ गर्भ कल्या
- णक
+ ि: भाद्रपद शुक्ल षष्ठी\nपर्व/
+ कल्याणक: उत्तम मार्दव • श्री
+  सुपार्श्वनाथ गर्भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270907@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270907
 SUMMARY:[भा. शु. ७] उत्तम आर्जव
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल सप्तमी\nसूर
- ्योदय: 6:24 AM • सूर्यास्त: 6:48 PM\nपर
- ्व/कल्याणक: उत्तम आर्जव
+ ि: भाद्रपद शुक्ल सप्तमी\nपर्
+ व/कल्याणक: उत्तम आर्जव
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270908@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270908
 SUMMARY:[भा. शु. ८] अष्टमी • उत्तम शौ
  च • श्री पुष्पदंत मोक्ष कल्य
  ाणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल अष्टमी\nसूर
- ्योदय: 6:25 AM • सूर्यास्त: 6:47 PM\nपर
- ्व/कल्याणक: अष्टमी • उत्तम श
- ौच • श्री पुष्पदंत मोक्ष कल्
- याणक
+ ि: भाद्रपद शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी • उत्तम शौ
+ च • श्री पुष्पदंत मोक्ष कल्य
+ ाणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270909@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270909
 SUMMARY:[भा. शु. ९] उत्तम सत्य
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल नवमी\nसूर्य
- ोदय: 6:25 AM • सूर्यास्त: 6:46 PM\nपर्व/
- कल्याणक: उत्तम सत्य
+ ि: भाद्रपद शुक्ल नवमी\nपर्व/क
+ ल्याणक: उत्तम सत्य
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270910@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270910
 SUMMARY:[भा. शु. १०] सुगंध दशमी • उत्
  तम संयम
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल दशमी\nसूर्य
- ोदय: 6:25 AM • सूर्यास्त: 6:46 PM\nपर्व/
- कल्याणक: सुगंध दशमी • उत्तम 
- संयम
+ ि: भाद्रपद शुक्ल दशमी\nपर्व/क
+ ल्याणक: सुगंध दशमी • उत्तम स
+ ंयम
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270911@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270911
 SUMMARY:[भा. शु. ११] उत्तम तप
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल एकादशी\nसूर
- ्योदय: 6:25 AM • सूर्यास्त: 6:45 PM\nपर
- ्व/कल्याणक: उत्तम तप
+ ि: भाद्रपद शुक्ल एकादशी\nपर्
+ व/कल्याणक: उत्तम तप
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270912@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270912
 SUMMARY:[भा. शु. १२] उत्तम त्याग
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल द्वादशी\nसू
- र्योदय: 6:25 AM • सूर्यास्त: 6:44 PM\nप
- र्व/कल्याणक: उत्तम त्याग
+ ि: भाद्रपद शुक्ल द्वादशी\nपर
+ ्व/कल्याणक: उत्तम त्याग
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270913@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270913
 SUMMARY:[भा. शु. १३] उत्तम आकिंचन्य
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल त्रयोदशी\nस
- ूर्योदय: 6:25 AM • सूर्यास्त: 6:43 PM\n
- पर्व/कल्याणक: उत्तम आकिंचन्
- य
+ ि: भाद्रपद शुक्ल त्रयोदशी\nप
+ र्व/कल्याणक: उत्तम आकिंचन्य
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270914@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270914
 SUMMARY:[भा. शु. १४] अनंत चतुर्दशी • 
  उत्तम ब्रह्मचर्य • दशलक्षण 
  समाप्त • श्री वासुपूज्य मोक
  ्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल चतुर्दशी\nस
- ूर्योदय: 6:26 AM • सूर्यास्त: 6:42 PM\n
- पर्व/कल्याणक: अनंत चतुर्दशी 
- • उत्तम ब्रह्मचर्य • दशलक्ष
- ण समाप्त • श्री वासुपूज्य मो
- क्ष कल्याणक
+ ि: भाद्रपद शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: अनंत चतुर्दशी •
+  उत्तम ब्रह्मचर्य • दशलक्षण 
+ समाप्त • श्री वासुपूज्य मोक
+ ्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270915@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270915
 SUMMARY:भा. शु. १५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: भाद्रपद शुक्ल पूर्णिमा\nस
- ूर्योदय: 6:26 AM • सूर्यास्त: 6:41 PM
+ ि: भाद्रपद शुक्ल पूर्णिमा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270916@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270916
 SUMMARY:[आस. कृ. १] क्षमा वाणी पर्व
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण प्रतिपदा\nसू
- र्योदय: 6:26 AM • सूर्यास्त: 6:40 PM\nप
- र्व/कल्याणक: क्षमा वाणी पर्व
+ ि: आश्विन कृष्ण प्रतिपदा\nपर
+ ्व/कल्याणक: क्षमा वाणी पर्व
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270917@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270917
 SUMMARY:[आस. कृ. २] श्री नमिनाथ गर्भ 
  कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण द्वितीया\nसू
- र्योदय: 6:26 AM • सूर्यास्त: 6:39 PM\nप
- र्व/कल्याणक: श्री नमिनाथ गर्
- भ कल्याणक
+ ि: आश्विन कृष्ण द्वितीया\nपर
+ ्व/कल्याणक: श्री नमिनाथ गर्भ
+  कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270918@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270918
 SUMMARY:आस. कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण तृतीया\nसूर्
- योदय: 6:26 AM • सूर्यास्त: 6:38 PM
+ ि: आश्विन कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270919@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270919
 SUMMARY:आस. कृ. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण चतुर्थी\nसूर
- ्योदय: 6:26 AM • सूर्यास्त: 6:38 PM
+ ि: आश्विन कृष्ण चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270920@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270920
 SUMMARY:आस. कृ. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण पंचमी\nसूर्य
- ोदय: 6:27 AM • सूर्यास्त: 6:37 PM
+ ि: आश्विन कृष्ण पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270921@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270921
 SUMMARY:आस. कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण षष्ठी\nसूर्य
- ोदय: 6:27 AM • सूर्यास्त: 6:36 PM
+ ि: आश्विन कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270922@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270922
 SUMMARY:आस. कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण सप्तमी\nसूर्
- योदय: 6:27 AM • सूर्यास्त: 6:35 PM
+ ि: आश्विन कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270923@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270923
 SUMMARY:[आस. कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण अष्टमी\nसूर्
- योदय: 6:27 AM • सूर्यास्त: 6:34 PM\nपर्
- व/कल्याणक: अष्टमी
+ ि: आश्विन कृष्ण अष्टमी\nपर्व/
+ कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270924@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270924
 SUMMARY:आस. कृ. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण नवमी\nसूर्यो
- दय: 6:27 AM • सूर्यास्त: 6:33 PM
+ ि: आश्विन कृष्ण नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270925@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270925
 SUMMARY:आस. कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण दशमी\nसूर्यो
- दय: 6:28 AM • सूर्यास्त: 6:32 PM
+ ि: आश्विन कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270926@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270926
 SUMMARY:आस. कृ. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण एकादशी\nसूर्
- योदय: 6:28 AM • सूर्यास्त: 6:31 PM
+ ि: आश्विन कृष्ण एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270927@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270927
 SUMMARY:आस. कृ. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण द्वादशी\nसूर
- ्योदय: 6:28 AM • सूर्यास्त: 6:30 PM
+ ि: आश्विन कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270928@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270928
 SUMMARY:आस. कृ. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण त्रयोदशी\nसू
- र्योदय: 6:28 AM • सूर्यास्त: 6:30 PM
+ ि: आश्विन कृष्ण त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270929@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270929
 SUMMARY:[आस. कृ. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण चतुर्दशी\nसू
- र्योदय: 6:28 AM • सूर्यास्त: 6:29 PM\nप
- र्व/कल्याणक: चतुर्दशी
+ ि: आश्विन कृष्ण चतुर्दशी\nपर
+ ्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20270930@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:[आस. कृ. १५-१] श्री नेमिनाथ ज
  ्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन कृष्ण अमावस्या\nसू
- र्योदय: 6:29 AM • सूर्यास्त: 6:28 PM\nप
- र्व/कल्याणक: श्री नेमिनाथ ज्
- ञान कल्याणक
+ ि: आश्विन कृष्ण अमावस्या\nपर
+ ्व/कल्याणक: श्री नेमिनाथ ज्ञ
+ ान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271001@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271001
 SUMMARY:आस. शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल द्वितीया\nसू
- र्योदय: 6:29 AM • सूर्यास्त: 6:27 PM
+ ि: आश्विन शुक्ल द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271002@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271002
 SUMMARY:आस. शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल तृतीया\nसूर्
- योदय: 6:29 AM • सूर्यास्त: 6:26 PM
+ ि: आश्विन शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271003@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271003
 SUMMARY:आस. शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल चतुर्थी\nसूर
- ्योदय: 6:29 AM • सूर्यास्त: 6:25 PM
+ ि: आश्विन शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271004@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271004
 SUMMARY:आस. शु. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल पंचमी\nसूर्य
- ोदय: 6:29 AM • सूर्यास्त: 6:24 PM
+ ि: आश्विन शुक्ल पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271005@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271005
 SUMMARY:आस. शु. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल षष्ठी\nसूर्य
- ोदय: 6:30 AM • सूर्यास्त: 6:24 PM
+ ि: आश्विन शुक्ल षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271006@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271006
 SUMMARY:आस. शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल सप्तमी\nसूर्
- योदय: 6:30 AM • सूर्यास्त: 6:23 PM
+ ि: आश्विन शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271007@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271007
 SUMMARY:[आस. शु. ८] अष्टमी • श्री शीत
  लनाथ मोक्ष कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल अष्टमी\nसूर्
- योदय: 6:30 AM • सूर्यास्त: 6:22 PM\nपर्
- व/कल्याणक: अष्टमी • श्री शीत
- लनाथ मोक्ष कल्याणक
+ ि: आश्विन शुक्ल अष्टमी\nपर्व/
+ कल्याणक: अष्टमी • श्री शीतलन
+ ाथ मोक्ष कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271008@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271008
 SUMMARY:आस. शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल नवमी\nसूर्यो
- दय: 6:30 AM • सूर्यास्त: 6:21 PM
+ ि: आश्विन शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271009@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271009
 SUMMARY:आस. शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल नवमी\nसूर्यो
- दय: 6:31 AM • सूर्यास्त: 6:20 PM
+ ि: आश्विन शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271010@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271010
 SUMMARY:[आस. शु. १०] विजयादशमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल दशमी\nसूर्यो
- दय: 6:31 AM • सूर्यास्त: 6:20 PM\nपर्व/क
- ल्याणक: विजयादशमी
+ ि: आश्विन शुक्ल दशमी\nपर्व/कल
+ ्याणक: विजयादशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271011@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271011
 SUMMARY:आस. शु. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल एकादशी\nसूर्
- योदय: 6:31 AM • सूर्यास्त: 6:19 PM
+ ि: आश्विन शुक्ल एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271012@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271012
 SUMMARY:आस. शु. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल द्वादशी\nसूर
- ्योदय: 6:31 AM • सूर्यास्त: 6:18 PM
+ ि: आश्विन शुक्ल द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271013@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271013
 SUMMARY:आस. शु. १३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल त्रयोदशी\nसू
- र्योदय: 6:32 AM • सूर्यास्त: 6:17 PM
+ ि: आश्विन शुक्ल त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271014@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271014
 SUMMARY:[आस. शु. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल चतुर्दशी\nसू
- र्योदय: 6:32 AM • सूर्यास्त: 6:16 PM\nप
- र्व/कल्याणक: चतुर्दशी
+ ि: आश्विन शुक्ल चतुर्दशी\nपर
+ ्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271015@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271015
 SUMMARY:[आस. शु. १५] शरद पूर्णिमा
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: आश्विन शुक्ल पूर्णिमा\nसू
- र्योदय: 6:32 AM • सूर्यास्त: 6:16 PM\nप
- र्व/कल्याणक: शरद पूर्णिमा
+ ि: आश्विन शुक्ल पूर्णिमा\nपर
+ ्व/कल्याणक: शरद पूर्णिमा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271016@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271016
 SUMMARY:[का. कृ. १] श्री अनंतनाथ गर्
  भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण प्रतिपदा\nस
- ूर्योदय: 6:32 AM • सूर्यास्त: 6:15 PM\n
- पर्व/कल्याणक: श्री अनंतनाथ ग
- र्भ कल्याणक
+ ि: कार्तिक कृष्ण प्रतिपदा\nप
+ र्व/कल्याणक: श्री अनंतनाथ गर
+ ्भ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271017@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271017
 SUMMARY:का. कृ. २
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण द्वितीया\nस
- ूर्योदय: 6:33 AM • सूर्यास्त: 6:14 PM
+ ि: कार्तिक कृष्ण द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271018@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271018
 SUMMARY:का. कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण तृतीया\nसूर
- ्योदय: 6:33 AM • सूर्यास्त: 6:14 PM
+ ि: कार्तिक कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271019@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271019
 SUMMARY:[का. कृ. ४] श्री संभवनाथ ज्ञ
  ान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण चतुर्थी\nसू
- र्योदय: 6:33 AM • सूर्यास्त: 6:13 PM\nप
- र्व/कल्याणक: श्री संभवनाथ ज्
- ञान कल्याणक
+ ि: कार्तिक कृष्ण चतुर्थी\nपर
+ ्व/कल्याणक: श्री संभवनाथ ज्ञ
+ ान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271020@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271020
 SUMMARY:का. कृ. ५
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण पंचमी\nसूर्
- योदय: 6:34 AM • सूर्यास्त: 6:12 PM
+ ि: कार्तिक कृष्ण पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271021@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271021
 SUMMARY:का. कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण षष्ठी\nसूर्
- योदय: 6:34 AM • सूर्यास्त: 6:12 PM
+ ि: कार्तिक कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271022@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271022
 SUMMARY:का. कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण सप्तमी\nसूर
- ्योदय: 6:34 AM • सूर्यास्त: 6:11 PM
+ ि: कार्तिक कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271023@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271023
 SUMMARY:[का. कृ. ८-९] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण अष्टमी\nसूर
- ्योदय: 6:35 AM • सूर्यास्त: 6:10 PM\nपर
- ्व/कल्याणक: अष्टमी
+ ि: कार्तिक कृष्ण अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271024@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271024
 SUMMARY:का. कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण दशमी\nसूर्य
- ोदय: 6:35 AM • सूर्यास्त: 6:10 PM
+ ि: कार्तिक कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271025@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271025
 SUMMARY:का. कृ. ११
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण एकादशी\nसूर
- ्योदय: 6:35 AM • सूर्यास्त: 6:09 PM
+ ि: कार्तिक कृष्ण एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271026@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271026
 SUMMARY:का. कृ. १२
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण द्वादशी\nसू
- र्योदय: 6:36 AM • सूर्यास्त: 6:08 PM
+ ि: कार्तिक कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271027@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271027
 SUMMARY:[का. कृ. १३] धनतेरस • श्री पद
  ्मप्रभ जन्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण त्रयोदशी\nस
- ूर्योदय: 6:36 AM • सूर्यास्त: 6:08 PM\n
- पर्व/कल्याणक: धनतेरस • श्री 
- पद्मप्रभ जन्म एवं तप कल्याण
- क
+ ि: कार्तिक कृष्ण त्रयोदशी\nप
+ र्व/कल्याणक: धनतेरस • श्री प
+ द्मप्रभ जन्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271028@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271028
 SUMMARY:[का. कृ. १४] चतुर्दशी • चातु
  र्मास निष्ठापन
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण चतुर्दशी\nस
- ूर्योदय: 6:37 AM • सूर्यास्त: 6:07 PM\n
- पर्व/कल्याणक: चतुर्दशी • चात
- ुर्मास निष्ठापन
+ ि: कार्तिक कृष्ण चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी • चातु
+ र्मास निष्ठापन
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271029@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271029
 SUMMARY:[का. कृ. १५] दीपावली • महावी
  र निर्वाण • गौतम स्वामी केवल
  ज्ञान • श्री महावीर मोक्ष कल
  ्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
- ि: कार्तिक कृष्ण अमावस्या\nस
- ूर्योदय: 6:37 AM • सूर्यास्त: 6:07 PM\n
- पर्व/कल्याणक: दीपावली • महाव
- ीर निर्वाण • गौतम स्वामी केव
- लज्ञान • श्री महावीर मोक्ष क
- ल्याणक
+ ि: कार्तिक कृष्ण अमावस्या\nप
+ र्व/कल्याणक: दीपावली • महावी
+ र निर्वाण • गौतम स्वामी केवल
+ ज्ञान • श्री महावीर मोक्ष कल
+ ्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271030@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271030
 SUMMARY:[का. शु. १] नूतन वर्ष (वीर नि
  र्वाण संवत 2554)
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल प्रतिपदा\nस
- ूर्योदय: 6:37 AM • सूर्यास्त: 6:06 PM\n
- पर्व/कल्याणक: नूतन वर्ष (वीर 
- निर्वाण संवत 2554)
+ ि: कार्तिक शुक्ल प्रतिपदा\nप
+ र्व/कल्याणक: नूतन वर्ष (वीर न
+ िर्वाण संवत 2554)
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271031@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271031
 SUMMARY:[का. शु. २] भाई दूज • श्री पु
  ष्पदंत ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल द्वितीया\nस
- ूर्योदय: 6:38 AM • सूर्यास्त: 6:06 PM\n
- पर्व/कल्याणक: भाई दूज • श्री 
- पुष्पदंत ज्ञान कल्याणक
+ ि: कार्तिक शुक्ल द्वितीया\nप
+ र्व/कल्याणक: भाई दूज • श्री प
+ ुष्पदंत ज्ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271101@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271101
 SUMMARY:का. शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल तृतीया\nसूर
- ्योदय: 6:38 AM • सूर्यास्त: 6:05 PM
+ ि: कार्तिक शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271102@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271102
 SUMMARY:का. शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल चतुर्थी\nसू
- र्योदय: 6:39 AM • सूर्यास्त: 6:05 PM
+ ि: कार्तिक शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271103@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271103
 SUMMARY:[का. शु. ५] ज्ञान पंचमी
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल पंचमी\nसूर्
- योदय: 6:39 AM • सूर्यास्त: 6:04 PM\nपर्
- व/कल्याणक: ज्ञान पंचमी
+ ि: कार्तिक शुक्ल पंचमी\nपर्व/
+ कल्याणक: ज्ञान पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271104@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271104
 SUMMARY:[का. शु. ६] श्री नेमिनाथ गर्
  भ कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल षष्ठी\nसूर्
- योदय: 6:40 AM • सूर्यास्त: 6:04 PM\nपर्
- व/कल्याणक: श्री नेमिनाथ गर्भ
-  कल्याणक
+ ि: कार्तिक शुक्ल षष्ठी\nपर्व/
+ कल्याणक: श्री नेमिनाथ गर्भ क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271105@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271105
 SUMMARY:का. शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल सप्तमी\nसूर
- ्योदय: 6:40 AM • सूर्यास्त: 6:03 PM
+ ि: कार्तिक शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271106@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271106
 SUMMARY:[का. शु. ८] अष्टमी • अष्टानि
  का प्रारंभ
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल अष्टमी\nसूर
- ्योदय: 6:41 AM • सूर्यास्त: 6:03 PM\nपर
- ्व/कल्याणक: अष्टमी • अष्टानि
- का प्रारंभ
+ ि: कार्तिक शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी • अष्टानिक
+ ा प्रारंभ
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271107@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271107
 SUMMARY:का. शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल नवमी\nसूर्य
- ोदय: 6:41 AM • सूर्यास्त: 6:02 PM
+ ि: कार्तिक शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271108@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271108
 SUMMARY:का. शु. १०
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल दशमी\nसूर्य
- ोदय: 6:41 AM • सूर्यास्त: 6:02 PM
+ ि: कार्तिक शुक्ल दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271109@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271109
 SUMMARY:का. शु. ११
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल एकादशी\nसूर
- ्योदय: 6:42 AM • सूर्यास्त: 6:02 PM
+ ि: कार्तिक शुक्ल एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271110@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271110
 SUMMARY:का. शु. ११
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल एकादशी\nसूर
- ्योदय: 6:42 AM • सूर्यास्त: 6:01 PM
+ ि: कार्तिक शुक्ल एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271111@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271111
 SUMMARY:[का. शु. १२] श्री अरनाथ ज्ञा
  न कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल द्वादशी\nसू
- र्योदय: 6:43 AM • सूर्यास्त: 6:01 PM\nप
- र्व/कल्याणक: श्री अरनाथ ज्ञा
- न कल्याणक
+ ि: कार्तिक शुक्ल द्वादशी\nपर
+ ्व/कल्याणक: श्री अरनाथ ज्ञान
+  कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271112@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271112
 SUMMARY:का. शु. १३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल त्रयोदशी\nस
- ूर्योदय: 6:44 AM • सूर्यास्त: 6:01 PM
+ ि: कार्तिक शुक्ल त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271113@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271113
 SUMMARY:[का. शु. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल चतुर्दशी\nस
- ूर्योदय: 6:44 AM • सूर्यास्त: 6:01 PM\n
- पर्व/कल्याणक: चतुर्दशी
+ ि: कार्तिक शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271114@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271114
 SUMMARY:[का. शु. १५-१] कार्तिक पूर्ण
  िमा • अष्टानिका पूर्ण • श्री
   संभवनाथ जन्म कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: कार्तिक शुक्ल पूर्णिमा\nस
- ूर्योदय: 6:45 AM • सूर्यास्त: 6:00 PM\n
- पर्व/कल्याणक: कार्तिक पूर्ण
- िमा • अष्टानिका पूर्ण • श्री
-  संभवनाथ जन्म कल्याणक
+ ि: कार्तिक शुक्ल पूर्णिमा\nप
+ र्व/कल्याणक: कार्तिक पूर्णि
+ मा • अष्टानिका पूर्ण • श्री 
+ संभवनाथ जन्म कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271115@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271115
 SUMMARY:मार्ग. कृ. २
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष कृष्ण द्वितीय
- ा\nसूर्योदय: 6:45 AM • सूर्यास्त: 6:
- 00 PM
+ ा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271116@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271116
 SUMMARY:मार्ग. कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण तृतीया\n
- सूर्योदय: 6:46 AM • सूर्यास्त: 6:00 PM
+ ि: मार्गशीर्ष कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271117@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271117
 SUMMARY:मार्ग. कृ. ४
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण चतुर्थी\
- nसूर्योदय: 6:46 AM • सूर्यास्त: 6:00 P
- M
+ ि: मार्गशीर्ष कृष्ण चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271118@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271118
 SUMMARY:मार्ग. कृ. ५
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण पंचमी\nस
- ूर्योदय: 6:47 AM • सूर्यास्त: 6:00 PM
+ ि: मार्गशीर्ष कृष्ण पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271119@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271119
 SUMMARY:मार्ग. कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण षष्ठी\nस
- ूर्योदय: 6:47 AM • सूर्यास्त: 5:59 PM
+ ि: मार्गशीर्ष कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271120@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271120
 SUMMARY:मार्ग. कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण सप्तमी\n
- सूर्योदय: 6:48 AM • सूर्यास्त: 5:59 PM
+ ि: मार्गशीर्ष कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271121@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271121
 SUMMARY:[मार्ग. कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष कृष्ण अष्टमी\n
- सूर्योदय: 6:49 AM • सूर्यास्त: 5:59 PM
- \nपर्व/कल्याणक: अष्टमी
+ पर्व/कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271122@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271122
 SUMMARY:मार्ग. कृ. ९
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण नवमी\nसू
- र्योदय: 6:49 AM • सूर्यास्त: 5:59 PM
+ ि: मार्गशीर्ष कृष्ण नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271123@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271123
 SUMMARY:[मार्ग. कृ. १०] श्री महावीर 
  तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण दशमी\nसू
- र्योदय: 6:50 AM • सूर्यास्त: 5:59 PM\nप
- र्व/कल्याणक: श्री महावीर तप 
- कल्याणक
+ ि: मार्गशीर्ष कृष्ण दशमी\nपर
+ ्व/कल्याणक: श्री महावीर तप क
+ ल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271124@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271124
 SUMMARY:मार्ग. कृ. ११
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण एकादशी\n
- सूर्योदय: 6:50 AM • सूर्यास्त: 5:59 PM
+ ि: मार्गशीर्ष कृष्ण एकादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271125@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271125
 SUMMARY:मार्ग. कृ. १२
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष कृष्ण द्वादशी\
- nसूर्योदय: 6:51 AM • सूर्यास्त: 5:59 P
- M
+ ि: मार्गशीर्ष कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271126@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271126
 SUMMARY:मार्ग. कृ. १३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष कृष्ण त्रयोदश
- ी\nसूर्योदय: 6:52 AM • सूर्यास्त: 5:
- 59 PM
+ ी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271127@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271127
 SUMMARY:[मार्ग. कृ. १४] चतुर्दशी
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष कृष्ण चतुर्दश
- ी\nसूर्योदय: 6:52 AM • सूर्यास्त: 5:
- 59 PM\nपर्व/कल्याणक: चतुर्दशी
+ ी\nपर्व/कल्याणक: चतुर्दशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271128@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271128
 SUMMARY:मार्ग. कृ. १५
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष कृष्ण अमावस्य
- ा\nसूर्योदय: 6:53 AM • सूर्यास्त: 5:
- 59 PM
+ ा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271129@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271129
 SUMMARY:[मार्ग. शु. १] श्री पुष्पदं
  त जन्म एवं तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष शुक्ल प्रतिपद
- ा\nसूर्योदय: 6:53 AM • सूर्यास्त: 5:
- 59 PM\nपर्व/कल्याणक: श्री पुष्पद
+ ा\nपर्व/कल्याणक: श्री पुष्पद
  ंत जन्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271130@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271130
 SUMMARY:मार्ग. शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष शुक्ल द्वितीय
- ा\nसूर्योदय: 6:54 AM • सूर्यास्त: 5:
- 59 PM
+ ा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271201@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271201
 SUMMARY:मार्ग. शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष शुक्ल तृतीया\n
- सूर्योदय: 6:55 AM • सूर्यास्त: 5:59 PM
+ ि: मार्गशीर्ष शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271202@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271202
 SUMMARY:मार्ग. शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष शुक्ल चतुर्थी\
- nसूर्योदय: 6:55 AM • सूर्यास्त: 6:00 P
- M
+ ि: मार्गशीर्ष शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271203@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271203
 SUMMARY:मार्ग. शु. ५
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष शुक्ल पंचमी\nस
- ूर्योदय: 6:56 AM • सूर्यास्त: 6:00 PM
+ ि: मार्गशीर्ष शुक्ल पंचमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271204@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271204
 SUMMARY:मार्ग. शु. ६
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष शुक्ल षष्ठी\nस
- ूर्योदय: 6:56 AM • सूर्यास्त: 6:00 PM
+ ि: मार्गशीर्ष शुक्ल षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271205@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271205
 SUMMARY:मार्ग. शु. ७
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष शुक्ल सप्तमी\n
- सूर्योदय: 6:57 AM • सूर्यास्त: 6:00 PM
+ ि: मार्गशीर्ष शुक्ल सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271206@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271206
 SUMMARY:[मार्ग. शु. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष शुक्ल अष्टमी\n
- सूर्योदय: 6:58 AM • सूर्यास्त: 6:00 PM
- \nपर्व/कल्याणक: अष्टमी
+ पर्व/कल्याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271207@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271207
 SUMMARY:मार्ग. शु. ९
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष शुक्ल नवमी\nसू
- र्योदय: 6:58 AM • सूर्यास्त: 6:01 PM
+ ि: मार्गशीर्ष शुक्ल नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271208@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271208
 SUMMARY:[मार्ग. शु. १०] श्री अरनाथ त
  प कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष शुक्ल दशमी\nसू
- र्योदय: 6:59 AM • सूर्यास्त: 6:01 PM\nप
- र्व/कल्याणक: श्री अरनाथ तप क
- ल्याणक
+ ि: मार्गशीर्ष शुक्ल दशमी\nपर
+ ्व/कल्याणक: श्री अरनाथ तप कल
+ ्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271209@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271209
 SUMMARY:[मार्ग. शु. ११] श्री मल्लिन
  ाथ जन्म एवं तप कल्याणक • श्र
  ी नमिनाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष शुक्ल एकादशी\n
- सूर्योदय: 7:00 AM • सूर्यास्त: 6:01 PM
- \nपर्व/कल्याणक: श्री मल्लिना
- थ जन्म एवं तप कल्याणक • श्री 
- नमिनाथ ज्ञान कल्याणक
+ पर्व/कल्याणक: श्री मल्लिनाथ 
+ जन्म एवं तप कल्याणक • श्री न
+ मिनाथ ज्ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271210@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271210
 SUMMARY:मार्ग. शु. १२
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: मार्गशीर्ष शुक्ल द्वादशी\
- nसूर्योदय: 7:00 AM • सूर्यास्त: 6:01 P
- M
+ ि: मार्गशीर्ष शुक्ल द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271211@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271211
 SUMMARY:मार्ग. शु. १३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष शुक्ल त्रयोदश
- ी\nसूर्योदय: 7:01 AM • सूर्यास्त: 6:
- 02 PM
+ ी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271212@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271212
 SUMMARY:[मार्ग. शु. १४] चतुर्दशी • श
  ्री अरनाथ जन्म कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष शुक्ल चतुर्दश
- ी\nसूर्योदय: 7:01 AM • सूर्यास्त: 6:
- 02 PM\nपर्व/कल्याणक: चतुर्दशी • 
- श्री अरनाथ जन्म कल्याणक
+ ी\nपर्व/कल्याणक: चतुर्दशी • श
+ ्री अरनाथ जन्म कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271213@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271213
 SUMMARY:[मार्ग. शु. १५] श्री संभवना
  थ तप कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
  ि: मार्गशीर्ष शुक्ल पूर्णिम
- ा\nसूर्योदय: 7:02 AM • सूर्यास्त: 6:
- 02 PM\nपर्व/कल्याणक: श्री संभवना
+ ा\nपर्व/कल्याणक: श्री संभवना
  थ तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271214@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271214
 SUMMARY:पौष कृ. १
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण प्रतिपदा\nसूर्य
- ोदय: 7:02 AM • सूर्यास्त: 6:03 PM
+ ि: पौष कृष्ण प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271215@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271215
 SUMMARY:[पौष कृ. २] श्री मल्लिनाथ ज
  ्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण द्वितीया\nसूर्य
- ोदय: 7:03 AM • सूर्यास्त: 6:03 PM\nपर्व/
- कल्याणक: श्री मल्लिनाथ ज्ञा
- न कल्याणक
+ ि: पौष कृष्ण द्वितीया\nपर्व/क
+ ल्याणक: श्री मल्लिनाथ ज्ञान 
+ कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271216@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271216
 SUMMARY:पौष कृ. ३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण तृतीया\nसूर्योद
- य: 7:04 AM • सूर्यास्त: 6:04 PM
+ ि: पौष कृष्ण तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271217@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271217
 SUMMARY:पौष कृ. ४-५
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण चतुर्थी\nसूर्यो
- दय: 7:04 AM • सूर्यास्त: 6:04 PM
+ ि: पौष कृष्ण चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271218@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271218
 SUMMARY:पौष कृ. ६
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण षष्ठी\nसूर्योदय: 
- 7:05 AM • सूर्यास्त: 6:04 PM
+ ि: पौष कृष्ण षष्ठी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271219@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271219
 SUMMARY:पौष कृ. ७
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण सप्तमी\nसूर्योद
- य: 7:05 AM • सूर्यास्त: 6:05 PM
+ ि: पौष कृष्ण सप्तमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271220@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271220
 SUMMARY:[पौष कृ. ८] अष्टमी
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण अष्टमी\nसूर्योद
- य: 7:06 AM • सूर्यास्त: 6:05 PM\nपर्व/कल
- ्याणक: अष्टमी
+ ि: पौष कृष्ण अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271221@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271221
 SUMMARY:पौष कृ. ९
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण नवमी\nसूर्योदय: 7:0
- 6 AM • सूर्यास्त: 6:06 PM
+ ि: पौष कृष्ण नवमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271222@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271222
 SUMMARY:पौष कृ. १०
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण दशमी\nसूर्योदय: 7:0
- 7 AM • सूर्यास्त: 6:06 PM
+ ि: पौष कृष्ण दशमी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271223@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271223
 SUMMARY:[पौष कृ. ११] श्री चंद्रप्रभ
   जन्म एवं तप कल्याणक • श्री प
  ार्श्वनाथ जन्म एवं तप कल्या
  णक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण एकादशी\nसूर्योद
- य: 7:07 AM • सूर्यास्त: 6:07 PM\nपर्व/कल
- ्याणक: श्री चंद्रप्रभ जन्म ए
- वं तप कल्याणक • श्री पार्श्व
- नाथ जन्म एवं तप कल्याणक
+ ि: पौष कृष्ण एकादशी\nपर्व/कल्
+ याणक: श्री चंद्रप्रभ जन्म एव
+ ं तप कल्याणक • श्री पार्श्वन
+ ाथ जन्म एवं तप कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271224@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271224
 SUMMARY:पौष कृ. १२
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण द्वादशी\nसूर्यो
- दय: 7:08 AM • सूर्यास्त: 6:07 PM
+ ि: पौष कृष्ण द्वादशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271225@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271225
 SUMMARY:पौष कृ. १३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण त्रयोदशी\nसूर्य
- ोदय: 7:08 AM • सूर्यास्त: 6:08 PM
+ ि: पौष कृष्ण त्रयोदशी
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271226@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271226
 SUMMARY:[पौष कृ. १४] चतुर्दशी • श्र
  ी शीतलनाथ ज्ञान कल्याणक
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण चतुर्दशी\nसूर्य
- ोदय: 7:09 AM • सूर्यास्त: 6:08 PM\nपर्व/
- कल्याणक: चतुर्दशी • श्री शीत
- लनाथ ज्ञान कल्याणक
+ ि: पौष कृष्ण चतुर्दशी\nपर्व/क
+ ल्याणक: चतुर्दशी • श्री शीतल
+ नाथ ज्ञान कल्याणक
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271227@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271227
 SUMMARY:पौष कृ. १५
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष कृष्ण अमावस्या\nसूर्य
- ोदय: 7:09 AM • सूर्यास्त: 6:09 PM
+ ि: पौष कृष्ण अमावस्या
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271228@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271228
 SUMMARY:पौष शु. १
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष शुक्ल प्रतिपदा\nसूर्य
- ोदय: 7:10 AM • सूर्यास्त: 6:10 PM
+ ि: पौष शुक्ल प्रतिपदा
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271229@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271229
 SUMMARY:पौष शु. २
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष शुक्ल द्वितीया\nसूर्य
- ोदय: 7:10 AM • सूर्यास्त: 6:10 PM
+ ि: पौष शुक्ल द्वितीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271230@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271230
 SUMMARY:पौष शु. ३
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष शुक्ल तृतीया\nसूर्योद
- य: 7:10 AM • सूर्यास्त: 6:11 PM
+ ि: पौष शुक्ल तृतीया
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mjp-detailed-20271231@jainpanchang.org
-DTSTAMP:20261220T094323Z
+DTSTAMP:20261220T100143Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:पौष शु. ४
 DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
- ि: पौष शुक्ल चतुर्थी\nसूर्यो
- दय: 7:11 AM • सूर्यास्त: 6:11 PM
+ ि: पौष शुक्ल चतुर्थी
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
