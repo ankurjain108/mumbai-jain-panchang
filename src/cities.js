@@ -89,7 +89,7 @@ export function validateBundledSunTimes() {
   for (const d = new Date(expectedStart); d <= expectedEnd; d.setUTCDate(d.getUTCDate() + 1)) {
     expectedDates.push(d.toISOString().slice(0, 10));
   }
-  const timePattern = /^(?:[01]\\d|2[0-3]):[0-5]\\d$/;
+  const timePattern = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
   for (const city of CITIES) {
     const cityData = bundledSunTimes?.[city.id];
     if (!cityData || typeof cityData !== 'object') {
