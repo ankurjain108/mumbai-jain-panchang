@@ -15,4 +15,5 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run lint
-      - run: npm run build
+      - run: node scripts/generate-ics.mjs
+      - run: npm run build --ignore-scripts
