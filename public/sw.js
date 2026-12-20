@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mumbai-jain-panchang-v2';
+const CACHE_NAME = 'jain-panchang-v3';
 const CORE_ASSETS = [
   '/',
   '/index.html',
@@ -34,6 +34,24 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
 
+  if (event.request.url.includes('api.sunrise-sunset.org')) {
+    event.respondWith(
+      caches.match(event.request).then((cached) => {
+        const networkFetch = fetch(event.request)
+          .then((response) => {
+            if (response.ok) {
+              const clone = response.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+            }
+            return response;
+          })
+          .catch(() => cached);
+        return cached || networkFetch;
+      })
+    );
+    return;
+  }
+
   if (
     event.request.mode === 'navigate' ||
     event.request.url.endsWith('.ics')
@@ -54,11 +72,15 @@ self.addEventListener('fetch', (event) => {
     caches.match(event.request).then(
       (cached) =>
         cached ||
-        fetch(event.request).then((response) => {
-          const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          return response;
-        })
+        fetch(event.request)
+          .then((response) => {
+            if (response.ok) {
+              const clone = response.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+            }
+            return response;
+          })
+          .catch(() => caches.match('/index.html'))
     )
   );
 });

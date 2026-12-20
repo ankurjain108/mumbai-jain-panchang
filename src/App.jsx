@@ -1,5 +1,13 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
+  CITIES,
+  DEFAULT_CITY,
+  loadSavedCityId,
+  saveCityId,
+  fetchAndCacheSunTimes,
+  computeChoghadiya,
+} from './cities';
+import {
   Sun,
   Sunset,
   Calendar as CalendarIcon,
@@ -12,9 +20,6 @@ import {
   X,
   Smartphone,
   Mail,
-  Copy,
-  Check,
-  Radio,
 } from 'lucide-react';
 
 // ============================================================================
@@ -56,28 +61,6 @@ const CHOGHADIYA_META = {
   Rog:    { hi: 'रोग',    en: 'Rog',    color: 'red',   desc: 'Inauspicious • Avoid conflict' },
 };
 
-// Day sequences indexed by JS getDay() (0=Sun ... 6=Sat)
-const DAY_CHOGHADIYA_SEQ = [
-  ['Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg'], // Sun
-  ['Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit'], // Mon
-  ['Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog'],   // Tue
-  ['Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh'],  // Wed
-  ['Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh'], // Thu
-  ['Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char'],  // Fri
-  ['Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal'],  // Sat
-];
-
-// Night sequences indexed by JS getDay() (0=Sun ... 6=Sat)
-const NIGHT_CHOGHADIYA_SEQ = [
-  ['Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh'], // Sun
-  ['Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char'],  // Mon
-  ['Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal'],  // Tue
-  ['Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg'], // Wed
-  ['Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit'], // Thu
-  ['Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog'],   // Fri
-  ['Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh'],  // Sat
-];
-
 // ============================================================================
 // DATE & TIME HELPERS
 // ============================================================================
@@ -106,10 +89,13 @@ function parseTimeToMinutes(timeStr) {
   return hours * 60 + mins;
 }
 
-function formatMinutesToTime(totalMinutes) {
-  const wrapped = ((Math.round(totalMinutes) % 1440) + 1440) % 1440;
-  const h24 = Math.floor(wrapped / 60);
-  const m = wrapped % 60;
+function hhmmTo12Hour(hhmm) {
+  if (!hhmm) return '';
+  if (/AM|PM$/i.test(String(hhmm).trim())) return String(hhmm).trim();
+  const [hStr, mStr] = String(hhmm).split(':');
+  const h24 = parseInt(hStr, 10);
+  const m = parseInt(mStr, 10);
+  if (!Number.isFinite(h24) || !Number.isFinite(m)) return String(hhmm);
   const ampm = h24 >= 12 ? 'PM' : 'AM';
   const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
   return `${h12}:${String(m).padStart(2, '0')} ${ampm}`;
@@ -666,63 +652,58 @@ function getPanchangForDate(date) {
   return MASTER_PANCHANG_MAP[key] || null;
 }
 
-function getMumbaiSunTimes(date) {
+function getFallbackSunTimesForDate(date, cityId) {
   const rec = getPanchangForDate(date);
-  if (!rec) return null;
-  return {
-    sunriseMin: rec.sunriseMin,
-    sunsetMin: rec.sunsetMin,
-    sunriseFormatted: rec.sunriseFormatted,
-    sunsetFormatted: rec.sunsetFormatted,
-  };
+  if (cityId === DEFAULT_CITY.id && rec) {
+    return {
+      sunrise: rec.sunriseFormatted,
+      sunset: rec.sunsetFormatted,
+    };
+  }
+  return { sunrise: '06:15', sunset: '18:00' };
 }
 
-function getChoghadiyaForDate(date) {
-  const todaySun = getMumbaiSunTimes(date);
-  if (!todaySun) return [];
+function buildChoghadiyaSlots(date, sunriseHHMM, sunsetHHMM, nextSunriseHHMM) {
+  const computed = computeChoghadiya(
+    date.getDay(),
+    sunriseHHMM,
+    sunsetHHMM,
+    nextSunriseHHMM
+  );
 
-  const nextDate = new Date(date.getFullYear(), date.getMonth(), date.getDate() + 1);
-  const nextSun = getMumbaiSunTimes(nextDate);
-  const nextSunriseMin = nextSun ? nextSun.sunriseMin : todaySun.sunriseMin;
-
-  const dayDuration = todaySun.sunsetMin - todaySun.sunriseMin;
-  const daySlotLen = dayDuration / 8;
-
-  const nightDuration = nextSunriseMin + 1440 - todaySun.sunsetMin;
-  const nightSlotLen = nightDuration / 8;
-
-  const dow = date.getDay();
-  const daySeq = DAY_CHOGHADIYA_SEQ[dow];
-  const nightSeq = NIGHT_CHOGHADIYA_SEQ[dow];
-
-  const slots = [];
-  for (let i = 0; i < 8; i++) {
-    const startMin = todaySun.sunriseMin + i * daySlotLen;
-    const endMin = todaySun.sunriseMin + (i + 1) * daySlotLen;
-    const meta = CHOGHADIYA_META[daySeq[i]];
-    slots.push({
+  const daySlots = computed.day.map((slot) => {
+    const meta = CHOGHADIYA_META[slot.name] || CHOGHADIYA_META.Char;
+    const startMin = parseTimeToMinutes(hhmmTo12Hour(slot.start));
+    let endMin = parseTimeToMinutes(hhmmTo12Hour(slot.end));
+    if (endMin <= startMin) endMin += 1440;
+    return {
       ...meta,
       isDay: true,
       startMin,
       endMin,
-      startStr: formatMinutesToTime(startMin),
-      endStr: formatMinutesToTime(endMin),
-    });
-  }
-  for (let i = 0; i < 8; i++) {
-    const startMin = todaySun.sunsetMin + i * nightSlotLen;
-    const endMin = todaySun.sunsetMin + (i + 1) * nightSlotLen;
-    const meta = CHOGHADIYA_META[nightSeq[i]];
-    slots.push({
+      startStr: hhmmTo12Hour(slot.start),
+      endStr: hhmmTo12Hour(slot.end),
+    };
+  });
+
+  const nightSlots = computed.night.map((slot) => {
+    const meta = CHOGHADIYA_META[slot.name] || CHOGHADIYA_META.Char;
+    let startMin = parseTimeToMinutes(hhmmTo12Hour(slot.start));
+    let endMin = parseTimeToMinutes(hhmmTo12Hour(slot.end));
+    const dayEndMin = daySlots[daySlots.length - 1]?.endMin ?? startMin;
+    if (startMin < dayEndMin - 60) startMin += 1440;
+    if (endMin <= startMin) endMin += 1440;
+    return {
       ...meta,
       isDay: false,
       startMin,
       endMin,
-      startStr: formatMinutesToTime(startMin),
-      endStr: formatMinutesToTime(endMin),
-    });
-  }
-  return slots;
+      startStr: hhmmTo12Hour(slot.start),
+      endStr: hhmmTo12Hour(slot.end),
+    };
+  });
+
+  return [...daySlots, ...nightSlots];
 }
 
 // ============================================================================
@@ -761,10 +742,10 @@ function generateIcsContent(mode = 'detailed') {
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Mumbai Jain Panchang//2026-2027//HI',
+    'PRODID:-//Jain Panchang//2026-2027//HI',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
-    `X-WR-CALNAME:Mumbai Jain Panchang 2026-2027 (${mode === 'basic' ? 'Simple' : 'Detailed'})`,
+    `X-WR-CALNAME:Jain Panchang 2026-2027 (${mode === 'basic' ? 'Simple' : 'Detailed'})`,
     'X-WR-TIMEZONE:Asia/Kolkata',
   ];
 
@@ -805,7 +786,7 @@ function generateIcsContent(mode = 'detailed') {
       lines.push(
         foldIcsLine(
           `DESCRIPTION:${escapeIcsText(
-            `वीर निर्वाण संवत: ${p.vns}\nतिथि: ${formatTithiLine(p)}\nसूर्योदय: ${p.sunriseFormatted} • सूर्यास्त: ${p.sunsetFormatted}${
+            `वीर निर्वाण संवत: ${p.vns}\nतिथि: ${formatTithiLine(p)}${
               p.events.length > 0 ? `\nपर्व/कल्याणक: ${p.events.join(' • ')}` : ''
             }`
           )}`
@@ -828,8 +809,8 @@ function downloadIcsFile(mode) {
   a.href = url;
   a.download =
     mode === 'basic'
-      ? 'Mumbai_Jain_Panchang_2027_Simple.ics'
-      : 'Mumbai_Jain_Panchang_2027_Detailed.ics';
+      ? 'Jain_Panchang_2027_Simple.ics'
+      : 'Jain_Panchang_2027_Detailed.ics';
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
@@ -961,11 +942,25 @@ export default function App() {
   const [monthPickerOpen, setMonthPickerOpen] = useState(false);
   const [modalDate, setModalDate] = useState(null);
   const [manualSlotIdx, setManualSlotIdx] = useState(null);
-  const [copiedKey, setCopiedKey] = useState(null);
   const [nowMinutes, setNowMinutes] = useState(() => {
     const n = new Date();
     return n.getHours() * 60 + n.getMinutes();
   });
+
+  // 2.2 City & Sun-Time State + Change Handler
+  const [selectedCityId, setSelectedCityId] = useState(() => loadSavedCityId());
+  const selectedCity = useMemo(
+    () => CITIES.find((c) => c.id === selectedCityId) || DEFAULT_CITY,
+    [selectedCityId]
+  );
+
+  const handleCityChange = (e) => {
+    const nextId = e.target.value;
+    setSelectedCityId(nextId);
+    saveCityId(nextId);
+  };
+
+  const [sunMap, setSunMap] = useState({});
 
   const [textScale, setTextScale] = useState(() => {
     try {
@@ -985,6 +980,18 @@ export default function App() {
   const touchStartXRef = useRef(null);
   const carouselRef = useRef(null);
   const selectedBtnRef = useRef(null);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('mjp_text_scale', textScale);
+    } catch {}
+  }, [textScale]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('mjp_theme', theme);
+    } catch {}
+  }, [theme]);
 
   useEffect(() => {
     const syncClock = () => {
@@ -1045,7 +1052,7 @@ export default function App() {
 
   useEffect(() => {
     setManualSlotIdx(null);
-  }, [selectedDate]);
+  }, [selectedDate, selectedCityId]);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1080,7 +1087,6 @@ export default function App() {
     : 'bg-white border-[#EFEBE3] shadow-[0_2px_16px_rgba(28,25,23,0.03)]';
   const mutedText = isDark ? 'text-[#A8A29E]' : 'text-[#78716C]';
 
-  // Standardized 4-step type scale
   const displayCls = 'text-[1.75em] font-bold tracking-tight leading-none';
   const titleCls = 'text-[1em] font-semibold tracking-tight leading-snug';
   const bodyCls = 'text-[0.85em] font-medium leading-snug';
@@ -1104,10 +1110,72 @@ export default function App() {
 
   const isViewingToday = toDateKey(selectedDate) === toDateKey(systemToday);
 
-  // Before-Sunrise check: When viewing today before Mumbai sunrise,
-  // display today's civil date header alongside yesterday's Panchang tithi & active night Choghadiya.
-  const civilSun = useMemo(() => getMumbaiSunTimes(selectedDate), [selectedDate]);
+  const prevDate = useMemo(
+    () => new Date(selectedDate.getFullYear(), selectedDate.getMonth(), selectedDate.getDate() - 1),
+    [selectedDate]
+  );
+  const tomorrowDate = useMemo(
+    () => new Date(selectedDate.getFullYear(), selectedDate.getMonth(), selectedDate.getDate() + 1),
+    [selectedDate]
+  );
+  const hasTomorrowData = isDateInRange(tomorrowDate);
+
+  // 2.3 Fetch & Cache Sunrise/Sunset on City or Date Change (with offline fallback)
+  useEffect(() => {
+    let cancelled = false;
+    const targets = [
+      { date: prevDate, key: toDateKey(prevDate) },
+      { date: selectedDate, key: toDateKey(selectedDate) },
+      ...(hasTomorrowData ? [{ date: tomorrowDate, key: toDateKey(tomorrowDate) }] : []),
+    ];
+
+    targets.forEach(({ date, key }) => {
+      const cacheKey = `${selectedCity.id}:${key}`;
+      const fallback = getFallbackSunTimesForDate(date, selectedCity.id);
+
+      fetchAndCacheSunTimes(selectedCity, key, fallback).then((result) => {
+        if (cancelled || !result?.sunrise || !result?.sunset) return;
+        const sunriseFormatted = hhmmTo12Hour(result.sunrise);
+        const sunsetFormatted = hhmmTo12Hour(result.sunset);
+        setSunMap((prev) => ({
+          ...prev,
+          [cacheKey]: {
+            sunrise: result.sunrise,
+            sunset: result.sunset,
+            sunriseFormatted,
+            sunsetFormatted,
+            sunriseMin: parseTimeToMinutes(sunriseFormatted),
+            sunsetMin: parseTimeToMinutes(sunsetFormatted),
+          },
+        }));
+      });
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedCity, prevDate, selectedDate, tomorrowDate, hasTomorrowData]);
+
+  const getSunForDate = (date) => {
+    const key = toDateKey(date);
+    const cached = sunMap[`${selectedCity.id}:${key}`];
+    if (cached) return cached;
+    const fallback = getFallbackSunTimesForDate(date, selectedCity.id);
+    const sunriseFormatted = hhmmTo12Hour(fallback.sunrise);
+    const sunsetFormatted = hhmmTo12Hour(fallback.sunset);
+    return {
+      sunrise: fallback.sunrise,
+      sunset: fallback.sunset,
+      sunriseFormatted,
+      sunsetFormatted,
+      sunriseMin: parseTimeToMinutes(sunriseFormatted),
+      sunsetMin: parseTimeToMinutes(sunsetFormatted),
+    };
+  };
+
+  const civilSun = useMemo(() => getSunForDate(selectedDate), [selectedDate, sunMap, selectedCity.id]);
   const civilData = useMemo(() => getPanchangForDate(selectedDate), [selectedDate]);
+
   const isBeforeSunrise = useMemo(() => {
     if (!isViewingToday || !civilSun) return false;
     return nowMinutes < civilSun.sunriseMin;
@@ -1115,22 +1183,37 @@ export default function App() {
 
   const effectivePanchangDate = useMemo(() => {
     if (!isBeforeSunrise) return selectedDate;
-    const prev = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), selectedDate.getDate() - 1);
-    return isDateInRange(prev) ? prev : selectedDate;
-  }, [isBeforeSunrise, selectedDate]);
+    return isDateInRange(prevDate) ? prevDate : selectedDate;
+  }, [isBeforeSunrise, selectedDate, prevDate]);
 
   const todayData = useMemo(() => getPanchangForDate(effectivePanchangDate), [effectivePanchangDate]);
-  const todaySun = useMemo(() => getMumbaiSunTimes(effectivePanchangDate), [effectivePanchangDate]);
-
-  const tomorrowDate = useMemo(
-    () => new Date(selectedDate.getFullYear(), selectedDate.getMonth(), selectedDate.getDate() + 1),
-    [selectedDate]
+  const todaySun = useMemo(
+    () => getSunForDate(effectivePanchangDate),
+    [effectivePanchangDate, sunMap, selectedCity.id]
   );
-  const hasTomorrowData = isDateInRange(tomorrowDate);
-  const tomorrowData = useMemo(() => getPanchangForDate(tomorrowDate), [tomorrowDate]);
-  const tomorrowSun = useMemo(() => getMumbaiSunTimes(tomorrowDate), [tomorrowDate]);
 
-  const allChoghadiya = useMemo(() => getChoghadiyaForDate(effectivePanchangDate), [effectivePanchangDate]);
+  const tomorrowData = useMemo(() => getPanchangForDate(tomorrowDate), [tomorrowDate]);
+  const tomorrowSun = useMemo(
+    () => getSunForDate(tomorrowDate),
+    [tomorrowDate, sunMap, selectedCity.id]
+  );
+
+  // 2.5 Dynamic Choghadiya from selected city's sunrise & sunset
+  const allChoghadiya = useMemo(() => {
+    const nextDay = new Date(
+      effectivePanchangDate.getFullYear(),
+      effectivePanchangDate.getMonth(),
+      effectivePanchangDate.getDate() + 1
+    );
+    const nextSun = getSunForDate(nextDay);
+    return buildChoghadiyaSlots(
+      effectivePanchangDate,
+      todaySun.sunrise,
+      todaySun.sunset,
+      nextSun.sunrise
+    );
+  }, [effectivePanchangDate, todaySun, sunMap, selectedCity.id]);
+
   const activeSlotIndex = useMemo(() => {
     if (!isViewingToday || allChoghadiya.length === 0) return -1;
     const adjustedNow = nowMinutes < allChoghadiya[0].startMin ? nowMinutes + 1440 : nowMinutes;
@@ -1202,8 +1285,7 @@ export default function App() {
     }
   };
 
-  // Live webcal:// URLs automatically derived from your Vercel domain
-  const originHost = typeof window !== 'undefined' ? window.location.host : 'mumbai-jain-panchang.vercel.app';
+  const originHost = typeof window !== 'undefined' ? window.location.host : 'jain-panchang.vercel.app';
   const webcalSimpleUrl = `webcal://${originHost}/simple.ics`;
   const webcalDetailedUrl = `webcal://${originHost}/detailed.ics`;
 
@@ -1213,15 +1295,8 @@ export default function App() {
       ? webcalUrl
       : `https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcalUrl)}`;
 
-  const handleCopyWebcal = (key, url) => {
-    try {
-      navigator.clipboard.writeText(url);
-      setCopiedKey(key);
-      setTimeout(() => setCopiedKey(null), 2000);
-    } catch {}
-  };
-
   const modalData = modalDate ? getPanchangForDate(modalDate) : null;
+  const modalSun = modalDate ? getSunForDate(modalDate) : null;
 
   return (
     <div
@@ -1229,11 +1304,29 @@ export default function App() {
       style={{ fontSize: `${16 * scaleFactor}px`, fontFamily: "'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif" }}
     >
       <div className="max-w-md mx-auto px-4 pt-4 pb-28 space-y-4">
-        {/* Unified Banner Card across all 3 pages */}
+        {/* 2.4 Unified Banner Card with Jain Panchang + Persisted City Dropdown */}
         <section className={`rounded-[22px] p-4 border flex items-center gap-3.5 ${cardCls}`}>
           <DigambarJainFlag className="w-11 h-8" />
           <div className="min-w-0 flex-1">
-            <h1 className={titleCls}>Mumbai Jain Panchang</h1>
+            <div className="flex items-center justify-between gap-2">
+              <h1 className={`${titleCls} truncate`}>Jain Panchang</h1>
+              <select
+                aria-label="Select city"
+                value={selectedCityId}
+                onChange={handleCityChange}
+                className={`rounded-xl border px-2.5 py-1 text-[0.75em] font-semibold shrink-0 outline-none ${
+                  isDark
+                    ? 'bg-[#262320] border-[#3A3530] text-[#F5F2EB]'
+                    : 'bg-[#FAF8F4] border-[#E5DEC9] text-[#1C1917]'
+                }`}
+              >
+                {CITIES.map((city) => (
+                  <option key={city.id} value={city.id}>
+                    {city.nameEn}
+                  </option>
+                ))}
+              </select>
+            </div>
             <p className={`${bodyCls} text-[#B8860B] mt-0.5 truncate`}>
               {activeTab === 'about' ? 'Compiled by Dr Ankur Jain' : 'जय जिनेंद्र!'}
             </p>
@@ -1245,7 +1338,6 @@ export default function App() {
         {/* ================================================================= */}
         {activeTab === 'today' && (
           <>
-            {/* Fully Scrollable Date Carousel with centered DEC 2026 header */}
             <div className="-mx-4 px-4 py-0.5">
               <div className="relative flex items-center justify-center min-h-[2rem] mb-1.5 px-1">
                 <p className={`text-[0.75em] font-semibold tracking-wider uppercase ${mutedText}`}>
@@ -1300,7 +1392,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* Hero Panchang Card (with Before-Sunrise awareness) */}
             {todayData && todaySun ? (
               <section className={`rounded-[24px] p-5 border ${cardCls}`}>
                 <div className="flex items-start justify-between gap-3">
@@ -1330,7 +1421,7 @@ export default function App() {
                       {todayData.fullMonth} {todayData.fullPaksha.replace(' पक्ष', '')}
                     </p>
                     <p className={`${captionCls} mt-1.5 normal-case tracking-normal`}>
-                      वीर निर्वाण संवत {todayData.vns}
+                      वीर निर्वाण संवत {todayData.vns} • {selectedCity.nameEn}
                     </p>
                     {isBeforeSunrise && civilData && (
                       <p className={`${bodyCls} font-semibold text-[#B8860B] mt-2`}>
@@ -1383,11 +1474,11 @@ export default function App() {
               </section>
             )}
 
-            {/* Choghadiya Timeline Card */}
             {allChoghadiya.length > 0 && activeSlot && (
               <section className={`rounded-[24px] p-4 border ${cardCls}`}>
-                <div className="flex items-center mb-3">
+                <div className="flex items-center justify-between mb-3">
                   <h2 className={cardHeaderCls}>चौघड़िया • Choghadiya</h2>
+                  <span className={`text-[0.7em] font-medium ${mutedText}`}>{selectedCity.nameEn}</span>
                 </div>
 
                 <div className="grid grid-cols-2 gap-2.5">
@@ -1463,7 +1554,6 @@ export default function App() {
               </section>
             )}
 
-            {/* Tomorrow Preview Card */}
             {isViewingToday && hasTomorrowData && tomorrowData && tomorrowSun && (
               <div className={`w-full rounded-[24px] p-5 border text-left ${cardCls}`}>
                 <p className={`${cardHeaderCls} whitespace-nowrap truncate`}>
@@ -1734,7 +1824,6 @@ export default function App() {
         {/* ================================================================= */}
         {activeTab === 'about' && (
           <div className="space-y-4">
-            {/* Text Size & Theme */}
             <section className={`rounded-[24px] p-4 border space-y-4 ${cardCls}`}>
               <div>
                 <h2 className={`${aboutCardHeaderCls} mb-2`}>
@@ -1786,7 +1875,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* Live Calendar Subscribe (webcal://) & Offline Download (.ics) */}
             <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
               <h2 className={aboutCardHeaderCls}>
                 <Download className="w-4 h-4 text-[#B8860B]" />
@@ -1806,7 +1894,7 @@ export default function App() {
                   rel={isIOS ? undefined : 'noopener noreferrer'}
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
                 >
-                  Add
+                  Sync
                 </a>
               </div>
 
@@ -1823,12 +1911,26 @@ export default function App() {
                   rel={isIOS ? undefined : 'noopener noreferrer'}
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
                 >
-                  Add
+                  Sync
                 </a>
+              </div>
+
+              <div className="flex items-center gap-2 pt-1">
+                <button
+                  onClick={() => downloadIcsFile('basic')}
+                  className="flex-1 py-2 rounded-xl border border-current/15 text-[0.75em] font-semibold hover:bg-black/5 transition"
+                >
+                  Download Simple (.ics)
+                </button>
+                <button
+                  onClick={() => downloadIcsFile('detailed')}
+                  className="flex-1 py-2 rounded-xl border border-current/15 text-[0.75em] font-semibold hover:bg-black/5 transition"
+                >
+                  Download Detailed (.ics)
+                </button>
               </div>
             </section>
 
-            {/* How to Save App to Phone */}
             <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
               <h2 className={aboutCardHeaderCls}>
                 <Smartphone className="w-4 h-4 text-[#B8860B]" />
@@ -1854,7 +1956,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* Support */}
             <section className={`rounded-[24px] p-4 border ${cardCls}`}>
               <h2 className={`${aboutCardHeaderCls} mb-1`}>
                 <Mail className="w-4 h-4 text-[#B8860B]" />
@@ -1911,16 +2012,18 @@ export default function App() {
               </button>
             </div>
 
-            <div className="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-current/10 text-[0.82em]">
-              <div>
-                <span className={mutedText}>सूर्योदय: </span>
-                <span className="font-semibold">{modalData.sunriseFormatted}</span>
+            {modalSun && (
+              <div className="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-current/10 text-[0.82em]">
+                <div>
+                  <span className={mutedText}>सूर्योदय ({selectedCity.nameEn}): </span>
+                  <span className="font-semibold">{modalSun.sunriseFormatted}</span>
+                </div>
+                <div>
+                  <span className={mutedText}>सूर्यास्त ({selectedCity.nameEn}): </span>
+                  <span className="font-semibold">{modalSun.sunsetFormatted}</span>
+                </div>
               </div>
-              <div>
-                <span className={mutedText}>सूर्यास्त: </span>
-                <span className="font-semibold">{modalData.sunsetFormatted}</span>
-              </div>
-            </div>
+            )}
 
             {modalData.events.length > 0 && (
               <div className="flex flex-wrap gap-1.5 mt-4 pt-3 border-t border-current/10">
