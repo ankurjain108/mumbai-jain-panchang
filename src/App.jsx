@@ -994,6 +994,15 @@ export default function App() {
               </section>
             )}
 
+            {todayData && allChoghadiya.length === 0 && (
+              <section className={`rounded-[24px] p-4 border text-center ${cardCls}`}>
+                <h2 className={cardHeaderCls}>चौघड़िया • Choghadiya</h2>
+                <p className={`text-sm mt-2 ${mutedText}`}>
+                  Choghadiya is unavailable because the required sunrise or sunset data is missing or invalid.
+                </p>
+              </section>
+            )}
+
             {isViewingToday && hasTomorrowData && tomorrowData && tomorrowSun && (
               <div className={`w-full rounded-[24px] p-5 border text-left ${cardCls}`}>
                 <p className={`${cardHeaderCls} whitespace-nowrap truncate`}>
