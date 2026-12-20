@@ -99,10 +99,10 @@ function buildIcs(mode) {
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Mumbai Jain Panchang//2026-2027//HI',
+    'PRODID:-//Jain Panchang//2026-2027//HI',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
-    `X-WR-CALNAME:Mumbai Jain Panchang (${mode === 'basic' ? 'Simple' : 'Detailed'})`,
+    `X-WR-CALNAME:Jain Panchang (${mode === 'basic' ? 'Simple' : 'Detailed'})`,
     'X-WR-TIMEZONE:Asia/Kolkata',
   ];
 
