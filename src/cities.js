@@ -1,5 +1,3 @@
-import bundledSunTimes from './data/sunTimes20City.json';
-
 export const CITY_STORAGE_KEY = 'jp_selected_city_v1';
 export const SUN_CACHE_PREFIX = 'jp_sun_v1';
 
@@ -66,10 +64,6 @@ export function setCachedSunTimes(cityId, dateIso, sunTimes) {
   }
 }
 
-export function getBundledSunTimes(cityId, dateIso) {
-  return bundledSunTimes?.[cityId]?.[dateIso] || null;
-}
-
 function toHHMM(dateObj, tzOffsetHours = 5.5) {
   if (!(dateObj instanceof Date) || Number.isNaN(dateObj.getTime())) return null;
   const shiftedMs = dateObj.getTime() + tzOffsetHours * 3600 * 1000;
@@ -81,7 +75,7 @@ function toHHMM(dateObj, tzOffsetHours = 5.5) {
 
 /**
  * Fetches sunrise/sunset from sunrise-sunset.org for (city, dateIso = 'YYYY-MM-DD'),
- * caches locally, and falls back to cached, bundled 20-city JSON, or default times.
+ * caches locally and falls back only to previously cached or supplied authoritative times.
  */
 const inFlightSunRequests = new Map();
 export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
@@ -93,13 +87,8 @@ export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
 }
 async function fetchSunTimes(city, dateIso, fallbackSun = null) {
   const cached = getCachedSunTimes(city.id, dateIso);
-  const bundled = getBundledSunTimes(city.id, dateIso);
-
   if (cached?.sunrise && cached?.sunset && typeof navigator !== 'undefined' && !navigator.onLine) {
     return cached;
-  }
-  if (bundled?.sunrise && bundled?.sunset && typeof navigator !== 'undefined' && !navigator.onLine) {
-    return { ...bundled, source: 'bundled' };
   }
 
   try {
@@ -122,9 +111,6 @@ async function fetchSunTimes(city, dateIso, fallbackSun = null) {
     return payload;
   } catch {
     if (cached?.sunrise && cached?.sunset) return cached;
-    if (bundled?.sunrise && bundled?.sunset) {
-      return { sunrise: bundled.sunrise, sunset: bundled.sunset, source: 'bundled' };
-    }
     if (fallbackSun?.sunrise && fallbackSun?.sunset) {
       return { sunrise: fallbackSun.sunrise, sunset: fallbackSun.sunset, source: fallbackSun.source || 'master' };
     }
