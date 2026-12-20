@@ -47,7 +47,7 @@ export const NIGHT_CHOGHADIYA_SEQ = [
 
 /**
  * Computes 8 day and 8 night Choghadiya slots from a city's sunrise & sunset.
- * nextSunriseHHMM defaults to sunrise + 24h if tomorrow's sunrise isn't passed.
+ * An explicit next-day sunrise is required; no synthetic time is inferred.
  */
 export function computeChoghadiya(dayOfWeek, sunriseHHMM, sunsetHHMM, nextSunriseHHMM) {
   if (!Number.isInteger(dayOfWeek) || dayOfWeek < 0 || dayOfWeek > 6) throw new Error('Invalid dayOfWeek');
