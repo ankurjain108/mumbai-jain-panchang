@@ -7,7 +7,7 @@ const CITY_IDS = [
   'nagpur', 'pune', 'rajkot', 'ranchi', 'udaipur',
 ];
 const START = new Date(Date.UTC(2026, 10, 10));
-const END = new Date(Date.UTC(2027, 11, 31));
+const END = new Date(Date.UTC(2028, 0, 1));
 const TIME = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
 
 const expectedDates = [];
