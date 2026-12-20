@@ -8,6 +8,8 @@ import {
   loadSavedCityId,
   saveCityId,
   fetchAndCacheSunTimes,
+  getBundledSunTimes,
+  validateBundledSunTimes,
   computeChoghadiya,
 } from './cities';
 import {
@@ -190,15 +192,7 @@ function getPanchangForDate(date) {
 }
 
 function getFallbackSunTimesForDate(date, cityId) {
-  const key = toDateKey(date);
-  const rec = getPanchangForDate(date);
-  if (cityId === DEFAULT_CITY.id && rec) {
-    return {
-      sunrise: rec.sunriseFormatted,
-      sunset: rec.sunsetFormatted,
-    };
-  }
-  return null;
+  return getBundledSunTimes(cityId, toDateKey(date));
 }
 
 function buildChoghadiyaSlots(date, sunriseHHMM, sunsetHHMM, nextSunriseHHMM) {
@@ -444,6 +438,15 @@ export default function App() {
       window.removeEventListener('focus', syncClock);
       document.removeEventListener('visibilitychange', onVisibility);
     };
+  }, []);
+
+  useEffect(() => {
+    const errors = validateBundledSunTimes();
+    if (errors.length) {
+      console.error('[Jain Panchang] Bundled sunrise/sunset data validation failed:', errors);
+    } else {
+      console.info('[Jain Panchang] Bundled sunrise/sunset data validated: 20 cities × 417 dates.');
+    }
   }, []);
 
   useEffect(() => {
