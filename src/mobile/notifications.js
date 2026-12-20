@@ -10,7 +10,7 @@ function formatEnglishDate(date) {
 
 export function formatPanchangNotification(date, panchang, sunTimes, city) {
   const parts = [formatEnglishDate(date)];
-  if (panchang?.tithi) parts.push(panchang.tithi);
+  if (panchang?.notificationTithi || panchang?.tithi) parts.push(panchang.notificationTithi || panchang.tithi);
   if (sunTimes?.sunrise) parts.push(`${city.nameEn} Sunrise ${sunTimes.sunrise}`);
   if (sunTimes?.sunset) parts.push(`Sunset ${sunTimes.sunset}`);
   if (panchang?.parvs?.length) parts.push(panchang.parvs.join(', '));
