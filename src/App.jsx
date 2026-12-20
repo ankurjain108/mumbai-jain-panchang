@@ -1797,7 +1797,7 @@ export default function App() {
                 <div className="min-w-0">
                   <p className="text-[0.9em] font-semibold">Simple Calendar</p>
                   <p className={`text-[0.75em] ${mutedText}`}>
-                    2027 के सभी प्रमुख पर्व और तीर्थंकर जन्म एवं मोक्ष कल्याणक शामिल हैं।
+                    2027 के सभी प्रमुख पर्व और 24 तीर्थंकरों के जन्म एवं मोक्ष कल्याणक शामिल हैं।
                   </p>
                 </div>
                 <a
@@ -1815,7 +1815,7 @@ export default function App() {
                 <div className="min-w-0">
                   <p className="text-[0.9em] font-semibold">Detailed Calendar</p>
                   <p className={`text-[0.75em] ${mutedText}`}>
-                    2027 की दैनिक तिथि, सभी प्रमुख पर्व और तीर्थंकर कल्याणक शामिल हैं।
+                    2027 की दैनिक तिथि, सभी प्रमुख पर्व और 24 तीर्थंकरों के सभी कल्याणक शामिल हैं।
                   </p>
                 </div>
                 <a
