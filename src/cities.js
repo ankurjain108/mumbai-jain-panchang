@@ -1,3 +1,5 @@
+import bundledSunTimes from './data/sunTimes20City.json';
+
 export const CITY_STORAGE_KEY = 'jp_selected_city_v1';
 export const SUN_CACHE_PREFIX = 'jp_sun_v1';
 
@@ -64,6 +66,28 @@ export function setCachedSunTimes(cityId, dateIso, sunTimes) {
   }
 }
 
+export function getBundledSunTimes(cityId, dateIso) {
+  return bundledSunTimes?.[cityId]?.[dateIso] || null;
+}
+
+export function getBundledNextSunrise(cityId, dateObj, fallbackSunrise = null) {
+  const nextDate = new Date(
+    dateObj.getFullYear(),
+    dateObj.getMonth(),
+    dateObj.getDate() + 1
+  );
+  const nextIso = `${nextDate.getFullYear()}-${String(nextDate.getMonth() + 1).padStart(2, '0')}-${String(nextDate.getDate()).padStart(2, '0')}`;
+  const todayIso = `${dateObj.getFullYear()}-${String(dateObj.getMonth() + 1).padStart(2, '0')}-${String(dateObj.getDate()).padStart(2, '0')}`;
+
+  return (
+    getBundledSunTimes(cityId, nextIso)?.sunrise ||
+    getCachedSunTimes(cityId, nextIso)?.sunrise ||
+    fallbackSunrise ||
+    getBundledSunTimes(cityId, todayIso)?.sunrise ||
+    '06:15'
+  );
+}
+
 function toHHMM(dateObj, tzOffsetHours = 5.5) {
   if (!(dateObj instanceof Date) || Number.isNaN(dateObj.getTime())) return null;
   const shiftedMs = dateObj.getTime() + tzOffsetHours * 3600 * 1000;
@@ -75,12 +99,17 @@ function toHHMM(dateObj, tzOffsetHours = 5.5) {
 
 /**
  * Fetches sunrise/sunset from sunrise-sunset.org for (city, dateIso = 'YYYY-MM-DD'),
- * caches locally, and falls back to cached or provided default times when offline.
+ * caches locally, and falls back to cached, bundled 20-city JSON, or default times.
  */
 export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
   const cached = getCachedSunTimes(city.id, dateIso);
+  const bundled = getBundledSunTimes(city.id, dateIso);
+
   if (cached?.sunrise && cached?.sunset && typeof navigator !== 'undefined' && !navigator.onLine) {
     return cached;
+  }
+  if (bundled?.sunrise && bundled?.sunset && typeof navigator !== 'undefined' && !navigator.onLine) {
+    return { ...bundled, source: 'bundled' };
   }
 
   try {
@@ -99,6 +128,9 @@ export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
     return payload;
   } catch {
     if (cached?.sunrise && cached?.sunset) return cached;
+    if (bundled?.sunrise && bundled?.sunset) {
+      return { sunrise: bundled.sunrise, sunset: bundled.sunset, source: 'bundled' };
+    }
     if (fallbackSun?.sunrise && fallbackSun?.sunset) {
       const payload = { sunrise: fallbackSun.sunrise, sunset: fallbackSun.sunset, source: 'fallback' };
       setCachedSunTimes(city.id, dateIso, payload);
@@ -108,8 +140,18 @@ export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
   }
 }
 
-export function hhmmToMinutes(hhmm) {
-  const [h, m] = String(hhmm).split(':').map(Number);
+export function hhmmToMinutes(timeStr) {
+  const s = String(timeStr || '').trim();
+  const match12 = s.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+  if (match12) {
+    let h = parseInt(match12[1], 10);
+    const m = parseInt(match12[2], 10);
+    const period = match12[3].toUpperCase();
+    if (period === 'PM' && h !== 12) h += 12;
+    if (period === 'AM' && h === 12) h = 0;
+    return h * 60 + m;
+  }
+  const [h, m] = s.split(':').map(Number);
   return (Number.isFinite(h) ? h : 6) * 60 + (Number.isFinite(m) ? m : 0);
 }
 
@@ -121,24 +163,24 @@ export function minutesToHHMM(totalMinutes) {
 }
 
 // Standard Choghadiya sequences (7 day types: Sun=0 ... Sat=6)
-const DAY_CHOGHADIYA_ORDER = [
-  ['Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg'],
-  ['Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit'],
-  ['Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog'],
-  ['Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh'],
-  ['Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh'],
-  ['Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char'],
-  ['Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal'],
+export const DAY_CHOGHADIYA_SEQ = [
+  ['Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg'], // Sun
+  ['Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit'], // Mon
+  ['Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog'],   // Tue
+  ['Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh'],  // Wed
+  ['Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal', 'Shubh'], // Thu
+  ['Char', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog', 'Udveg', 'Char'],  // Fri
+  ['Kaal', 'Shubh', 'Rog', 'Udveg', 'Char', 'Labh', 'Amrit', 'Kaal'],  // Sat
 ];
 
-const NIGHT_CHOGHADIYA_ORDER = [
-  ['Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh'],
-  ['Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char'],
-  ['Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal'],
-  ['Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh'],
-  ['Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog'],
-  ['Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit'],
-  ['Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg'],
+export const NIGHT_CHOGHADIYA_SEQ = [
+  ['Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh'], // Sun
+  ['Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char'],  // Mon
+  ['Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal'],  // Tue
+  ['Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg'], // Wed
+  ['Amrit', 'Char', 'Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit'], // Thu
+  ['Rog', 'Kaal', 'Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog'],   // Fri
+  ['Labh', 'Udveg', 'Shubh', 'Amrit', 'Char', 'Rog', 'Kaal', 'Labh'],  // Sat
 ];
 
 /**
@@ -155,8 +197,8 @@ export function computeChoghadiya(dayOfWeek, sunriseHHMM, sunsetHHMM, nextSunris
   const daySlotLen = (sunsetMin - sunriseMin) / 8;
   const nightSlotLen = (nextSunriseMin - sunsetMin) / 8;
 
-  const daySeq = DAY_CHOGHADIYA_ORDER[dayOfWeek] || DAY_CHOGHADIYA_ORDER[0];
-  const nightSeq = NIGHT_CHOGHADIYA_ORDER[dayOfWeek] || NIGHT_CHOGHADIYA_ORDER[0];
+  const daySeq = DAY_CHOGHADIYA_SEQ[dayOfWeek] || DAY_CHOGHADIYA_SEQ[0];
+  const nightSeq = NIGHT_CHOGHADIYA_SEQ[dayOfWeek] || NIGHT_CHOGHADIYA_SEQ[0];
 
   const day = daySeq.map((name, i) => ({
     slot: i + 1,

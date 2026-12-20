@@ -6,6 +6,8 @@ import {
   saveCityId,
   fetchAndCacheSunTimes,
   computeChoghadiya,
+  getBundledSunTimes,
+  getBundledNextSunrise,
 } from './cities';
 import {
   Sun,
@@ -653,6 +655,11 @@ function getPanchangForDate(date) {
 }
 
 function getFallbackSunTimesForDate(date, cityId) {
+  const key = toDateKey(date);
+  const bundled = getBundledSunTimes(cityId, key);
+  if (bundled?.sunrise && bundled?.sunset) {
+    return bundled;
+  }
   const rec = getPanchangForDate(date);
   if (cityId === DEFAULT_CITY.id && rec) {
     return {
@@ -704,117 +711,6 @@ function buildChoghadiyaSlots(date, sunriseHHMM, sunsetHHMM, nextSunriseHHMM) {
   });
 
   return [...daySlots, ...nightSlots];
-}
-
-// ============================================================================
-// ICS EXPORT HELPERS (RFC 5545 compliant escaping & UTF-8 byte line folding)
-// ============================================================================
-
-function escapeIcsText(str) {
-  return String(str)
-    .replace(/\\/g, '\\\\')
-    .replace(/;/g, '\\;')
-    .replace(/,/g, '\\,')
-    .replace(/\r?\n/g, '\\n');
-}
-
-function foldIcsLine(line) {
-  const maxBytes = 75;
-  const encoder = new TextEncoder();
-  if (encoder.encode(line).length <= maxBytes) return line;
-  const parts = [];
-  let current = '';
-  for (const ch of line) {
-    const candidate = current + ch;
-    if (encoder.encode(candidate).length > maxBytes) {
-      parts.push(current);
-      current = ' ' + ch;
-    } else {
-      current = candidate;
-    }
-  }
-  if (current) parts.push(current);
-  return parts.join('\r\n');
-}
-
-function generateIcsContent(mode = 'detailed') {
-  const dtStamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
-  const lines = [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//Jain Panchang//2026-2027//HI',
-    'CALSCALE:GREGORIAN',
-    'METHOD:PUBLISH',
-    `X-WR-CALNAME:Jain Panchang 2026-2027 (${mode === 'basic' ? 'Simple' : 'Detailed'})`,
-    'X-WR-TIMEZONE:Asia/Kolkata',
-  ];
-
-  const start = new Date(MIN_SUPPORTED_DATE);
-  const end = new Date(MAX_SUPPORTED_DATE);
-  for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
-    const p = getPanchangForDate(d);
-    if (!p) continue;
-    const y = d.getFullYear();
-    const m = String(d.getMonth() + 1).padStart(2, '0');
-    const day = String(d.getDate()).padStart(2, '0');
-    const stamp = `${y}${m}${day}`;
-
-    if (mode === 'basic') {
-      const filtered = p.events.filter((e) => !isKalyanakEvent(e) || isBasicKalyanak(e));
-      if (filtered.length === 0) continue;
-      lines.push('BEGIN:VEVENT');
-      lines.push(`UID:mjp-basic-${stamp}@jainpanchang.org`);
-      lines.push(`DTSTAMP:${dtStamp}`);
-      lines.push(`DTSTART;VALUE=DATE:${stamp}`);
-      lines.push(foldIcsLine(`SUMMARY:${escapeIcsText(filtered.join(' • '))}`));
-      lines.push(
-        foldIcsLine(
-          `DESCRIPTION:${escapeIcsText(
-            `वीर निर्वाण संवत: ${p.vns}\nतिथि: ${formatTithiLine(p)}\nपर्व/कल्याणक: ${filtered.join(' • ')}`
-          )}`
-        )
-      );
-      lines.push('STATUS:CONFIRMED');
-      lines.push('END:VEVENT');
-    } else {
-      const summary = p.events.length > 0 ? `[${p.tithi}] ${p.events.join(' • ')}` : p.tithi;
-      lines.push('BEGIN:VEVENT');
-      lines.push(`UID:mjp-detailed-${stamp}@jainpanchang.org`);
-      lines.push(`DTSTAMP:${dtStamp}`);
-      lines.push(`DTSTART;VALUE=DATE:${stamp}`);
-      lines.push(foldIcsLine(`SUMMARY:${escapeIcsText(summary)}`));
-      lines.push(
-        foldIcsLine(
-          `DESCRIPTION:${escapeIcsText(
-            `वीर निर्वाण संवत: ${p.vns}\nतिथि: ${formatTithiLine(p)}${
-              p.events.length > 0 ? `\nपर्व/कल्याणक: ${p.events.join(' • ')}` : ''
-            }`
-          )}`
-        )
-      );
-      lines.push('STATUS:CONFIRMED');
-      lines.push('END:VEVENT');
-    }
-  }
-
-  lines.push('END:VCALENDAR');
-  return lines.join('\r\n');
-}
-
-function downloadIcsFile(mode) {
-  const content = generateIcsContent(mode);
-  const blob = new Blob([content], { type: 'text/calendar;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download =
-    mode === 'basic'
-      ? 'Jain_Panchang_2027_Simple.ics'
-      : 'Jain_Panchang_2027_Detailed.ics';
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 // ============================================================================
@@ -1206,11 +1102,15 @@ export default function App() {
       effectivePanchangDate.getDate() + 1
     );
     const nextSun = getSunForDate(nextDay);
+    const nextSunrise =
+      nextSun?.sunrise ||
+      getBundledNextSunrise(selectedCity.id, effectivePanchangDate, todaySun.sunrise);
+
     return buildChoghadiyaSlots(
       effectivePanchangDate,
       todaySun.sunrise,
       todaySun.sunset,
-      nextSun.sunrise
+      nextSunrise
     );
   }, [effectivePanchangDate, todaySun, sunMap, selectedCity.id]);
 
