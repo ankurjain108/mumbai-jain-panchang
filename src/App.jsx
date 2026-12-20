@@ -174,6 +174,9 @@ const MASTER_PANCHANG_MAP = (() => {
       sunriseMin: parseTimeToMinutes(sunriseStr),
       sunsetMin: parseTimeToMinutes(sunsetStr),
       events,
+      parvs,
+      kalyanaks,
+      notificationTithi: `${fullMonth} ${isShukla ? 'शुक्ल' : 'कृष्ण'} ${full}`,
     };
   });
   return map;
