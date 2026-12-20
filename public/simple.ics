@@ -1,0 +1,1134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mumbai Jain Panchang//2026-2027//HI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mumbai Jain Panchang (Simple)
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:mjp-basic-20261110@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261110
+SUMMARY:नूतन वर्ष (वीर निर्वाण सं
+ वत 2553)
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक शुक्ल प्रतिपदा\nप
+ र्व/कल्याणक: नूतन वर्ष (वीर न
+ िर्वाण संवत 2553)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261111@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261111
+SUMMARY:भाई दूज
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक शुक्ल द्वितीया\nप
+ र्व/कल्याणक: भाई दूज
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261114@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261114
+SUMMARY:ज्ञान पंचमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक शुक्ल पंचमी\nपर्व/
+ कल्याणक: ज्ञान पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261117@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261117
+SUMMARY:अष्टमी • अष्टान्हिका प्र
+ ारंभ
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी • अष्टान्ह
+ िका प्रारंभ
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261123@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261123
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261124@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261124
+SUMMARY:कार्तिक पूर्णिमा • अष्टा
+ न्हिका पूर्ण • श्री संभवनाथ 
+ जन्म कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक शुक्ल पूर्णिमा\nप
+ र्व/कल्याणक: कार्तिक पूर्णि
+ मा • अष्टान्हिका पूर्ण • श्र
+ ी संभवनाथ जन्म कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261201@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: मार्गशीर्ष कृष्ण अष्टमी\n
+ पर्व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261207@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: मार्गशीर्ष कृष्ण चतुर्दश
+ ी\nपर्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261217@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: मार्गशीर्ष शुक्ल अष्टमी\n
+ पर्व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261223@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261223
+SUMMARY:चतुर्दशी • श्री अरनाथ जन्
+ म कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: मार्गशीर्ष शुक्ल चतुर्दश
+ ी\nपर्व/कल्याणक: चतुर्दशी • श
+ ्री अरनाथ जन्म कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20261231@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष कृष्ण अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270106@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष कृष्ण चतुर्दशी\nपर्व/क
+ ल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270114@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:देवदर्शन दिवस (मकर संक्रा
+ ंति)
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष शुक्ल षष्ठी\nपर्व/कल्य
+ ाणक: देवदर्शन दिवस (मकर संक्
+ रांति)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270116@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष शुक्ल अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270121@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: पौष शुक्ल चतुर्दशी\nपर्व/क
+ ल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270129@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ कृष्ण अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270205@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:चतुर्दशी • श्री आदिनाथ मो
+ क्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ कृष्ण चतुर्दशी\nपर्व/क
+ ल्याणक: चतुर्दशी • श्री आदिन
+ ाथ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270210@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:दशलक्षण व्रत प्रारंभ
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ शुक्ल चतुर्थी\nपर्व/कल
+ ्याणक: दशलक्षण व्रत प्रारंभ
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270214@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ शुक्ल अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270216@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270216
+SUMMARY:श्री अजितनाथ जन्म कल्याण
+ क
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ शुक्ल दशमी\nपर्व/कल्या
+ णक: श्री अजितनाथ जन्म कल्याण
+ क
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270219@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270219
+SUMMARY:चतुर्दशी • दशलक्षण व्रत प
+ ूर्ण
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: माघ शुक्ल त्रयोदशी\nपर्व/क
+ ल्याणक: चतुर्दशी • दशलक्षण व
+ ्रत पूर्ण
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270224@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270224
+SUMMARY:श्री पद्मप्रभ मोक्ष कल्य
+ ाणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन कृष्ण चतुर्थी\nपर
+ ्व/कल्याणक: श्री पद्मप्रभ मो
+ क्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270227@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270227
+SUMMARY:श्री सुपार्श्वनाथ मोक्ष 
+ कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन कृष्ण सप्तमी\nपर्
+ व/कल्याणक: श्री सुपार्श्वना
+ थ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270228@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन कृष्ण अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270304@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270304
+SUMMARY:श्री मुनिसुव्रतनाथ मोक्
+ ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन कृष्ण द्वादशी\nपर
+ ्व/कल्याणक: श्री मुनिसुव्रत
+ नाथ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270307@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270307
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन कृष्ण चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270313@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270313
+SUMMARY:श्री मल्लिनाथ मोक्ष कल्य
+ ाणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन शुक्ल पंचमी\nपर्व/
+ कल्याणक: श्री मल्लिनाथ मोक्
+ ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270315@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:अष्टान्हिका प्रारंभ • श्
+ री चंद्रप्रभ मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन शुक्ल सप्तमी\nपर्
+ व/कल्याणक: अष्टान्हिका प्रा
+ रंभ • श्री चंद्रप्रभ मोक्ष क
+ ल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270316@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270316
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270321@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270321
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270322@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270322
+SUMMARY:अष्टान्हिका पूर्ण
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: फाल्गुन शुक्ल पूर्णिमा\nप
+ र्व/कल्याणक: अष्टान्हिका पू
+ र्ण
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270330@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270330
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र कृष्ण अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270331@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:तीर्थंकर दिवस
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र कृष्ण नवमी\nपर्व/कल्
+ याणक: तीर्थंकर दिवस
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270405@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270405
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र कृष्ण चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270406@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270406
+SUMMARY:श्री अरनाथ मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र कृष्ण अमावस्या\nपर्
+ व/कल्याणक: श्री अरनाथ मोक्ष 
+ कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270410@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270410
+SUMMARY:दशलक्षण व्रत प्रारंभ
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र शुक्ल चतुर्थी\nपर्व/
+ कल्याणक: दशलक्षण व्रत प्रार
+ ंभ
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270411@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270411
+SUMMARY:श्री अजितनाथ मोक्ष कल्या
+ णक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र शुक्ल पंचमी\nपर्व/कल
+ ्याणक: श्री अजितनाथ मोक्ष कल
+ ्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270412@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270412
+SUMMARY:श्री संभवनाथ मोक्ष कल्या
+ णक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र शुक्ल षष्ठी\nपर्व/कल
+ ्याणक: श्री संभवनाथ मोक्ष कल
+ ्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270414@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270414
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र शुक्ल अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270418@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270418
+SUMMARY:महावीर जयंती • श्री महावी
+ र जन्म कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र शुक्ल त्रयोदशी\nपर्
+ व/कल्याणक: महावीर जयंती • श्
+ री महावीर जन्म कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270419@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270419
+SUMMARY:चतुर्दशी • दशलक्षण व्रत प
+ ूर्ण
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: चैत्र शुक्ल चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी • दशलक्ष
+ ण व्रत पूर्ण
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270429@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख कृष्ण अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270505@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270505
+SUMMARY:चतुर्दशी • श्री नमिनाथ मो
+ क्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख कृष्ण चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी • श्री न
+ मिनाथ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270508@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270508
+SUMMARY:अक्षय तृतीया
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल द्वितीया\nपर्
+ व/कल्याणक: अक्षय तृतीया
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270513@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270519@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270519
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: वैशाख शुक्ल चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270528@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270528
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270603@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270603
+SUMMARY:चतुर्दशी • शांति धारा दिव
+ स
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ कृष्ण चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी • शांत
+ ि धारा दिवस
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270608@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270608
+SUMMARY:श्री धर्मनाथ मोक्ष कल्या
+ णक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ शुक्ल चतुर्थी\nपर
+ ्व/कल्याणक: श्री धर्मनाथ मोक
+ ्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270609@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270609
+SUMMARY:श्रुत पंचमी (जिनवाणी दिवस
+ )
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ शुक्ल पंचमी\nपर्व/
+ कल्याणक: श्रुत पंचमी (जिनवाण
+ ी दिवस)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270611@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270611
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270617@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: ज्येष्ठ शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270627@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270627
+SUMMARY:अष्टमी • श्री विमलनाथ मोक
+ ्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी • श्री विमलना
+ थ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270703@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270703
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ कृष्ण चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270708@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270708
+SUMMARY:ऋषि पंचमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल पंचमी\nपर्व/कल
+ ्याणक: ऋषि पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270710@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270710
+SUMMARY:श्री नेमिनाथ मोक्ष कल्या
+ णक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल सप्तमी\nपर्व/क
+ ल्याणक: श्री नेमिनाथ मोक्ष क
+ ल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270711@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270711
+SUMMARY:अष्टमी • अष्टान्हिका प्र
+ ारंभ
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल अष्टमी\nपर्व/क
+ ल्याणक: अष्टमी • अष्टान्हिक
+ ा प्रारंभ
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270717@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270717
+SUMMARY:चतुर्दशी • चातुर्मास प्र
+ ारंभ (कलश स्थापना)
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल चतुर्दशी\nपर्
+ व/कल्याणक: चतुर्दशी • चातुर्
+ मास प्रारंभ (कलश स्थापना)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270718@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270718
+SUMMARY:अष्टान्हिका पूर्ण
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आषाढ़ शुक्ल पूर्णिमा\nपर्
+ व/कल्याणक: अष्टान्हिका पूर्
+ ण
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270719@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270719
+SUMMARY:वीर शासन जयंती • युग परिव
+ र्तन दिवस
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण प्रतिपदा\nपर
+ ्व/कल्याणक: वीर शासन जयंती • 
+ युग परिवर्तन दिवस
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270727@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270727
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण अष्टमी\nपर्व/
+ कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270801@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270801
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण कृष्ण चतुर्दशी\nपर
+ ्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270808@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270808
+SUMMARY:मोक्ष सप्तमी • श्री पार्श
+ ्वनाथ मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण शुक्ल सप्तमी\nपर्व/
+ कल्याणक: मोक्ष सप्तमी • श्री
+  पार्श्वनाथ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270809@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270809
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण शुक्ल अष्टमी\nपर्व/
+ कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270811@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270811
+SUMMARY:सौभाग्य दशमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण शुक्ल दशमी\nपर्व/कल
+ ्याणक: सौभाग्य दशमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270815@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270815
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण शुक्ल चतुर्दशी\nपर
+ ्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270817@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270817
+SUMMARY:रक्षा बंधन • श्री श्रेयां
+ सनाथ मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: श्रावण शुक्ल पूर्णिमा\nपर
+ ्व/कल्याणक: रक्षा बंधन • श्र
+ ी श्रेयांसनाथ मोक्ष कल्याण
+ क
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270825@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270825
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद कृष्ण अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270830@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270830
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद कृष्ण चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270903@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270903
+SUMMARY:त्रिलोक तीज (रोट तीज)
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल तृतीया\nपर्
+ व/कल्याणक: त्रिलोक तीज (रोट त
+ ीज)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270905@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270905
+SUMMARY:दशलक्षण प्रारंभ • उत्तम क
+ ्षमा
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल पंचमी\nपर्व/
+ कल्याणक: दशलक्षण प्रारंभ • उ
+ त्तम क्षमा
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270906@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270906
+SUMMARY:उत्तम मार्दव
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल षष्ठी\nपर्व/
+ कल्याणक: उत्तम मार्दव
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270907@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270907
+SUMMARY:उत्तम आर्जव
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल सप्तमी\nपर्
+ व/कल्याणक: उत्तम आर्जव
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270908@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270908
+SUMMARY:अष्टमी • उत्तम शौच • श्री 
+ पुष्पदंत मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी • उत्तम शौ
+ च • श्री पुष्पदंत मोक्ष कल्य
+ ाणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270909@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270909
+SUMMARY:उत्तम सत्य
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल नवमी\nपर्व/क
+ ल्याणक: उत्तम सत्य
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270910@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270910
+SUMMARY:सुगंध दशमी • उत्तम संयम
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल दशमी\nपर्व/क
+ ल्याणक: सुगंध दशमी • उत्तम स
+ ंयम
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270911@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270911
+SUMMARY:उत्तम तप
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल एकादशी\nपर्
+ व/कल्याणक: उत्तम तप
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270912@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270912
+SUMMARY:उत्तम त्याग
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल द्वादशी\nपर
+ ्व/कल्याणक: उत्तम त्याग
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270913@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270913
+SUMMARY:उत्तम आकिंचन्य
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल त्रयोदशी\nप
+ र्व/कल्याणक: उत्तम आकिंचन्य
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270914@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270914
+SUMMARY:अनंत चतुर्दशी • उत्तम ब्र
+ ह्मचर्य • दशलक्षण समाप्त • श
+ ्री वासुपूज्य मोक्ष कल्याण
+ क
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: भाद्रपद शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: अनंत चतुर्दशी •
+  उत्तम ब्रह्मचर्य • दशलक्षण 
+ समाप्त • श्री वासुपूज्य मोक
+ ्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270916@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270916
+SUMMARY:क्षमा वाणी पर्व
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आश्विन कृष्ण प्रतिपदा\nपर
+ ्व/कल्याणक: क्षमा वाणी पर्व
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270923@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270923
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आश्विन कृष्ण अष्टमी\nपर्व/
+ कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20270929@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20270929
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आश्विन कृष्ण चतुर्दशी\nपर
+ ्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271007@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271007
+SUMMARY:अष्टमी • श्री शीतलनाथ मोक
+ ्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आश्विन शुक्ल अष्टमी\nपर्व/
+ कल्याणक: अष्टमी • श्री शीतलन
+ ाथ मोक्ष कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271010@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271010
+SUMMARY:विजयादशमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आश्विन शुक्ल दशमी\nपर्व/कल
+ ्याणक: विजयादशमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271014@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271014
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आश्विन शुक्ल चतुर्दशी\nपर
+ ्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271015@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271015
+SUMMARY:शरद पूर्णिमा
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: आश्विन शुक्ल पूर्णिमा\nपर
+ ्व/कल्याणक: शरद पूर्णिमा
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271023@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271023
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक कृष्ण अष्टमी\nपर्
+ व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271027@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271027
+SUMMARY:धनतेरस
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक कृष्ण त्रयोदशी\nप
+ र्व/कल्याणक: धनतेरस
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271028@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271028
+SUMMARY:चतुर्दशी • चातुर्मास निष
+ ्ठापन
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक कृष्ण चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी • चातु
+ र्मास निष्ठापन
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271029@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271029
+SUMMARY:दीपावली • महावीर निर्वाण 
+ • गौतम स्वामी केवलज्ञान • श्
+ री महावीर मोक्ष कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2553\nतिथ
+ ि: कार्तिक कृष्ण अमावस्या\nप
+ र्व/कल्याणक: दीपावली • महावी
+ र निर्वाण • गौतम स्वामी केवल
+ ज्ञान • श्री महावीर मोक्ष कल
+ ्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271030@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271030
+SUMMARY:नूतन वर्ष (वीर निर्वाण सं
+ वत 2554)
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: कार्तिक शुक्ल प्रतिपदा\nप
+ र्व/कल्याणक: नूतन वर्ष (वीर न
+ िर्वाण संवत 2554)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271031@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271031
+SUMMARY:भाई दूज
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: कार्तिक शुक्ल द्वितीया\nप
+ र्व/कल्याणक: भाई दूज
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271103@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271103
+SUMMARY:ज्ञान पंचमी
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: कार्तिक शुक्ल पंचमी\nपर्व/
+ कल्याणक: ज्ञान पंचमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271106@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271106
+SUMMARY:अष्टमी • अष्टानिका प्रार
+ ंभ
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: कार्तिक शुक्ल अष्टमी\nपर्
+ व/कल्याणक: अष्टमी • अष्टानिक
+ ा प्रारंभ
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271113@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271113
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: कार्तिक शुक्ल चतुर्दशी\nप
+ र्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271114@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271114
+SUMMARY:कार्तिक पूर्णिमा • अष्टा
+ निका पूर्ण • श्री संभवनाथ जन
+ ्म कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: कार्तिक शुक्ल पूर्णिमा\nप
+ र्व/कल्याणक: कार्तिक पूर्णि
+ मा • अष्टानिका पूर्ण • श्री 
+ संभवनाथ जन्म कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271121@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271121
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: मार्गशीर्ष कृष्ण अष्टमी\n
+ पर्व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271127@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271127
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: मार्गशीर्ष कृष्ण चतुर्दश
+ ी\nपर्व/कल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271206@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271206
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: मार्गशीर्ष शुक्ल अष्टमी\n
+ पर्व/कल्याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271212@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271212
+SUMMARY:चतुर्दशी • श्री अरनाथ जन्
+ म कल्याणक
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: मार्गशीर्ष शुक्ल चतुर्दश
+ ी\nपर्व/कल्याणक: चतुर्दशी • श
+ ्री अरनाथ जन्म कल्याणक
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271220@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271220
+SUMMARY:अष्टमी
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: पौष कृष्ण अष्टमी\nपर्व/कल्
+ याणक: अष्टमी
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mjp-basic-20271226@jainpanchang.org
+DTSTAMP:20261220T090047Z
+DTSTART;VALUE=DATE:20271226
+SUMMARY:चतुर्दशी
+DESCRIPTION:वीर निर्वाण संवत: 2554\nतिथ
+ ि: पौष कृष्ण चतुर्दशी\nपर्व/क
+ ल्याणक: चतुर्दशी
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
