@@ -84,7 +84,7 @@ export function getBundledSunTimes(cityId, dateIso) {
 export function validateBundledSunTimes() {
   const errors = [];
   const expectedStart = new Date(Date.UTC(2026, 10, 10));
-  const expectedEnd = new Date(Date.UTC(2027, 11, 31));
+  const expectedEnd = new Date(Date.UTC(2028, 0, 1));
   const expectedDates = [];
   for (const d = new Date(expectedStart); d <= expectedEnd; d.setUTCDate(d.getUTCDate() + 1)) {
     expectedDates.push(d.toISOString().slice(0, 10));
