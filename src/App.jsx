@@ -9,7 +9,6 @@ import {
   saveCityId,
   fetchAndCacheSunTimes,
   computeChoghadiya,
-  getBundledSunTimes,
 } from './cities';
 import {
   Sun,
@@ -192,10 +191,6 @@ function getPanchangForDate(date) {
 
 function getFallbackSunTimesForDate(date, cityId) {
   const key = toDateKey(date);
-  const bundled = getBundledSunTimes(cityId, key);
-  if (bundled?.sunrise && bundled?.sunset) {
-    return bundled;
-  }
   const rec = getPanchangForDate(date);
   if (cityId === DEFAULT_CITY.id && rec) {
     return {
