@@ -1452,10 +1452,10 @@ export default function App() {
               <p className={`text-[0.75em] ${mutedText}`}>
                 For any queries and suggestions, write to{' '}
                 <a
-                  href="mailto:juhujainmandir@gmail.com"
+                  href="mailto:jainseedpublishing@gmail.com"
                   className="text-[#B8860B] font-semibold underline"
                 >
-                  juhujainmandir@gmail.com
+                  jainseedpublishing@gmail.com
                 </a>
                 .
               </p>
