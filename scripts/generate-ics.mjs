@@ -1,7 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { parseCsvRows, csvDateToKey } from '../src/domain/panchangCsv.js';
+import { isKalyanakEvent, isBasicKalyanak } from '../src/domain/events.js';
 
-const APP_PATH = path.resolve('src/App.jsx');
+const CSV_PATH = path.resolve('src/data/panchang.csv');
 const OUT_DIR = path.resolve('public');
 
 const MONTH_ABBR = {
@@ -13,22 +15,6 @@ const CSV_MONTH_MAP = {
   Jan: '01', Feb: '02', Mar: '03', Apr: '04', May: '05', Jun: '06',
   Jul: '07', Aug: '08', Sep: '09', Oct: '10', Nov: '11', Dec: '12',
 };
-
-function parseCsvRow(line) {
-  const cols = [];
-  let cur = '';
-  let inQuotes = false;
-  for (let i = 0; i < line.length; i++) {
-    const ch = line[i];
-    if (ch === '"') inQuotes = !inQuotes;
-    else if (ch === ',' && !inQuotes) {
-      cols.push(cur.trim());
-      cur = '';
-    } else cur += ch;
-  }
-  cols.push(cur.trim());
-  return cols;
-}
 
 function escapeIcsText(str) {
   return String(str)
@@ -54,35 +40,16 @@ function foldIcsLine(line) {
   return parts.join('\r\n');
 }
 
-function isKalyanakEvent(text) {
-  return text.includes('कल्याणक');
-}
+const rows = parseCsvRows(fs.readFileSync(CSV_PATH, 'utf8'));
+if (rows.length === 0) throw new Error('Panchang CSV is empty');
 
-function isBasicKalyanak(text) {
-  const cats = new Set();
-  if (text.includes('गर्भ')) cats.add('garbha');
-  if (text.includes('जन्म')) cats.add('janma');
-  if (text.includes('तप')) cats.add('tap');
-  if (text.includes('ज्ञान')) cats.add('gyan');
-  if (text.includes('मोक्ष')) cats.add('moksha');
-  if (cats.size === 0) return false;
-  return [...cats].every((c) => c === 'janma' || c === 'moksha');
-}
-
-const source = fs.readFileSync(APP_PATH, 'utf8');
-const match = source.match(/const MASTER_CSV_RAW = `([\s\S]*?)`;/);
-if (!match) {
-  throw new Error('Could not locate MASTER_CSV_RAW in src/App.jsx');
-}
-
-const records = match[1]
-  .trim()
-  .split('\n')
-  .map((line) => parseCsvRow(line))
-  .filter((cols) => cols.length >= 9)
+const records = rows
+  .map((cols, index) => {
+    if (cols.length !== 11) throw new Error(`Panchang CSV row ${index + 1} must have 11 columns`);
+    return cols;
+  })
   .map(([dateStr, , vns, fullMonth, paksha, full, hindiTithi, sunrise, sunset, parvStr = '', kalStr = '']) => {
-    const [dd, mmm, yyyy] = dateStr.trim().split('-');
-    const stamp = `${yyyy}${CSV_MONTH_MAP[mmm] || '01'}${dd.padStart(2, '0')}`;
+    const stamp = csvDateToKey(dateStr).replace(/-/g, '');
     const isShukla = paksha === 'शुक्ल';
     const abbrPaksha = isShukla ? 'शु.' : 'कृ.';
     const tithi = `${MONTH_ABBR[fullMonth] || fullMonth} ${abbrPaksha} ${hindiTithi}`;

@@ -82,9 +82,7 @@ export function getBundledNextSunrise(cityId, dateObj, fallbackSunrise = null) {
   return (
     getBundledSunTimes(cityId, nextIso)?.sunrise ||
     getCachedSunTimes(cityId, nextIso)?.sunrise ||
-    fallbackSunrise ||
-    getBundledSunTimes(cityId, todayIso)?.sunrise ||
-    '06:15'
+    null
   );
 }
 
@@ -101,7 +99,15 @@ function toHHMM(dateObj, tzOffsetHours = 5.5) {
  * Fetches sunrise/sunset from sunrise-sunset.org for (city, dateIso = 'YYYY-MM-DD'),
  * caches locally, and falls back to cached, bundled 20-city JSON, or default times.
  */
+const inFlightSunRequests = new Map();
 export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
+  const key = city.id + ':' + dateIso;
+  if (inFlightSunRequests.has(key)) return inFlightSunRequests.get(key);
+  const request = fetchSunTimes(city, dateIso, fallbackSun).finally(() => inFlightSunRequests.delete(key));
+  inFlightSunRequests.set(key, request);
+  return request;
+}
+async function fetchSunTimes(city, dateIso, fallbackSun = null) {
   const cached = getCachedSunTimes(city.id, dateIso);
   const bundled = getBundledSunTimes(city.id, dateIso);
 
@@ -114,7 +120,11 @@ export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
 
   try {
     const url = `https://api.sunrise-sunset.org/json?lat=${city.lat}&lng=${city.lng}&date=${dateIso}&formatted=0`;
-    const res = await fetch(url);
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 8000);
+    let res;
+    try { res = await fetch(url, { signal: controller.signal }); }
+    finally { clearTimeout(timeout); }
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     if (data?.status !== 'OK' || !data?.results) throw new Error('Invalid API response');
@@ -132,11 +142,9 @@ export async function fetchAndCacheSunTimes(city, dateIso, fallbackSun = null) {
       return { sunrise: bundled.sunrise, sunset: bundled.sunset, source: 'bundled' };
     }
     if (fallbackSun?.sunrise && fallbackSun?.sunset) {
-      const payload = { sunrise: fallbackSun.sunrise, sunset: fallbackSun.sunset, source: 'fallback' };
-      setCachedSunTimes(city.id, dateIso, payload);
-      return payload;
+      return { sunrise: fallbackSun.sunrise, sunset: fallbackSun.sunset, source: fallbackSun.source || 'master' };
     }
-    return { sunrise: '06:15', sunset: '18:00', source: 'default' };
+    return null;
   }
 }
 
@@ -151,8 +159,11 @@ export function hhmmToMinutes(timeStr) {
     if (period === 'AM' && h === 12) h = 0;
     return h * 60 + m;
   }
-  const [h, m] = s.split(':').map(Number);
-  return (Number.isFinite(h) ? h : 6) * 60 + (Number.isFinite(m) ? m : 0);
+  const match24 = s.match(/^(\d{1,2}):(\d{2})$/);
+  if (!match24) throw new Error('Invalid time: ' + timeStr);
+  const h = Number(match24[1]), m = Number(match24[2]);
+  if (h > 23 || m > 59) throw new Error('Invalid time: ' + timeStr);
+  return h * 60 + m;
 }
 
 export function minutesToHHMM(totalMinutes) {
@@ -187,12 +198,18 @@ export const NIGHT_CHOGHADIYA_SEQ = [
  * Computes 8 day and 8 night Choghadiya slots from a city's sunrise & sunset.
  * nextSunriseHHMM defaults to sunrise + 24h if tomorrow's sunrise isn't passed.
  */
-export function computeChoghadiya(dayOfWeek, sunriseHHMM, sunsetHHMM, nextSunriseHHMM = null) {
+export function computeChoghadiya(dayOfWeek, sunriseHHMM, sunsetHHMM, nextSunriseHHMM) {
+  if (!Number.isInteger(dayOfWeek) || dayOfWeek < 0 || dayOfWeek > 6) throw new Error('Invalid dayOfWeek');
+  if (!sunriseHHMM || !sunsetHHMM || !nextSunriseHHMM) throw new Error('Sunrise, sunset and next sunrise are required');
   const sunriseMin = hhmmToMinutes(sunriseHHMM);
   let sunsetMin = hhmmToMinutes(sunsetHHMM);
   if (sunsetMin <= sunriseMin) sunsetMin += 1440;
-
-  const nextSunriseMin = nextSunriseHHMM ? hhmmToMinutes(nextSunriseHHMM) + 1440 : sunriseMin + 1440;
+  let nextSunriseMin = hhmmToMinutes(nextSunriseHHMM);
+  if (nextSunriseMin <= (sunsetMin % 1440)) nextSunriseMin += 1440;
+  else if (nextSunriseMin < sunriseMin) nextSunriseMin += 1440;
+  if (nextSunriseMin <= sunsetMin) throw new Error('Invalid sunrise/sunset chronology');
+  const dayDuration = sunsetMin - sunriseMin, nightDuration = nextSunriseMin - sunsetMin;
+  if (dayDuration < 360 || dayDuration > 1080 || nightDuration < 360 || nightDuration > 1080) throw new Error('Sunrise/sunset interval outside expected range');
 
   const daySlotLen = (sunsetMin - sunriseMin) / 8;
   const nightSlotLen = (nextSunriseMin - sunsetMin) / 8;

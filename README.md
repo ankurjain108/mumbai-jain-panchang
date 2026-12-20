@@ -1,16 +1,26 @@
-# React + Vite
+# Mumbai Jain Panchang
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Mobile-first Jain Panchang with tithi, city-specific sunrise/sunset, Choghadiya, Parv, Kalyanak and calendar subscriptions.
 
-Currently, two official plugins are available:
+## Development
+Requires Node.js 20.19+ or 22.12+.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm ci
+npm run dev
+```
 
-## React Compiler
+## Checks
+```sh
+npm test
+npm run lint
+npm run build
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The build regenerates the calendar subscriptions from `src/data/panchang.csv`. This file is the authoritative master Panchang dataset; preserve its values exactly unless an explicitly approved replacement is supplied. City sunrise/sunset values use the bundled dataset, the Mumbai master dataset, cache or API. No synthetic sunrise/sunset defaults are displayed; unavailable timings remain unavailable.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Main modules
+- `src/domain/panchangCsv.js`: shared CSV parsing and date conversion.
+- `src/domain/events.js`: shared event classification for UI and calendar exports.
+- `src/cities.js`: city metadata, sunrise/sunset retrieval/cache and Choghadiya calculations.
+- `scripts/generate-ics.mjs`: calendar export generator.
