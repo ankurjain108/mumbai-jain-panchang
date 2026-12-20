@@ -8,7 +8,7 @@ const CITY_IDS = [
 ];
 const START = new Date(Date.UTC(2026, 10, 10));
 const END = new Date(Date.UTC(2027, 11, 31));
-const TIME = /^(?:[01]\\d|2[0-3]):[0-5]\\d$/;
+const TIME = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
 
 const expectedDates = [];
 for (const date = new Date(START); date <= END; date.setUTCDate(date.getUTCDate() + 1)) {
