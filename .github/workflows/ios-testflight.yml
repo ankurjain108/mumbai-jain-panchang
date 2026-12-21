@@ -115,10 +115,12 @@ jobs:
           APPLE_DIST_CERT_P12: ${{ secrets.APPLE_DIST_CERT_P12 }}
           APPLE_DIST_CERT_PASSWORD: ${{ secrets.APPLE_DIST_CERT_PASSWORD }}
           APPSTORE_PROFILE_BASE64: ${{ secrets.APPSTORE_PROFILE_BASE64 }}
+          APPSTORE_PROFILE_NAME: ${{ secrets.APPSTORE_PROFILE_NAME }}
         run: |
           test -n "$APPLE_DIST_CERT_P12" || (echo "Missing GitHub secret APPLE_DIST_CERT_P12"; exit 1)
           test -n "$APPLE_DIST_CERT_PASSWORD" || (echo "Missing GitHub secret APPLE_DIST_CERT_PASSWORD"; exit 1)
           test -n "$APPSTORE_PROFILE_BASE64" || (echo "Missing GitHub secret APPSTORE_PROFILE_BASE64"; exit 1)
+          test -n "$APPSTORE_PROFILE_NAME" || (echo "Missing GitHub secret APPSTORE_PROFILE_NAME"; exit 1)
           CERT_FILE="$RUNNER_TEMP/AppleDistribution.p12"
           PROFILE_FILE="$RUNNER_TEMP/AppStore.mobileprovision"
           KEYCHAIN_PATH="$RUNNER_TEMP/build.keychain"
