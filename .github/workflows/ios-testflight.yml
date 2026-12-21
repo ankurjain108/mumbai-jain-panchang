@@ -2,7 +2,7 @@ name: iOS Cloud Build and TestFlight
 
 on:
   push:
-    branches: [mobile/capacitor-app]
+    branches: [mobile/capacitor-app, main]
     paths:
       - "src/**"
       - "public/**"
