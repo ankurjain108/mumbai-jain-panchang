@@ -1,6 +1,15 @@
 name: iOS Cloud Build and TestFlight
 
 on:
+  push:
+    branches: [mobile/capacitor-app]
+    paths:
+      - "src/**"
+      - "public/**"
+      - "capacitor.config.ts"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/ios-testflight.yml"
   workflow_dispatch:
     inputs:
       upload_to_testflight:
@@ -47,7 +56,7 @@ jobs:
           npx cap sync ios
 
       - name: Build unsigned iOS simulator app
-        if: ${{ inputs.upload_to_testflight == false }}
+        if: ${{ inputs.upload_to_testflight != true }}
         run: |
           xcodebuild \
             -workspace ios/App/App.xcworkspace \
@@ -55,8 +64,18 @@ jobs:
             -sdk iphonesimulator \
             -configuration Debug \
             -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
             CODE_SIGNING_ALLOWED=NO \
             build
+
+      - name: Upload simulator app artifact
+        if: ${{ inputs.upload_to_testflight != true }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: jain-panchang-ios-simulator-app
+          path: ${{ runner.temp }}/DerivedData/Build/Products/Debug-iphonesimulator/App.app
+          if-no-files-found: error
+          retention-days: 7
 
       - name: Upload simulator build logs
         if: always()
