@@ -1,13 +1,15 @@
-import React, { useState, useEffect, useMemo, useRef, useId } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useId, useCallback } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { Share } from '@capacitor/share';
+import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
 import MASTER_CSV_RAW from './data/panchang.csv?raw';
 import { parseCsvRows, csvDateToKey } from './domain/panchangCsv';
-import { isKalyanakEvent, isBasicKalyanak } from './domain/events';
+import { isKalyanakEvent } from './domain/events';
 import {
   CITIES,
   DEFAULT_CITY,
   loadSavedCityId,
   saveCityId,
-  fetchAndCacheSunTimes,
   getBundledSunTimes,
   validateBundledSunTimes,
   computeChoghadiya,
@@ -106,12 +108,6 @@ function hhmmTo12Hour(hhmm) {
   return `${h12}:${String(m).padStart(2, '0')} ${ampm}`;
 }
 
-function formatTithiLine(p) {
-  if (!p) return '';
-  const pakshaShort = p.fullPaksha.replace(' पक्ष', '');
-  return `${p.fullMonth} ${pakshaShort} ${p.full}`;
-}
-
 // ============================================================================
 // EXPLICIT EVENT CLASSIFICATION
 // ============================================================================
@@ -171,6 +167,9 @@ const MASTER_PANCHANG_MAP = (() => {
       sunriseMin: parseTimeToMinutes(sunriseStr),
       sunsetMin: parseTimeToMinutes(sunsetStr),
       events,
+      parvs,
+      kalyanaks,
+      notificationTithi: `${fullMonth} ${isShukla ? 'शुक्ल' : 'कृष्ण'} ${full}`,
     };
   });
   return map;
@@ -353,9 +352,7 @@ export default function App() {
     return new Date(n.getFullYear(), n.getMonth(), n.getDate());
   });
 
-  const initialToday = useMemo(() => {
-    return isDateInRange(systemToday) ? systemToday : new Date(MIN_SUPPORTED_DATE);
-  }, [systemToday]);
+  const initialToday = isDateInRange(systemToday) ? systemToday : MIN_SUPPORTED_DATE;
 
   const [activeTab, setActiveTab] = useState('today');
   const [selectedDate, setSelectedDate] = useState(initialToday);
@@ -364,7 +361,7 @@ export default function App() {
   );
   const [monthPickerOpen, setMonthPickerOpen] = useState(false);
   const [modalDate, setModalDate] = useState(null);
-  const [manualSlotIdx, setManualSlotIdx] = useState(null);
+  const [manualSlotSelection, setManualSlotSelection] = useState(null);
   const [nowMinutes, setNowMinutes] = useState(() => {
     const n = new Date();
     return n.getHours() * 60 + n.getMinutes();
@@ -383,7 +380,45 @@ export default function App() {
     saveCityId(nextId);
   };
 
-  const [sunMap, setSunMap] = useState({});
+  const [notificationsEnabled, setNotificationsEnabled] = useState(() => {
+    try { return localStorage.getItem('jp_notifications_enabled') === 'true'; } catch { return false; }
+  });
+
+  const handleNotificationToggle = async () => {
+    if (notificationsEnabled) {
+      await cancelPanchangNotifications();
+      setNotificationsEnabled(false);
+      try { localStorage.setItem('jp_notifications_enabled', 'false'); } catch {}
+      return;
+    }
+    const permission = await requestPanchangNotificationPermission();
+    if (!permission.granted) return;
+    setNotificationsEnabled(true);
+    try { localStorage.setItem('jp_notifications_enabled', 'true'); } catch {}
+  };
+
+  const handleNativeShare = async () => {
+    const url = 'https://mumbai-jain-panchang.vercel.app/';
+    if (Capacitor.isNativePlatform()) {
+      await Share.share({ title: 'Jain Panchang', text: 'जैन पंचांग – दैनिक तिथि, पर्व, कल्याणक और सूर्योदय-सूर्यास्त की जानकारी', url, dialogTitle: 'जैन पंचांग साझा करें' });
+      return;
+    }
+    if (navigator.share) await navigator.share({ title: 'Jain Panchang', url });
+    else if (navigator.clipboard) await navigator.clipboard.writeText(url);
+  };
+
+  const refreshNotifications = useCallback(() => {
+    if (!notificationsEnabled || !Capacitor.isNativePlatform()) return;
+    schedulePanchangNotifications({
+      selectedCity,
+      getPanchangForDate,
+      getSunTimesForDate: (date, cityId) => getFallbackSunTimesForDate(date, cityId),
+    }).catch((error) => console.warn('Could not refresh Panchang notifications:', error));
+  }, [notificationsEnabled, selectedCity]);
+
+  useEffect(() => {
+    refreshNotifications();
+  }, [refreshNotifications]);
 
   const [textScale, setTextScale] = useState(() => {
     try {
@@ -483,10 +518,6 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    setManualSlotIdx(null);
-  }, [selectedDate, selectedCityId]);
-
-  useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [activeTab]);
 
@@ -552,47 +583,9 @@ export default function App() {
   );
   const hasTomorrowData = isDateInRange(tomorrowDate);
 
-  // 2.3 Fetch & Cache Sunrise/Sunset on City or Date Change (with offline fallback)
-  useEffect(() => {
-    let cancelled = false;
-    const targets = [
-      { date: prevDate, key: toDateKey(prevDate) },
-      { date: selectedDate, key: toDateKey(selectedDate) },
-      ...(hasTomorrowData ? [{ date: tomorrowDate, key: toDateKey(tomorrowDate) }] : []),
-    ];
-
-    targets.forEach(({ date, key }) => {
-      const cacheKey = `${selectedCity.id}:${key}`;
-      const fallback = getFallbackSunTimesForDate(date, selectedCity.id);
-
-      fetchAndCacheSunTimes(selectedCity, key, fallback).then((result) => {
-        if (cancelled || !result?.sunrise || !result?.sunset) return;
-        const sunriseFormatted = hhmmTo12Hour(result.sunrise);
-        const sunsetFormatted = hhmmTo12Hour(result.sunset);
-        setSunMap((prev) => ({
-          ...prev,
-          [cacheKey]: {
-            sunrise: result.sunrise,
-            sunset: result.sunset,
-            sunriseFormatted,
-            sunsetFormatted,
-            sunriseMin: parseTimeToMinutes(sunriseFormatted),
-            sunsetMin: parseTimeToMinutes(sunsetFormatted),
-          },
-        }));
-      });
-    });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [selectedCity, prevDate, selectedDate, tomorrowDate, hasTomorrowData]);
-
-  const getSunForDate = (date) => {
-    const key = toDateKey(date);
-    const cached = sunMap[`${selectedCity.id}:${key}`];
-    if (cached) return cached;
-    const fallback = getFallbackSunTimesForDate(date, selectedCity.id);
+  // Sunrise/sunset values are bundled locally; no network request or state cache is needed.
+  const getSunForDate = useCallback((date) => {
+    const fallback = getFallbackSunTimesForDate(date, selectedCityId);
     if (!fallback?.sunrise || !fallback?.sunset) return null;
     const sunriseFormatted = hhmmTo12Hour(fallback.sunrise);
     const sunsetFormatted = hhmmTo12Hour(fallback.sunset);
@@ -604,9 +597,9 @@ export default function App() {
       sunriseMin: parseTimeToMinutes(sunriseFormatted),
       sunsetMin: parseTimeToMinutes(sunsetFormatted),
     };
-  };
+  }, [selectedCityId]);
 
-  const civilSun = useMemo(() => getSunForDate(selectedDate), [selectedDate, sunMap, selectedCity.id]);
+  const civilSun = useMemo(() => getSunForDate(selectedDate), [selectedDate, getSunForDate]);
   const civilData = useMemo(() => getPanchangForDate(selectedDate), [selectedDate]);
 
   const isBeforeSunrise = useMemo(() => {
@@ -622,13 +615,13 @@ export default function App() {
   const todayData = useMemo(() => getPanchangForDate(effectivePanchangDate), [effectivePanchangDate]);
   const todaySun = useMemo(
     () => getSunForDate(effectivePanchangDate),
-    [effectivePanchangDate, sunMap, selectedCity.id]
+    [effectivePanchangDate, getSunForDate]
   );
 
   const tomorrowData = useMemo(() => getPanchangForDate(tomorrowDate), [tomorrowDate]);
   const tomorrowSun = useMemo(
     () => getSunForDate(tomorrowDate),
-    [tomorrowDate, sunMap, selectedCity.id]
+    [tomorrowDate, getSunForDate]
   );
 
   // 2.5 Dynamic Choghadiya from selected city's sunrise & sunset
@@ -648,7 +641,7 @@ export default function App() {
       todaySun.sunset,
       nextSunrise
     );
-  }, [effectivePanchangDate, todaySun, sunMap, selectedCity.id]);
+  }, [effectivePanchangDate, todaySun, getSunForDate]);
 
   const activeSlotIndex = useMemo(() => {
     if (!isViewingToday || allChoghadiya.length === 0) return -1;
@@ -656,8 +649,11 @@ export default function App() {
     return allChoghadiya.findIndex((s) => adjustedNow >= s.startMin && adjustedNow < s.endMin);
   }, [isViewingToday, allChoghadiya, nowMinutes]);
 
+  const selectionKey = `${toDateKey(selectedDate)}:${selectedCityId}`;
   const selectedSlotIdx =
-    manualSlotIdx !== null ? manualSlotIdx : activeSlotIndex >= 0 ? activeSlotIndex : 0;
+    manualSlotSelection?.key === selectionKey
+      ? manualSlotSelection.index
+      : activeSlotIndex >= 0 ? activeSlotIndex : 0;
   const activeSlot = allChoghadiya[selectedSlotIdx] || null;
 
   const remainingMinutes = useMemo(() => {
@@ -939,7 +935,7 @@ export default function App() {
                           return (
                             <button
                               key={idx}
-                              onClick={() => setManualSlotIdx(idx)}
+                              onClick={() => setManualSlotSelection({ key: selectionKey, index: idx })}
                               className={`h-16 rounded-[3px] flex flex-col items-center justify-center relative transition-all ${
                                 c.bg
                               } text-white ${
@@ -1365,11 +1361,24 @@ export default function App() {
               </div>           
             </section>
 
+            {Capacitor.isNativePlatform() && (
+              <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
+                <h2 className={aboutCardHeaderCls}>Daily Panchang Notification</h2>
+                <p className={`text-[0.75em] ${mutedText}`}>Get tomorrow's tithi, selected city's sunrise and sunset, Parv and Kalyanak every evening at 8:00 PM.</p>
+                <button onClick={handleNotificationToggle} className="w-full rounded-xl bg-[#D4A017] text-white px-4 py-3 text-[0.85em] font-semibold">
+                  {notificationsEnabled ? 'Turn off 8:00 PM notifications' : 'Enable 8:00 PM notifications'}
+                </button>
+              </section>
+            )}
+
             <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
               <h2 className={aboutCardHeaderCls}>
                 <Smartphone className="w-4 h-4 text-[#B8860B]" />
                 Save App to Your Phone
               </h2>
+              <button onClick={handleNativeShare} className="w-full rounded-xl border border-current/15 px-4 py-3 text-[0.85em] font-semibold">
+                Share Jain Panchang
+              </button>
 
               <div className="p-3 rounded-2xl border border-current/10">
                 <p className="text-[0.9em] font-semibold mb-1">iPhone (Safari)</p>

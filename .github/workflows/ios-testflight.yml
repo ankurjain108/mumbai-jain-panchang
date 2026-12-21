@@ -1,0 +1,260 @@
+name: iOS Cloud Build and TestFlight
+
+on:
+  push:
+    branches: [mobile/capacitor-app, main]
+    paths:
+      - "src/**"
+      - "public/**"
+      - "capacitor.config.ts"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/ios-testflight.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "public/**"
+      - "capacitor.config.ts"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/ios-testflight.yml"
+  workflow_dispatch:
+    inputs:
+      upload_to_testflight:
+        description: "Upload the signed archive to TestFlight (requires Apple signing secrets)"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-testflight-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  ios:
+    name: Build iOS app on hosted macOS
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install JavaScript dependencies
+        run: npm install
+
+      - name: Verify Panchang data and app
+        run: |
+          npm test
+          npm run lint
+          npm run verify:sun
+          npm run build
+
+      - name: Generate native iOS project
+        run: |
+          npx cap add ios
+          npx cap sync ios
+
+      - name: Build unsigned iOS simulator app
+        if: ${{ inputs.upload_to_testflight != true }}
+        run: |
+          xcodebuild \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -sdk iphonesimulator \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Upload simulator app artifact
+        if: ${{ inputs.upload_to_testflight != true }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: jain-panchang-ios-simulator-app
+          path: ${{ runner.temp }}/DerivedData/Build/Products/Debug-iphonesimulator/App.app
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Upload simulator build logs
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: jain-panchang-ios-build-logs
+          path: |
+            ~/Library/Logs/DiagnosticReports
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Check TestFlight secrets
+        if: ${{ inputs.upload_to_testflight == true }}
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_API_KEY_P8: ${{ secrets.ASC_API_KEY_P8 }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          test -n "$ASC_KEY_ID" || (echo "Missing GitHub secret ASC_KEY_ID" && exit 1)
+          test -n "$ASC_ISSUER_ID" || (echo "Missing GitHub secret ASC_ISSUER_ID" && exit 1)
+          test -n "$ASC_API_KEY_P8" || (echo "Missing GitHub secret ASC_API_KEY_P8" && exit 1)
+          test -n "$APPLE_TEAM_ID" || (echo "Missing GitHub secret APPLE_TEAM_ID" && exit 1)
+
+      - name: Install App Store distribution certificate and profile
+        if: ${{ inputs.upload_to_testflight == true }}
+        env:
+          APPLE_DIST_CERT_P12: ${{ secrets.APPLE_DIST_CERT_P12 }}
+          APPLE_DIST_CERT_PASSWORD: ${{ secrets.APPLE_DIST_CERT_PASSWORD }}
+          APPSTORE_PROFILE_BASE64: ${{ secrets.APPSTORE_PROFILE_BASE64 }}
+        run: |
+          test -n "$APPLE_DIST_CERT_P12" || (echo "Missing GitHub secret APPLE_DIST_CERT_P12"; exit 1)
+          test -n "$APPLE_DIST_CERT_PASSWORD" || (echo "Missing GitHub secret APPLE_DIST_CERT_PASSWORD"; exit 1)
+          test -n "$APPSTORE_PROFILE_BASE64" || (echo "Missing GitHub secret APPSTORE_PROFILE_BASE64"; exit 1)
+          CERT_FILE="$RUNNER_TEMP/AppleDistribution.p12"
+          PROFILE_FILE="$RUNNER_TEMP/AppStore.mobileprovision"
+          KEYCHAIN_PATH="$RUNNER_TEMP/build.keychain"
+          printf '%s' "$APPLE_DIST_CERT_P12" | base64 --decode > "$CERT_FILE"
+          printf '%s' "$APPSTORE_PROFILE_BASE64" | base64 --decode > "$PROFILE_FILE"
+          security create-keychain -p "$APPLE_DIST_CERT_PASSWORD" "$KEYCHAIN_PATH"
+          security set-keychain-settings -lut 21600 "$KEYCHAIN_PATH"
+          security unlock-keychain -p "$APPLE_DIST_CERT_PASSWORD" "$KEYCHAIN_PATH"
+          security import "$CERT_FILE" -P "$APPLE_DIST_CERT_PASSWORD" -A -t cert -f pkcs12 -k "$KEYCHAIN_PATH"
+          security list-keychains -d user -s "$KEYCHAIN_PATH"
+          security default-keychain -d user -s "$KEYCHAIN_PATH"
+          security set-key-partition-list -S apple-tool:,apple: -s -k "$APPLE_DIST_CERT_PASSWORD" "$KEYCHAIN_PATH"
+          mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
+          PROFILE_UUID=$(/usr/libexec/PlistBuddy -c 'Print UUID' /dev/stdin < <(security cms -D -i "$PROFILE_FILE"))
+          cp "$PROFILE_FILE" "$HOME/Library/MobileDevice/Provisioning Profiles/$PROFILE_UUID.mobileprovision"
+          PROFILE_PLIST="$RUNNER_TEMP/AppStoreProfile.plist"
+          security cms -D -i "$PROFILE_FILE" > "$PROFILE_PLIST"
+          PROFILE_NAME=$(/usr/libexec/PlistBuddy -c "Print Name" "$PROFILE_PLIST")
+          PROFILE_APP_ID=$(/usr/libexec/PlistBuddy -c "Print :Entitlements:application-identifier" "$PROFILE_PLIST")
+          PROFILE_TEAM_ID=$(/usr/libexec/PlistBuddy -c "Print :TeamIdentifier:0" "$PROFILE_PLIST")
+          test "$PROFILE_APP_ID" = "$APPLE_TEAM_ID.in.jainseed.jainpanchang" || { echo "Provisioning profile does not match bundle ID/team: $PROFILE_APP_ID"; exit 1; }
+          test "$PROFILE_TEAM_ID" = "$APPLE_TEAM_ID" || { echo "Provisioning profile belongs to a different Apple team: $PROFILE_TEAM_ID"; exit 1; }
+          echo "APPSTORE_PROFILE_NAME=$PROFILE_NAME" >> "$GITHUB_ENV"
+          echo "Installed valid App Store profile: $PROFILE_NAME ($PROFILE_UUID)"
+
+      - name: Prepare App Store Connect API key
+        if: ${{ inputs.upload_to_testflight == true }}
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_API_KEY_P8: ${{ secrets.ASC_API_KEY_P8 }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/private_keys"
+          KEY_FILE="$RUNNER_TEMP/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+          # Accept either the raw downloaded .p8 PEM contents or a base64-encoded .p8.
+          if printf '%s' "$ASC_API_KEY_P8" | grep -q -- '-----BEGIN PRIVATE KEY-----'; then
+            printf '%s' "$ASC_API_KEY_P8" | tr -d '\r' > "$KEY_FILE"
+          else
+            printf '%s' "$ASC_API_KEY_P8" | base64 --decode > "$KEY_FILE"
+          fi
+          # Fail early with a safe diagnostic; never print the private key.
+          grep -q -- '-----BEGIN PRIVATE KEY-----' "$KEY_FILE" || { echo "ASC_API_KEY_P8 did not decode to a PEM private key. Re-enter the complete .p8 file contents or its base64 encoding."; exit 1; }
+          grep -q -- '-----END PRIVATE KEY-----' "$KEY_FILE" || { echo "ASC_API_KEY_P8 is missing the PEM end marker."; exit 1; }
+          chmod 600 "$KEY_FILE"
+          cat > "$RUNNER_TEMP/asc_api_key.json" <<EOF
+          {
+            "key_id": "$ASC_KEY_ID",
+            "issuer_id": "$ASC_ISSUER_ID",
+            "key_filepath": "$RUNNER_TEMP/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+          }
+          EOF
+
+      - name: Configure App target for App Store distribution
+        if: ${{ inputs.upload_to_testflight == true }}
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          gem install xcodeproj --no-document
+          ruby <<'RUBY'
+          require 'xcodeproj'
+          project = Xcodeproj::Project.open('ios/App/App.xcodeproj')
+          target = project.targets.find { |candidate| candidate.name == 'App' }
+          abort 'App target not found in generated Xcode project' unless target
+          target.build_configurations.each do |config|
+            config.build_settings['DEVELOPMENT_TEAM'] = ENV.fetch('APPLE_TEAM_ID')
+            config.build_settings['CODE_SIGN_STYLE'] = 'Manual'
+            config.build_settings['CODE_SIGN_IDENTITY'] = 'Apple Distribution'
+            config.build_settings['PROVISIONING_PROFILE_SPECIFIER'] = ENV.fetch('APPSTORE_PROFILE_NAME')
+          end
+          project.save
+          RUBY
+
+      - name: Archive for App Store
+        if: ${{ inputs.upload_to_testflight == true }}
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+        run: |
+          # Sign with the manually installed App Store distribution profile.
+          xcodebuild \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/JainPanchang.xcarchive" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            archive
+
+      - name: Export IPA
+        if: ${{ inputs.upload_to_testflight == true }}
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>signingStyle</key><string>manual</string>
+            <key>provisioningProfiles</key>
+            <dict>
+              <key>in.jainseed.jainpanchang</key><string>$APPSTORE_PROFILE_NAME</string>
+            </dict>
+            <key>teamID</key><string>$APPLE_TEAM_ID</string>
+            <key>uploadSymbols</key><true/>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict>
+          </plist>
+          EOF
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/JainPanchang.xcarchive" \
+            -exportPath "$RUNNER_TEMP/export" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/private_keys/AuthKey_${{ secrets.ASC_KEY_ID }}.p8" \
+            -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
+            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}"
+
+      - name: Upload to TestFlight
+        if: ${{ inputs.upload_to_testflight == true }}
+        run: |
+          gem install fastlane --no-document
+          fastlane pilot upload \
+            --ipa "$RUNNER_TEMP/export/App.ipa" \
+            --api_key_path "$RUNNER_TEMP/asc_api_key.json" \
+            --skip_waiting_for_build_processing true
+
+      - name: Upload signed IPA and archive
+        if: ${{ (inputs.upload_to_testflight == true) && always() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: jain-panchang-ios-release
+          path: |
+            ${{ runner.temp }}/export/*.ipa
+            ${{ runner.temp }}/*.xcarchive
+          if-no-files-found: ignore
+          retention-days: 14

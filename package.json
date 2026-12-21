@@ -11,12 +11,20 @@
     "prebuild": "node scripts/generate-ics.mjs",
     "test": "node --test",
     "check": "npm test && npm run lint && npm run verify:sun && npm run build",
-    "verify:sun": "node scripts/verify-sun-json.mjs"
+    "verify:sun": "node scripts/verify-sun-json.mjs",
+    "cap:sync": "npm run build && cap sync",
+    "cap:ios": "cap open ios",
+    "cap:android": "cap open android"
   },
   "dependencies": {
     "lucide-react": "^1.94.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/ios": "^7.4.3",
+    "@capacitor/local-notifications": "^7.0.3",
+    "@capacitor/share": "^7.0.3"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
@@ -27,6 +35,8 @@
     "oxlint": "^1.97.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.4.3"
+    "vite": "^8.4.3",
+    "@capacitor/cli": "^7.4.3",
+    "typescript": "^5.9.3"
   }
 }
