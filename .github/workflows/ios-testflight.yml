@@ -180,33 +180,6 @@ jobs:
           echo "=== Workspace schemes and targets ==="
           xcodebuild -list -workspace ios/App/App.xcworkspace
           echo "=== Effective App target signing build settings (Release/device) ==="
-          xcodebuild -showBuildSettings \\
-            -workspace ios/App/App.xcworkspace \\
-            -scheme App \\
-            -configuration Release \\
-            -destination 'generic/platform=iOS' \\
-            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \\
-            | awk '
-                /^Build settings for action .* and target App:/ { show=1; print; next }
-                /^Build settings for action .* and target / { if (show) exit; show=0 }
-                show && / (CODE_SIGN_STYLE|CODE_SIGN_IDENTITY|DEVELOPMENT_TEAM|PRODUCT_BUNDLE_IDENTIFIER|PROVISIONING_PROFILE|PROVISIONING_PROFILE_SPECIFIER|CODE_SIGN_ENTITLEMENTS|SDKROOT|SUPPORTED_PLATFORMS|CODE_SIGNING_ALLOWED) = / { print }
-              '
-          echo "=== Generated project signing-related settings ==="
-          grep -nE 'ProvisioningStyle|CODE_SIGN_IDENTITY|CODE_SIGN_STYLE|PROVISIONING_PROFILE|DEVELOPMENT_TEAM|PRODUCT_BUNDLE_IDENTIFIER|CODE_SIGN_ENTITLEMENTS' ios/App/App.xcodeproj/project.pbxproj || true
-          echo "=== Scheme archive configuration ==="
-          grep -n -A8 -B4 'buildConfiguration' ios/App/App.xcodeproj/xcshareddata/xcschemes/App.xcscheme || true
-
-      - name: Diagnose generated iOS signing configuration
-        if: ${{ inputs.upload_to_testflight == true }}
-        env:
-          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-        run: |
-          set -o pipefail
-          echo "=== Xcode version ==="
-          xcodebuild -version
-          echo "=== Workspace schemes and targets ==="
-          xcodebuild -list -workspace ios/App/App.xcworkspace
-          echo "=== Effective App target signing build settings (Release/device) ==="
           xcodebuild -showBuildSettings \
             -workspace ios/App/App.xcworkspace \
             -scheme App \
