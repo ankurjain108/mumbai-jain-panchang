@@ -65,7 +65,7 @@ jobs:
           npx cap sync ios
 
       - name: Build unsigned iOS simulator app
-        if: ${{ inputs.upload_to_testflight != true }}
+        if: ${{ github.event_name != 'push' && inputs.upload_to_testflight != true }}
         run: |
           xcodebuild \
             -workspace ios/App/App.xcworkspace \
@@ -78,7 +78,7 @@ jobs:
             build
 
       - name: Upload simulator app artifact
-        if: ${{ inputs.upload_to_testflight != true }}
+        if: ${{ github.event_name != 'push' && inputs.upload_to_testflight != true }}
         uses: actions/upload-artifact@v4
         with:
           name: jain-panchang-ios-simulator-app
@@ -97,7 +97,7 @@ jobs:
           retention-days: 7
 
       - name: Check TestFlight secrets
-        if: ${{ inputs.upload_to_testflight == true }}
+        if: ${{ github.event_name == 'push' || inputs.upload_to_testflight == true }}
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
@@ -110,7 +110,7 @@ jobs:
           test -n "$APPLE_TEAM_ID" || (echo "Missing GitHub secret APPLE_TEAM_ID" && exit 1)
 
       - name: Prepare App Store Connect API key
-        if: ${{ inputs.upload_to_testflight == true }}
+        if: ${{ github.event_name == 'push' || inputs.upload_to_testflight == true }}
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
@@ -128,7 +128,7 @@ jobs:
           EOF
 
       - name: Archive for App Store
-        if: ${{ inputs.upload_to_testflight == true }}
+        if: ${{ github.event_name == 'push' || inputs.upload_to_testflight == true }}
         env:
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
@@ -149,7 +149,7 @@ jobs:
             archive
 
       - name: Export IPA
-        if: ${{ inputs.upload_to_testflight == true }}
+        if: ${{ github.event_name == 'push' || inputs.upload_to_testflight == true }}
         env:
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
@@ -176,7 +176,7 @@ jobs:
             -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}"
 
       - name: Upload to TestFlight
-        if: ${{ inputs.upload_to_testflight == true }}
+        if: ${{ github.event_name == 'push' || inputs.upload_to_testflight == true }}
         run: |
           gem install fastlane --no-document
           fastlane pilot upload \
@@ -185,7 +185,7 @@ jobs:
             --skip_waiting_for_build_processing true
 
       - name: Upload signed IPA and archive
-        if: ${{ inputs.upload_to_testflight == true && always() }}
+        if: ${{ (github.event_name == 'push' || inputs.upload_to_testflight == true) && always() }}
         uses: actions/upload-artifact@v4
         with:
           name: jain-panchang-ios-release
