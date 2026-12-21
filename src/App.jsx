@@ -4,13 +4,12 @@ import { Share } from '@capacitor/share';
 import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
 import MASTER_CSV_RAW from './data/panchang.csv?raw';
 import { parseCsvRows, csvDateToKey } from './domain/panchangCsv';
-import { isKalyanakEvent, isBasicKalyanak } from './domain/events';
+import { isKalyanakEvent } from './domain/events';
 import {
   CITIES,
   DEFAULT_CITY,
   loadSavedCityId,
   saveCityId,
-  fetchAndCacheSunTimes,
   getBundledSunTimes,
   validateBundledSunTimes,
   computeChoghadiya,
@@ -107,12 +106,6 @@ function hhmmTo12Hour(hhmm) {
   const ampm = h24 >= 12 ? 'PM' : 'AM';
   const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
   return `${h12}:${String(m).padStart(2, '0')} ${ampm}`;
-}
-
-function formatTithiLine(p) {
-  if (!p) return '';
-  const pakshaShort = p.fullPaksha.replace(' पक्ष', '');
-  return `${p.fullMonth} ${pakshaShort} ${p.full}`;
 }
 
 // ============================================================================
@@ -370,7 +363,7 @@ export default function App() {
   );
   const [monthPickerOpen, setMonthPickerOpen] = useState(false);
   const [modalDate, setModalDate] = useState(null);
-  const [manualSlotIdx, setManualSlotIdx] = useState(null);
+  const [manualSlotSelection, setManualSlotSelection] = useState(null);
   const [nowMinutes, setNowMinutes] = useState(() => {
     const n = new Date();
     return n.getHours() * 60 + n.getMinutes();
@@ -389,7 +382,6 @@ export default function App() {
     saveCityId(nextId);
   };
 
-  const [sunMap, setSunMap] = useState({});
   const [notificationsEnabled, setNotificationsEnabled] = useState(() => {
     try { return localStorage.getItem('jp_notifications_enabled') === 'true'; } catch { return false; }
   });
@@ -524,10 +516,6 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    setManualSlotIdx(null);
-  }, [selectedDate, selectedCityId]);
-
-  useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [activeTab]);
 
@@ -593,46 +581,9 @@ export default function App() {
   );
   const hasTomorrowData = isDateInRange(tomorrowDate);
 
-  // 2.3 Fetch & Cache Sunrise/Sunset on City or Date Change (with offline fallback)
-  useEffect(() => {
-    let cancelled = false;
-    const targets = [
-      { date: prevDate, key: toDateKey(prevDate) },
-      { date: selectedDate, key: toDateKey(selectedDate) },
-      ...(hasTomorrowData ? [{ date: tomorrowDate, key: toDateKey(tomorrowDate) }] : []),
-    ];
-
-    targets.forEach(({ date, key }) => {
-      const cacheKey = `${selectedCity.id}:${key}`;
-      const fallback = getFallbackSunTimesForDate(date, selectedCity.id);
-
-      fetchAndCacheSunTimes(selectedCity, key, fallback).then((result) => {
-        if (cancelled || !result?.sunrise || !result?.sunset) return;
-        const sunriseFormatted = hhmmTo12Hour(result.sunrise);
-        const sunsetFormatted = hhmmTo12Hour(result.sunset);
-        setSunMap((prev) => ({
-          ...prev,
-          [cacheKey]: {
-            sunrise: result.sunrise,
-            sunset: result.sunset,
-            sunriseFormatted,
-            sunsetFormatted,
-            sunriseMin: parseTimeToMinutes(sunriseFormatted),
-            sunsetMin: parseTimeToMinutes(sunsetFormatted),
-          },
-        }));
-      });
-    });
-
-    return () => {
-      cancelled = true;
-    };
-  }, [selectedCity, prevDate, selectedDate, tomorrowDate, hasTomorrowData]);
-
+  // Sunrise/sunset values are bundled locally; no network request or state cache is needed.
   const getSunForDate = (date) => {
     const key = toDateKey(date);
-    const cached = sunMap[`${selectedCity.id}:${key}`];
-    if (cached) return cached;
     const fallback = getFallbackSunTimesForDate(date, selectedCity.id);
     if (!fallback?.sunrise || !fallback?.sunset) return null;
     const sunriseFormatted = hhmmTo12Hour(fallback.sunrise);
@@ -647,7 +598,7 @@ export default function App() {
     };
   };
 
-  const civilSun = useMemo(() => getSunForDate(selectedDate), [selectedDate, sunMap, selectedCity.id]);
+  const civilSun = useMemo(() => getSunForDate(selectedDate), [selectedDate, selectedCityId]);
   const civilData = useMemo(() => getPanchangForDate(selectedDate), [selectedDate]);
 
   const isBeforeSunrise = useMemo(() => {
@@ -663,13 +614,13 @@ export default function App() {
   const todayData = useMemo(() => getPanchangForDate(effectivePanchangDate), [effectivePanchangDate]);
   const todaySun = useMemo(
     () => getSunForDate(effectivePanchangDate),
-    [effectivePanchangDate, sunMap, selectedCity.id]
+    [effectivePanchangDate, selectedCityId]
   );
 
   const tomorrowData = useMemo(() => getPanchangForDate(tomorrowDate), [tomorrowDate]);
   const tomorrowSun = useMemo(
     () => getSunForDate(tomorrowDate),
-    [tomorrowDate, sunMap, selectedCity.id]
+    [tomorrowDate, selectedCityId]
   );
 
   // 2.5 Dynamic Choghadiya from selected city's sunrise & sunset
@@ -689,7 +640,7 @@ export default function App() {
       todaySun.sunset,
       nextSunrise
     );
-  }, [effectivePanchangDate, todaySun, sunMap, selectedCity.id]);
+  }, [effectivePanchangDate, todaySun, selectedCityId]);
 
   const activeSlotIndex = useMemo(() => {
     if (!isViewingToday || allChoghadiya.length === 0) return -1;
@@ -697,8 +648,11 @@ export default function App() {
     return allChoghadiya.findIndex((s) => adjustedNow >= s.startMin && adjustedNow < s.endMin);
   }, [isViewingToday, allChoghadiya, nowMinutes]);
 
+  const selectionKey = `${toDateKey(selectedDate)}:${selectedCityId}`;
   const selectedSlotIdx =
-    manualSlotIdx !== null ? manualSlotIdx : activeSlotIndex >= 0 ? activeSlotIndex : 0;
+    manualSlotSelection?.key === selectionKey
+      ? manualSlotSelection.index
+      : activeSlotIndex >= 0 ? activeSlotIndex : 0;
   const activeSlot = allChoghadiya[selectedSlotIdx] || null;
 
   const remainingMinutes = useMemo(() => {
@@ -980,7 +934,7 @@ export default function App() {
                           return (
                             <button
                               key={idx}
-                              onClick={() => setManualSlotIdx(idx)}
+                              onClick={() => setManualSlotSelection({ key: selectionKey, index: idx })}
                               className={`h-16 rounded-[3px] flex flex-col items-center justify-center relative transition-all ${
                                 c.bg
                               } text-white ${
