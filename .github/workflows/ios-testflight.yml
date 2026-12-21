@@ -134,9 +134,15 @@ jobs:
           mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
           PROFILE_UUID=$(/usr/libexec/PlistBuddy -c 'Print UUID' /dev/stdin < <(security cms -D -i "$PROFILE_FILE"))
           cp "$PROFILE_FILE" "$HOME/Library/MobileDevice/Provisioning Profiles/$PROFILE_UUID.mobileprovision"
-          PROFILE_NAME=$(/usr/libexec/PlistBuddy -c "Print Name" /dev/stdin < <(security cms -D -i "$PROFILE_FILE"))
+          PROFILE_PLIST="$RUNNER_TEMP/AppStoreProfile.plist"
+          security cms -D -i "$PROFILE_FILE" > "$PROFILE_PLIST"
+          PROFILE_NAME=$(/usr/libexec/PlistBuddy -c "Print Name" "$PROFILE_PLIST")
+          PROFILE_APP_ID=$(/usr/libexec/PlistBuddy -c "Print :Entitlements:application-identifier" "$PROFILE_PLIST")
+          PROFILE_TEAM_ID=$(/usr/libexec/PlistBuddy -c "Print :TeamIdentifier:0" "$PROFILE_PLIST")
+          test "$PROFILE_APP_ID" = "$APPLE_TEAM_ID.in.jainseed.jainpanchang" || { echo "Provisioning profile does not match bundle ID/team: $PROFILE_APP_ID"; exit 1; }
+          test "$PROFILE_TEAM_ID" = "$APPLE_TEAM_ID" || { echo "Provisioning profile belongs to a different Apple team: $PROFILE_TEAM_ID"; exit 1; }
           echo "APPSTORE_PROFILE_NAME=$PROFILE_NAME" >> "$GITHUB_ENV"
-          echo "Installed App Store provisioning profile: $PROFILE_UUID"
+          echo "Installed valid App Store profile: $PROFILE_NAME ($PROFILE_UUID)"
 
       - name: Prepare App Store Connect API key
         if: ${{ github.event_name == 'push' || inputs.upload_to_testflight == true }}
@@ -216,7 +222,7 @@ jobs:
             <key>signingStyle</key><string>manual</string>
             <key>provisioningProfiles</key>
             <dict>
-              <key>in.jainseed.jainpanchang</key><string>${{ secrets.APPSTORE_PROFILE_NAME }}</string>
+              <key>in.jainseed.jainpanchang</key><string>$APPSTORE_PROFILE_NAME</string>
             </dict>
             <key>teamID</key><string>$APPLE_TEAM_ID</string>
             <key>uploadSymbols</key><true/>
