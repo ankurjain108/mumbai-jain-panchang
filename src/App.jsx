@@ -352,9 +352,7 @@ export default function App() {
     return new Date(n.getFullYear(), n.getMonth(), n.getDate());
   });
 
-  const initialToday = useMemo(() => {
-    return isDateInRange(systemToday) ? systemToday : new Date(MIN_SUPPORTED_DATE);
-  }, [systemToday]);
+  const initialToday = isDateInRange(systemToday) ? systemToday : MIN_SUPPORTED_DATE;
 
   const [activeTab, setActiveTab] = useState('today');
   const [selectedDate, setSelectedDate] = useState(initialToday);
@@ -409,7 +407,7 @@ export default function App() {
     else if (navigator.clipboard) await navigator.clipboard.writeText(url);
   };
 
-  useEffect(() => {
+  const refreshNotifications = useCallback(() => {
     if (!notificationsEnabled || !Capacitor.isNativePlatform()) return;
     schedulePanchangNotifications({
       selectedCity,
@@ -417,6 +415,10 @@ export default function App() {
       getSunTimesForDate: (date, cityId) => getFallbackSunTimesForDate(date, cityId),
     }).catch((error) => console.warn('Could not refresh Panchang notifications:', error));
   }, [notificationsEnabled, selectedCity]);
+
+  useEffect(() => {
+    refreshNotifications();
+  }, [refreshNotifications]);
 
   const [textScale, setTextScale] = useState(() => {
     try {
@@ -583,7 +585,6 @@ export default function App() {
 
   // Sunrise/sunset values are bundled locally; no network request or state cache is needed.
   const getSunForDate = useCallback((date) => {
-    const key = toDateKey(date);
     const fallback = getFallbackSunTimesForDate(date, selectedCityId);
     if (!fallback?.sunrise || !fallback?.sunset) return null;
     const sunriseFormatted = hhmmTo12Hour(fallback.sunrise);
