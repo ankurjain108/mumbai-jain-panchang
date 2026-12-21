@@ -117,8 +117,17 @@ jobs:
           ASC_API_KEY_P8: ${{ secrets.ASC_API_KEY_P8 }}
         run: |
           mkdir -p "$RUNNER_TEMP/private_keys"
-          printf '%s' "$ASC_API_KEY_P8" | base64 --decode > "$RUNNER_TEMP/private_keys/AuthKey_${ASC_KEY_ID}.p8"
-          chmod 600 "$RUNNER_TEMP/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+          KEY_FILE="$RUNNER_TEMP/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+          # Accept either the raw downloaded .p8 PEM contents or a base64-encoded .p8.
+          if printf '%s' "$ASC_API_KEY_P8" | grep -q -- '-----BEGIN PRIVATE KEY-----'; then
+            printf '%s' "$ASC_API_KEY_P8" | tr -d '\r' > "$KEY_FILE"
+          else
+            printf '%s' "$ASC_API_KEY_P8" | base64 --decode > "$KEY_FILE"
+          fi
+          # Fail early with a safe diagnostic; never print the private key.
+          grep -q -- '-----BEGIN PRIVATE KEY-----' "$KEY_FILE" || { echo "ASC_API_KEY_P8 did not decode to a PEM private key. Re-enter the complete .p8 file contents or its base64 encoding."; exit 1; }
+          grep -q -- '-----END PRIVATE KEY-----' "$KEY_FILE" || { echo "ASC_API_KEY_P8 is missing the PEM end marker."; exit 1; }
+          chmod 600 "$KEY_FILE"
           cat > "$RUNNER_TEMP/asc_api_key.json" <<EOF
           {
             "key_id": "$ASC_KEY_ID",
