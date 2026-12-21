@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useRef, useId } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useId, useCallback } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { Share } from '@capacitor/share';
 import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
@@ -582,9 +582,9 @@ export default function App() {
   const hasTomorrowData = isDateInRange(tomorrowDate);
 
   // Sunrise/sunset values are bundled locally; no network request or state cache is needed.
-  const getSunForDate = (date) => {
+  const getSunForDate = useCallback((date) => {
     const key = toDateKey(date);
-    const fallback = getFallbackSunTimesForDate(date, selectedCity.id);
+    const fallback = getFallbackSunTimesForDate(date, selectedCityId);
     if (!fallback?.sunrise || !fallback?.sunset) return null;
     const sunriseFormatted = hhmmTo12Hour(fallback.sunrise);
     const sunsetFormatted = hhmmTo12Hour(fallback.sunset);
@@ -596,9 +596,9 @@ export default function App() {
       sunriseMin: parseTimeToMinutes(sunriseFormatted),
       sunsetMin: parseTimeToMinutes(sunsetFormatted),
     };
-  };
+  }, [selectedCityId]);
 
-  const civilSun = useMemo(() => getSunForDate(selectedDate), [selectedDate, selectedCityId]);
+  const civilSun = useMemo(() => getSunForDate(selectedDate), [selectedDate, getSunForDate]);
   const civilData = useMemo(() => getPanchangForDate(selectedDate), [selectedDate]);
 
   const isBeforeSunrise = useMemo(() => {
@@ -614,13 +614,13 @@ export default function App() {
   const todayData = useMemo(() => getPanchangForDate(effectivePanchangDate), [effectivePanchangDate]);
   const todaySun = useMemo(
     () => getSunForDate(effectivePanchangDate),
-    [effectivePanchangDate, selectedCityId]
+    [effectivePanchangDate, getSunForDate]
   );
 
   const tomorrowData = useMemo(() => getPanchangForDate(tomorrowDate), [tomorrowDate]);
   const tomorrowSun = useMemo(
     () => getSunForDate(tomorrowDate),
-    [tomorrowDate, selectedCityId]
+    [tomorrowDate, getSunForDate]
   );
 
   // 2.5 Dynamic Choghadiya from selected city's sunrise & sunset
@@ -640,7 +640,7 @@ export default function App() {
       todaySun.sunset,
       nextSunrise
     );
-  }, [effectivePanchangDate, todaySun, selectedCityId]);
+  }, [effectivePanchangDate, todaySun, getSunForDate]);
 
   const activeSlotIndex = useMemo(() => {
     if (!isViewingToday || allChoghadiya.length === 0) return -1;
