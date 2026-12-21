@@ -150,7 +150,10 @@ jobs:
           target.build_configurations.each do |config|
             config.build_settings['DEVELOPMENT_TEAM'] = ENV.fetch('APPLE_TEAM_ID')
             config.build_settings['CODE_SIGN_STYLE'] = 'Automatic'
-            config.build_settings.delete('CODE_SIGN_IDENTITY')
+            # Force distribution signing for an App Store archive. Without this,
+            # Xcode may request an iOS Development profile, which requires a
+            # registered device and is not appropriate for TestFlight uploads.
+            config.build_settings['CODE_SIGN_IDENTITY'] = 'Apple Distribution'
             config.build_settings.delete('PROVISIONING_PROFILE_SPECIFIER')
             config.build_settings.delete('PROVISIONING_PROFILE')
           end
@@ -177,6 +180,7 @@ jobs:
             -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
             CODE_SIGN_STYLE=Automatic \
+            CODE_SIGN_IDENTITY="Apple Distribution" \
             archive
 
       - name: Export IPA
