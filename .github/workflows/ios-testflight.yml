@@ -180,12 +180,12 @@ jobs:
           echo "=== Workspace schemes and targets ==="
           xcodebuild -list -workspace ios/App/App.xcworkspace
           echo "=== Effective App target signing build settings (Release/device) ==="
-          xcodebuild -showBuildSettings \\
-            -workspace ios/App/App.xcworkspace \\
-            -scheme App \\
-            -configuration Release \\
-            -destination 'generic/platform=iOS' \\
-            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \\
+          xcodebuild -showBuildSettings \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
             | awk '
                 /^Build settings for action .* and target App:/ { show=1; print; next }
                 /^Build settings for action .* and target / { if (show) exit; show=0 }
