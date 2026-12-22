@@ -7,6 +7,7 @@ on:
       - "src/**"
       - "public/**"
       - "capacitor.config.ts"
+      - "ios/**"
       - "package.json"
       - "package-lock.json"
       - ".github/workflows/ios-testflight.yml"
@@ -59,10 +60,8 @@ jobs:
           npm run verify:sun
           npm run build
 
-      - name: Generate native iOS project
-        run: |
-          npx cap add ios
-          npx cap sync ios
+      - name: Sync web assets and Capacitor plugins into committed iOS project
+        run: npx cap sync ios
 
       - name: Build unsigned iOS simulator app
         if: ${{ inputs.upload_to_testflight != true }}
