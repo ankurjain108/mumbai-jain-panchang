@@ -21,5 +21,13 @@ target 'App' do
 end
 
 post_install do |installer|
+  # Keep every Capacitor/CocoaPods target aligned with the app's minimum iOS version.
+  # Newer Xcode versions may drop support for older deployment targets.
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+    end
+  end
+
   assertDeploymentTarget(installer)
 end
