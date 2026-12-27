@@ -1346,7 +1346,7 @@ export default function App() {
                   href={getSubscribeUrl(webcalSimpleUrl)}
                   target={isIOS ? undefined : '_blank'}
                   rel={isIOS ? undefined : 'noopener noreferrer'}
-                  className="inline-flex items-center justify-center w-[88px] h-11 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
+                  className="inline-flex items-center justify-center w-[88px] py-2 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold leading-none shrink-0"
                 >
                   Add
                 </a>
@@ -1363,7 +1363,7 @@ export default function App() {
                   href={getSubscribeUrl(webcalDetailedUrl)}
                   target={isIOS ? undefined : '_blank'}
                   rel={isIOS ? undefined : 'noopener noreferrer'}
-                  className="inline-flex items-center justify-center w-[88px] h-11 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
+                  className="inline-flex items-center justify-center w-[88px] py-2 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold leading-none shrink-0"
                 >
                   Add
                 </a>
@@ -1423,7 +1423,7 @@ export default function App() {
                 <button type="button" onClick={async () => {
                   const shareData = {
                     title: 'Jain Panchang',
-                    text: 'Share Jain Panchang app with others.',
+                    text: 'Share Jain Panchang app with Others.',
                     url: window.location.origin,
                   };
                   if (navigator.share) {
