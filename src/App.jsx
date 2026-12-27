@@ -26,7 +26,6 @@ import {
   X,
   Smartphone,
   Mail,
-  Share2,
 } from 'lucide-react';
 
 // ============================================================================
@@ -1405,37 +1404,6 @@ export default function App() {
               </div>
             </section>
 
-            <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
-              <h2 className={aboutCardHeaderCls}>
-                <Share2 className="w-4 h-4 text-[#B8860B]" />
-                Share the App
-              </h2>
-              <div className="flex items-center justify-between gap-3">
-                <p className={`text-[0.75em] ${mutedText} flex-1 min-w-0`}>
-                  Share Jain Panchang with family and friends.
-                </p>
-                <button type="button" onClick={async () => {
-                  const shareData = {
-                    title: 'Jain Panchang',
-                    text: 'Explore Jain Panchang for daily tithi, parv and kalyanak.',
-                    url: window.location.origin,
-                  };
-                  if (navigator.share) {
-                    try { await navigator.share(shareData); return; }
-                    catch (error) { if (error?.name === 'AbortError') return; }
-                  }
-                  try {
-                    await navigator.clipboard.writeText(shareData.url);
-                    window.alert('Jain Panchang link copied. You can now share it.');
-                  } catch {
-                    window.prompt('Copy this Jain Panchang link to share:', shareData.url);
-                  }
-                }} className="inline-flex items-center justify-center w-[88px] h-11 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold text-center leading-tight shrink-0">
-                  Share
-                </button>
-              </div>
-            </section>
-
             <section className={`rounded-[24px] p-4 border ${cardCls}`}>
               <h2 className={`${aboutCardHeaderCls} mb-1`}>
                 <Mail className="w-4 h-4 text-[#B8860B]" />
@@ -1451,6 +1419,25 @@ export default function App() {
                 </a>
                 .
               </p>
+              <button type="button" onClick={async () => {
+                const shareData = {
+                  title: 'Jain Panchang',
+                  text: 'Share Jain Panchang app with others.',
+                  url: window.location.origin,
+                };
+                if (navigator.share) {
+                  try { await navigator.share(shareData); return; }
+                  catch (error) { if (error?.name === 'AbortError') return; }
+                }
+                try {
+                  await navigator.clipboard.writeText(shareData.url);
+                  window.alert('Jain Panchang link copied. You can now share it.');
+                } catch {
+                  window.prompt('Copy this Jain Panchang link to share:', shareData.url);
+                }
+              }} className="w-full inline-flex items-center justify-center rounded-xl bg-[#D4A017] text-white px-4 py-3 text-[0.85em] font-semibold">
+                Share Jain Panchang app with others
+              </button>
             </section>
           </div>
         )}
