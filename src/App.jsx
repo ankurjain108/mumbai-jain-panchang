@@ -1423,7 +1423,7 @@ export default function App() {
                 <button type="button" onClick={async () => {
                   const shareData = {
                     title: 'Jain Panchang',
-                    text: 'जैन पंचांग 2027 – जानें प्रतिदिन की तिथि, पर्व, कल्याणक और भारत के प्रमुख शहरों के सूर्योदय-सूर्यास्त का समय।',
+                    text: 'जैन पंचांग 2027 – जानें प्रतिदिन की तिथि, पर्व और तीर्थंकर कल्याणक, साथ ही भारत के प्रमुख शहरों में सूर्योदय और सूर्यास्त का समय।',
                     url: window.location.origin,
                   };
                   if (navigator.share) {
