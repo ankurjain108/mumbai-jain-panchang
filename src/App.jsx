@@ -1419,25 +1419,27 @@ export default function App() {
                 </a>
                 .
               </p>
-              <button type="button" onClick={async () => {
-                const shareData = {
-                  title: 'Jain Panchang',
-                  text: 'Share Jain Panchang app with others.',
-                  url: window.location.origin,
-                };
-                if (navigator.share) {
-                  try { await navigator.share(shareData); return; }
-                  catch (error) { if (error?.name === 'AbortError') return; }
-                }
-                try {
-                  await navigator.clipboard.writeText(shareData.url);
-                  window.alert('Jain Panchang link copied. You can now share it.');
-                } catch {
-                  window.prompt('Copy this Jain Panchang link to share:', shareData.url);
-                }
-              }} className="w-full inline-flex items-center justify-center rounded-xl bg-[#D4A017] text-white px-4 py-3 text-[0.85em] font-semibold">
-                Share Jain Panchang app with others
-              </button>
+              <div className="mt-3 pt-3 border-t border-current/10">
+                <button type="button" onClick={async () => {
+                  const shareData = {
+                    title: 'Jain Panchang',
+                    text: 'Share Jain Panchang app with others.',
+                    url: window.location.origin,
+                  };
+                  if (navigator.share) {
+                    try { await navigator.share(shareData); return; }
+                    catch (error) { if (error?.name === 'AbortError') return; }
+                  }
+                  try {
+                    await navigator.clipboard.writeText(shareData.url);
+                    window.alert('Jain Panchang link copied. You can now share it.');
+                  } catch {
+                    window.prompt('Copy this Jain Panchang link to share:', shareData.url);
+                  }
+                }} className="w-full inline-flex items-center justify-center rounded-xl bg-[#D4A017] text-white px-4 py-2 text-[0.75em] font-semibold">
+                  Share Jain Panchang app with others
+                </button>
+              </div>
             </section>
           </div>
         )}
