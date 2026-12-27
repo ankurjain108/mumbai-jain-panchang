@@ -1,4 +1,4 @@
-const CACHE_NAME='jain-panchang-v4';
+const CACHE_NAME='jain-panchang-v5';
 const CORE=['/manifest.json','/icon-192.png','/icon-512.png','/apple-touch-icon.png','/icon.svg'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE_NAME);await Promise.allSettled(CORE.map(x=>c.add(x)));await self.skipWaiting();})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('jain-panchang-')&&k!==CACHE_NAME).map(k=>caches.delete(k)));await self.clients.claim();})()));

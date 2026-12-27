@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef, useId, useCallback } from 'react';
 import { Capacitor } from '@capacitor/core';
-import { Share } from '@capacitor/share';
 import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
 import MASTER_CSV_RAW from './data/panchang.csv?raw';
 import { parseCsvRows, csvDateToKey } from './domain/panchangCsv';
@@ -356,6 +355,7 @@ export default function App() {
 
   const [activeTab, setActiveTab] = useState('today');
   const [selectedDate, setSelectedDate] = useState(initialToday);
+  const lastSystemTodayKeyRef = useRef(toDateKey(systemToday));
   const [calendarMonth, setCalendarMonth] = useState(
     () => new Date(initialToday.getFullYear(), initialToday.getMonth(), 1)
   );
@@ -395,16 +395,6 @@ export default function App() {
     if (!permission.granted) return;
     setNotificationsEnabled(true);
     try { localStorage.setItem('jp_notifications_enabled', 'true'); } catch {}
-  };
-
-  const handleNativeShare = async () => {
-    const url = 'https://mumbai-jain-panchang.vercel.app/';
-    if (Capacitor.isNativePlatform()) {
-      await Share.share({ title: 'Jain Panchang', text: 'जैन पंचांग – दैनिक तिथि, पर्व, कल्याणक और सूर्योदय-सूर्यास्त की जानकारी', url, dialogTitle: 'जैन पंचांग साझा करें' });
-      return;
-    }
-    if (navigator.share) await navigator.share({ title: 'Jain Panchang', url });
-    else if (navigator.clipboard) await navigator.clipboard.writeText(url);
   };
 
   const refreshNotifications = useCallback(() => {
@@ -450,6 +440,25 @@ export default function App() {
       localStorage.setItem('mjp_theme', theme);
     } catch {}
   }, [theme]);
+
+  useEffect(() => {
+    const previousDateKey = lastSystemTodayKeyRef.current;
+    const currentDateKey = toDateKey(systemToday);
+    if (previousDateKey !== currentDateKey) {
+      const previousDate = new Date(`${previousDateKey}T00:00:00`);
+      const nextToday = isDateInRange(systemToday) ? systemToday : MIN_SUPPORTED_DATE;
+      setSelectedDate((current) =>
+        toDateKey(current) === previousDateKey ? nextToday : current
+      );
+      setCalendarMonth((current) =>
+        current.getFullYear() === previousDate.getFullYear() &&
+        current.getMonth() === previousDate.getMonth()
+          ? new Date(nextToday.getFullYear(), nextToday.getMonth(), 1)
+          : current
+      );
+      lastSystemTodayKeyRef.current = currentDateKey;
+    }
+  }, [systemToday]);
 
   useEffect(() => {
     const syncClock = () => {
@@ -1285,7 +1294,7 @@ export default function App() {
                       key={size}
                       onClick={() => setTextScale(size)}
                       style={{ fontSize: px }}
-                      className={`py-2 rounded-xl font-semibold border transition leading-none ${
+                      className={`h-9 rounded-xl font-semibold border transition leading-none ${
                         textScale === size
                           ? 'bg-[#D4A017] text-white border-[#D4A017]'
                           : 'border-current/15 hover:bg-black/5'
@@ -1307,7 +1316,7 @@ export default function App() {
                     <button
                       key={mode}
                       onClick={() => setTheme(mode)}
-                      className={`py-2 rounded-xl text-[0.75em] font-semibold capitalize border transition ${
+                      className={`h-9 rounded-xl text-[0.75em] font-semibold capitalize border transition ${
                         theme === mode
                           ? 'bg-[#D4A017] text-white border-[#D4A017]'
                           : 'border-current/15 hover:bg-black/5'
@@ -1337,7 +1346,7 @@ export default function App() {
                   href={getSubscribeUrl(webcalSimpleUrl)}
                   target={isIOS ? undefined : '_blank'}
                   rel={isIOS ? undefined : 'noopener noreferrer'}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
+                  className="inline-flex items-center justify-center w-[88px] h-9 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold leading-none shrink-0"
                 >
                   Add
                 </a>
@@ -1354,7 +1363,7 @@ export default function App() {
                   href={getSubscribeUrl(webcalDetailedUrl)}
                   target={isIOS ? undefined : '_blank'}
                   rel={isIOS ? undefined : 'noopener noreferrer'}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
+                  className="inline-flex items-center justify-center w-[88px] h-9 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold leading-none shrink-0"
                 >
                   Add
                 </a>
@@ -1376,10 +1385,6 @@ export default function App() {
                 <Smartphone className="w-4 h-4 text-[#B8860B]" />
                 Save App to Your Phone
               </h2>
-              <button onClick={handleNativeShare} className="w-full rounded-xl border border-current/15 px-4 py-3 text-[0.85em] font-semibold">
-                Share Jain Panchang
-              </button>
-
               <div className="p-3 rounded-2xl border border-current/10">
                 <p className="text-[0.9em] font-semibold mb-1">iPhone (Safari)</p>
                 <ol className={`text-[0.75em] list-decimal list-inside space-y-1 ${mutedText}`}>
@@ -1414,6 +1419,27 @@ export default function App() {
                 </a>
                 .
               </p>
+              <div className="mt-3 pt-3 border-t border-current/10">
+                <button type="button" onClick={async () => {
+                  const shareData = {
+                    title: 'Jain Panchang',
+                    text: 'Share Jain Panchang app with Others.',
+                    url: window.location.origin,
+                  };
+                  if (navigator.share) {
+                    try { await navigator.share(shareData); return; }
+                    catch (error) { if (error?.name === 'AbortError') return; }
+                  }
+                  try {
+                    await navigator.clipboard.writeText(shareData.url);
+                    window.alert('Jain Panchang link copied. You can now share it.');
+                  } catch {
+                    window.prompt('Copy this Jain Panchang link to share:', shareData.url);
+                  }
+                }} className="w-full h-9 inline-flex items-center justify-center rounded-xl bg-[#D4A017] text-white px-4 text-[0.75em] font-semibold">
+                  Share Jain Panchang app with Others
+                </button>
+              </div>
             </section>
           </div>
         )}
