@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef, useId, useCallback } from 'react';
 import { Capacitor } from '@capacitor/core';
-import { Share } from '@capacitor/share';
 import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
 import MASTER_CSV_RAW from './data/panchang.csv?raw';
 import { parseCsvRows, csvDateToKey } from './domain/panchangCsv';
@@ -397,16 +396,6 @@ export default function App() {
     if (!permission.granted) return;
     setNotificationsEnabled(true);
     try { localStorage.setItem('jp_notifications_enabled', 'true'); } catch {}
-  };
-
-  const handleNativeShare = async () => {
-    const url = 'https://mumbai-jain-panchang.vercel.app/';
-    if (Capacitor.isNativePlatform()) {
-      await Share.share({ title: 'Jain Panchang', text: 'जैन पंचांग – दैनिक तिथि, पर्व, कल्याणक और सूर्योदय-सूर्यास्त की जानकारी', url, dialogTitle: 'जैन पंचांग साझा करें' });
-      return;
-    }
-    if (navigator.share) await navigator.share({ title: 'Jain Panchang', url });
-    else if (navigator.clipboard) await navigator.clipboard.writeText(url);
   };
 
   const refreshNotifications = useCallback(() => {
@@ -1358,7 +1347,7 @@ export default function App() {
                   href={getSubscribeUrl(webcalSimpleUrl)}
                   target={isIOS ? undefined : '_blank'}
                   rel={isIOS ? undefined : 'noopener noreferrer'}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
+                  className="inline-flex items-center justify-center w-[88px] h-11 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
                 >
                   Add
                 </a>
@@ -1375,7 +1364,7 @@ export default function App() {
                   href={getSubscribeUrl(webcalDetailedUrl)}
                   target={isIOS ? undefined : '_blank'}
                   rel={isIOS ? undefined : 'noopener noreferrer'}
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
+                  className="inline-flex items-center justify-center w-[88px] h-11 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0"
                 >
                   Add
                 </a>
@@ -1397,10 +1386,6 @@ export default function App() {
                 <Smartphone className="w-4 h-4 text-[#B8860B]" />
                 Save App to Your Phone
               </h2>
-              <button onClick={handleNativeShare} className="w-full rounded-xl border border-current/15 px-4 py-3 text-[0.85em] font-semibold">
-                Share Jain Panchang
-              </button>
-
               <div className="p-3 rounded-2xl border border-current/10">
                 <p className="text-[0.9em] font-semibold mb-1">iPhone (Safari)</p>
                 <ol className={`text-[0.75em] list-decimal list-inside space-y-1 ${mutedText}`}>
@@ -1425,28 +1410,30 @@ export default function App() {
                 <Share2 className="w-4 h-4 text-[#B8860B]" />
                 Share the App
               </h2>
-              <p className={`text-[0.75em] ${mutedText}`}>
-                Share Jain Panchang with family and friends.
-              </p>
-              <button type="button" onClick={async () => {
-                const shareData = {
-                  title: 'Jain Panchang',
-                  text: 'Explore Jain Panchang for daily tithi, parv and kalyanak.',
-                  url: window.location.origin,
-                };
-                if (navigator.share) {
-                  try { await navigator.share(shareData); return; }
-                  catch (error) { if (error?.name === 'AbortError') return; }
-                }
-                try {
-                  await navigator.clipboard.writeText(shareData.url);
-                  window.alert('Jain Panchang link copied. You can now share it.');
-                } catch {
-                  window.prompt('Copy this Jain Panchang link to share:', shareData.url);
-                }
-              }} className="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0">
-                Share
-              </button>
+              <div className="flex items-center justify-between gap-3">
+                <p className={`text-[0.75em] ${mutedText} flex-1 min-w-0`}>
+                  Share Jain Panchang with family and friends.
+                </p>
+                <button type="button" onClick={async () => {
+                  const shareData = {
+                    title: 'Jain Panchang',
+                    text: 'Explore Jain Panchang for daily tithi, parv and kalyanak.',
+                    url: window.location.origin,
+                  };
+                  if (navigator.share) {
+                    try { await navigator.share(shareData); return; }
+                    catch (error) { if (error?.name === 'AbortError') return; }
+                  }
+                  try {
+                    await navigator.clipboard.writeText(shareData.url);
+                    window.alert('Jain Panchang link copied. You can now share it.');
+                  } catch {
+                    window.prompt('Copy this Jain Panchang link to share:', shareData.url);
+                  }
+                }} className="inline-flex items-center justify-center w-[88px] h-11 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold text-center leading-tight shrink-0">
+                  Share
+                </button>
+              </div>
             </section>
 
             <section className={`rounded-[24px] p-4 border ${cardCls}`}>
