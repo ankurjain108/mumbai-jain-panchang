@@ -1294,7 +1294,7 @@ export default function App() {
                       key={size}
                       onClick={() => setTextScale(size)}
                       style={{ fontSize: px }}
-                      className={`py-2 rounded-xl font-semibold border transition leading-none ${
+                      className={`h-9 rounded-xl font-semibold border transition leading-none ${
                         textScale === size
                           ? 'bg-[#D4A017] text-white border-[#D4A017]'
                           : 'border-current/15 hover:bg-black/5'
@@ -1316,7 +1316,7 @@ export default function App() {
                     <button
                       key={mode}
                       onClick={() => setTheme(mode)}
-                      className={`py-2 rounded-xl text-[0.75em] font-semibold capitalize border transition ${
+                      className={`h-9 rounded-xl text-[0.75em] font-semibold capitalize border transition ${
                         theme === mode
                           ? 'bg-[#D4A017] text-white border-[#D4A017]'
                           : 'border-current/15 hover:bg-black/5'
@@ -1346,7 +1346,7 @@ export default function App() {
                   href={getSubscribeUrl(webcalSimpleUrl)}
                   target={isIOS ? undefined : '_blank'}
                   rel={isIOS ? undefined : 'noopener noreferrer'}
-                  className="inline-flex items-center justify-center w-[88px] py-2 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold leading-none shrink-0"
+                  className="inline-flex items-center justify-center w-[88px] h-9 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold leading-none shrink-0"
                 >
                   Add
                 </a>
@@ -1363,7 +1363,7 @@ export default function App() {
                   href={getSubscribeUrl(webcalDetailedUrl)}
                   target={isIOS ? undefined : '_blank'}
                   rel={isIOS ? undefined : 'noopener noreferrer'}
-                  className="inline-flex items-center justify-center w-[88px] py-2 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold leading-none shrink-0"
+                  className="inline-flex items-center justify-center w-[88px] h-9 px-3 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold leading-none shrink-0"
                 >
                   Add
                 </a>
@@ -1436,8 +1436,8 @@ export default function App() {
                   } catch {
                     window.prompt('Copy this Jain Panchang link to share:', shareData.url);
                   }
-                }} className="w-full inline-flex items-center justify-center rounded-xl bg-[#D4A017] text-white px-4 py-2 text-[0.75em] font-semibold">
-                  Share Jain Panchang app with others
+                }} className="w-full h-9 inline-flex items-center justify-center rounded-xl bg-[#D4A017] text-white px-4 text-[0.75em] font-semibold">
+                  Share Jain Panchang app with Others
                 </button>
               </div>
             </section>
