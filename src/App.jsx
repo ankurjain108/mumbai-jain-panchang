@@ -869,17 +869,29 @@ export default function App() {
                   </button>
                 )}
               </div>
-              <div
-                ref={carouselRef}
-                onScroll={handleDateCarouselScroll}
-                className="flex items-center gap-1.5 overflow-x-auto py-1 px-2 snap-x"
-                style={{
-                  scrollbarWidth: 'none',
-                  msOverflowStyle: 'none',
-                  WebkitMaskImage: 'linear-gradient(to right, transparent 0, black 14px, black calc(100% - 14px), transparent 100%)',
-                  maskImage: 'linear-gradient(to right, transparent 0, black 14px, black calc(100% - 14px), transparent 100%)',
-                }}
-              >
+              <div className="relative">
+                <button
+                  type="button"
+                  aria-label="Scroll dates left"
+                  onClick={() => carouselRef.current?.scrollBy({ left: -156, behavior: 'smooth' })}
+                  className={`absolute left-0 top-1/2 -translate-y-1/2 z-10 flex h-7 w-7 items-center justify-center rounded-full border shadow-sm transition ${isDark ? 'border-[#51483A] bg-[#262320]/95 text-[#D4A017]' : 'border-[#E5DEC9] bg-white/95 text-[#9A7514]'}`}
+                >
+                  <ChevronLeft size={17} strokeWidth={2.2} />
+                </button>
+                <button
+                  type="button"
+                  aria-label="Scroll dates right"
+                  onClick={() => carouselRef.current?.scrollBy({ left: 156, behavior: 'smooth' })}
+                  className={`absolute right-0 top-1/2 -translate-y-1/2 z-10 flex h-7 w-7 items-center justify-center rounded-full border shadow-sm transition ${isDark ? 'border-[#51483A] bg-[#262320]/95 text-[#D4A017]' : 'border-[#E5DEC9] bg-white/95 text-[#9A7514]'}`}
+                >
+                  <ChevronRight size={17} strokeWidth={2.2} />
+                </button>
+                <div
+                  ref={carouselRef}
+                  onScroll={handleDateCarouselScroll}
+                  className="flex items-center gap-1.5 overflow-x-auto py-1 px-8 snap-x"
+                  style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+                >
                 {ALL_SUPPORTED_DATES.map((d) => {
                   const key = toDateKey(d);
                   const isSelected = key === toDateKey(selectedDate);
@@ -911,6 +923,7 @@ export default function App() {
                     </button>
                   );
                 })}
+                </div>
               </div>
             </div>
 
