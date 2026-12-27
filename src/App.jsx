@@ -530,25 +530,46 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [activeTab]);
 
-  useLayoutEffect(() => {
+  useEffect(() => {
     if (activeTab !== 'today') return;
 
-    const carousel = carouselRef.current;
-    const selectedButton = selectedBtnRef.current;
-    if (!carousel || !selectedButton) return;
+    let firstFrame = 0;
+    let secondFrame = 0;
+    let cancelled = false;
 
-    // Center the selected date within the carousel itself. scrollIntoView()
-    // can run before mobile browser layout settles and may scroll the page
-    // instead of reliably positioning the horizontal date strip.
-    const carouselRect = carousel.getBoundingClientRect();
-    const buttonRect = selectedButton.getBoundingClientRect();
-    const centeredLeft =
-      carousel.scrollLeft +
-      buttonRect.left -
-      carouselRect.left -
-      (carousel.clientWidth - buttonRect.width) / 2;
+    const centerSelectedDate = () => {
+      if (cancelled) return;
+      const carousel = carouselRef.current;
+      const selectedButton = selectedBtnRef.current;
+      if (!carousel || !selectedButton || carousel.clientWidth === 0) return;
 
-    carousel.scrollTo({ left: Math.max(0, centeredLeft), behavior: 'auto' });
+      // offsetLeft is relative to the scrolling content and avoids depending
+      // on transient viewport geometry during the first mobile-page layout.
+      const buttonCenter = selectedButton.offsetLeft + selectedButton.offsetWidth / 2;
+      const targetLeft = buttonCenter - carousel.clientWidth / 2;
+      carousel.scrollLeft = Math.max(
+        0,
+        Math.min(targetLeft, carousel.scrollWidth - carousel.clientWidth)
+      );
+    };
+
+    // Wait until the browser has completed its first layout/paint. On a cold
+    // load, fonts and viewport sizing can settle after React's layout effects.
+    firstFrame = window.requestAnimationFrame(() => {
+      secondFrame = window.requestAnimationFrame(centerSelectedDate);
+    });
+
+    // Re-center once web fonts finish loading; they can change the carousel's
+    // measured geometry after the initial render.
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(centerSelectedDate).catch(() => {});
+    }
+
+    return () => {
+      cancelled = true;
+      window.cancelAnimationFrame(firstFrame);
+      window.cancelAnimationFrame(secondFrame);
+    };
   }, [selectedDate, activeTab]);
 
   const handleTabChange = (tabId) => {
