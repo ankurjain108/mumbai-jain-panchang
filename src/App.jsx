@@ -873,7 +873,12 @@ export default function App() {
                 ref={carouselRef}
                 onScroll={handleDateCarouselScroll}
                 className="flex items-center gap-1.5 overflow-x-auto py-1 px-2 snap-x"
-                style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+                style={{
+                  scrollbarWidth: 'none',
+                  msOverflowStyle: 'none',
+                  WebkitMaskImage: 'linear-gradient(to right, transparent 0, black 14px, black calc(100% - 14px), transparent 100%)',
+                  maskImage: 'linear-gradient(to right, transparent 0, black 14px, black calc(100% - 14px), transparent 100%)',
+                }}
               >
                 {ALL_SUPPORTED_DATES.map((d) => {
                   const key = toDateKey(d);
