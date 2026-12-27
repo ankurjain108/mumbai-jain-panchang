@@ -27,6 +27,7 @@ import {
   X,
   Smartphone,
   Mail,
+  Share2,
 } from 'lucide-react';
 
 // ============================================================================
@@ -356,6 +357,7 @@ export default function App() {
 
   const [activeTab, setActiveTab] = useState('today');
   const [selectedDate, setSelectedDate] = useState(initialToday);
+  const lastSystemTodayKeyRef = useRef(toDateKey(systemToday));
   const [calendarMonth, setCalendarMonth] = useState(
     () => new Date(initialToday.getFullYear(), initialToday.getMonth(), 1)
   );
@@ -450,6 +452,25 @@ export default function App() {
       localStorage.setItem('mjp_theme', theme);
     } catch {}
   }, [theme]);
+
+  useEffect(() => {
+    const previousDateKey = lastSystemTodayKeyRef.current;
+    const currentDateKey = toDateKey(systemToday);
+    if (previousDateKey !== currentDateKey) {
+      const previousDate = new Date(`${previousDateKey}T00:00:00`);
+      const nextToday = isDateInRange(systemToday) ? systemToday : MIN_SUPPORTED_DATE;
+      setSelectedDate((current) =>
+        toDateKey(current) === previousDateKey ? nextToday : current
+      );
+      setCalendarMonth((current) =>
+        current.getFullYear() === previousDate.getFullYear() &&
+        current.getMonth() === previousDate.getMonth()
+          ? new Date(nextToday.getFullYear(), nextToday.getMonth(), 1)
+          : current
+      );
+      lastSystemTodayKeyRef.current = currentDateKey;
+    }
+  }, [systemToday]);
 
   useEffect(() => {
     const syncClock = () => {
@@ -1397,6 +1418,35 @@ export default function App() {
                   <li>Confirm to place the icon on your home screen.</li>
                 </ol>
               </div>
+            </section>
+
+            <section className={`rounded-[24px] p-4 border space-y-3 ${cardCls}`}>
+              <h2 className={aboutCardHeaderCls}>
+                <Share2 className="w-4 h-4 text-[#B8860B]" />
+                Share the App
+              </h2>
+              <p className={`text-[0.75em] ${mutedText}`}>
+                Share Jain Panchang with family and friends.
+              </p>
+              <button type="button" onClick={async () => {
+                const shareData = {
+                  title: 'Jain Panchang',
+                  text: 'Explore Jain Panchang for daily tithi, parv and kalyanak.',
+                  url: window.location.origin,
+                };
+                if (navigator.share) {
+                  try { await navigator.share(shareData); return; }
+                  catch (error) { if (error?.name === 'AbortError') return; }
+                }
+                try {
+                  await navigator.clipboard.writeText(shareData.url);
+                  window.alert('Jain Panchang link copied. You can now share it.');
+                } catch {
+                  window.prompt('Copy this Jain Panchang link to share:', shareData.url);
+                }
+              }} className="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#D4A017] text-white text-[0.75em] font-semibold shrink-0">
+                Share
+              </button>
             </section>
 
             <section className={`rounded-[24px] p-4 border ${cardCls}`}>
