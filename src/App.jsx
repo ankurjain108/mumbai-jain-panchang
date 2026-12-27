@@ -428,6 +428,44 @@ export default function App() {
   const touchStartXRef = useRef(null);
   const carouselRef = useRef(null);
   const selectedBtnRef = useRef(null);
+  const scrollFrameRef = useRef(0);
+  const [visibleMonth, setVisibleMonth] = useState(
+    () => new Date(initialToday.getFullYear(), initialToday.getMonth(), 1)
+  );
+
+  const handleDateCarouselScroll = () => {
+    if (scrollFrameRef.current) return;
+    scrollFrameRef.current = window.requestAnimationFrame(() => {
+      scrollFrameRef.current = 0;
+      const carousel = carouselRef.current;
+      if (!carousel) return;
+
+      const centerX = carousel.getBoundingClientRect().left + carousel.clientWidth / 2;
+      let closestButton = null;
+      let closestDistance = Infinity;
+
+      carousel.querySelectorAll('[data-carousel-date]').forEach((button) => {
+        const rect = button.getBoundingClientRect();
+        const distance = Math.abs(rect.left + rect.width / 2 - centerX);
+        if (distance < closestDistance) {
+          closestDistance = distance;
+          closestButton = button;
+        }
+      });
+
+      if (!closestButton) return;
+      const [year, month] = closestButton.dataset.carouselDate.split('-').map(Number);
+      setVisibleMonth((current) =>
+        current.getFullYear() === year && current.getMonth() === month - 1
+          ? current
+          : new Date(year, month - 1, 1)
+      );
+    });
+  };
+
+  useEffect(() => {
+    setVisibleMonth(new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1));
+  }, [selectedDate]);
 
   useEffect(() => {
     try {
@@ -817,8 +855,8 @@ export default function App() {
           <>
             <div className="-mx-4 px-4 py-0.5">
               <div className="relative flex items-center justify-center min-h-[2rem] mb-1.5 px-1">
-                <p className={`text-[0.75em] font-semibold tracking-wider uppercase ${mutedText}`}>
-                  {selectedDate.toLocaleDateString('en-IN', { month: 'short', year: 'numeric' })}
+                <p className={`text-[0.75em] font-semibold tracking-wider ${mutedText}`}>
+                  {MONTH_SHORT_LABELS[visibleMonth.getMonth()]} {visibleMonth.getFullYear()}
                 </p>
                 {!isViewingToday && (
                   <button
@@ -833,6 +871,7 @@ export default function App() {
               </div>
               <div
                 ref={carouselRef}
+                onScroll={handleDateCarouselScroll}
                 className="flex items-center gap-1.5 overflow-x-auto py-1 px-2 snap-x"
                 style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
               >
@@ -844,6 +883,7 @@ export default function App() {
                   return (
                     <button
                       key={key}
+                      data-carousel-date={key.slice(0, 7)}
                       ref={isSelected ? selectedBtnRef : null}
                       onClick={() => setSelectedDate(d)}
                       className={`flex flex-col items-center justify-center rounded-xl transition-all shrink-0 w-12 py-2 snap-center ${
