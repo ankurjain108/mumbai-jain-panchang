@@ -464,6 +464,10 @@ export default function App() {
   };
 
   useEffect(() => {
+    setVisibleMonth(new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1));
+  }, [selectedDate]);
+
+  useEffect(() => {
     try {
       localStorage.setItem('mjp_text_scale', textScale);
     } catch {}
@@ -851,7 +855,7 @@ export default function App() {
           <>
             <div className="-mx-4 px-4 py-0.5">
               <div className="relative flex items-center justify-center min-h-[2rem] mb-1.5 px-1">
-                <p className={`text-[0.75em] font-semibold tracking-wider uppercase ${mutedText}`}>
+                <p className={`text-[0.75em] font-semibold tracking-wider ${mutedText}`}>
                   {MONTH_SHORT_LABELS[visibleMonth.getMonth()]} {visibleMonth.getFullYear()}
                 </p>
                 {!isViewingToday && (
