@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useRef, useId, useCallback } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useMemo, useRef, useId, useCallback } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
 import MASTER_CSV_RAW from './data/panchang.csv?raw';
@@ -530,14 +530,25 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [activeTab]);
 
-  useEffect(() => {
-    if (activeTab === 'today' && selectedBtnRef.current) {
-      selectedBtnRef.current.scrollIntoView({
-        behavior: 'smooth',
-        inline: 'center',
-        block: 'nearest',
-      });
-    }
+  useLayoutEffect(() => {
+    if (activeTab !== 'today') return;
+
+    const carousel = carouselRef.current;
+    const selectedButton = selectedBtnRef.current;
+    if (!carousel || !selectedButton) return;
+
+    // Center the selected date within the carousel itself. scrollIntoView()
+    // can run before mobile browser layout settles and may scroll the page
+    // instead of reliably positioning the horizontal date strip.
+    const carouselRect = carousel.getBoundingClientRect();
+    const buttonRect = selectedButton.getBoundingClientRect();
+    const centeredLeft =
+      carousel.scrollLeft +
+      buttonRect.left -
+      carouselRect.left -
+      (carousel.clientWidth - buttonRect.width) / 2;
+
+    carousel.scrollTo({ left: Math.max(0, centeredLeft), behavior: 'auto' });
   }, [selectedDate, activeTab]);
 
   const handleTabChange = (tabId) => {
