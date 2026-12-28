@@ -24,7 +24,8 @@
     "@capacitor/core": "^8.5.0",
     "@capacitor/ios": "^8.5.0",
     "@capacitor/local-notifications": "^7.0.3",
-    "@capacitor/share": "^7.0.3"
+    "@capacitor/share": "^7.0.3",
+    "@vercel/analytics": "^1.4.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
