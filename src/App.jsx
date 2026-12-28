@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import React, { useState, useEffect, useLayoutEffect, useMemo, useRef, useId, useCallback } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
@@ -1634,6 +1635,7 @@ export default function App() {
           })}
         </nav>
       </div>
+      <Analytics />
     </div>
   );
 }
