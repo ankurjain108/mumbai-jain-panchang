@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useLayoutEffect, useMemo, useRef, useId, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Capacitor } from '@capacitor/core';
 import { requestPanchangNotificationPermission, schedulePanchangNotifications, cancelPanchangNotifications } from './mobile/notifications';
 import MASTER_CSV_RAW from './data/panchang.csv?raw';
@@ -1634,6 +1635,7 @@ export default function App() {
           })}
         </nav>
       </div>
+      <Analytics />
     </div>
   );
 }
